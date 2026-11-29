@@ -9,6 +9,7 @@ export const musicsBlackEyedPeas: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Hey Mama',
@@ -18,6 +19,7 @@ export const musicsBlackEyedPeas: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'I Gotta Feeling',
@@ -27,6 +29,7 @@ export const musicsBlackEyedPeas: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Where Is The Love?',
@@ -36,5 +39,6 @@ export const musicsBlackEyedPeas: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 ];

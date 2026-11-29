@@ -10,6 +10,7 @@ export const musicsEminem1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Public Service Announcement (skit)',
@@ -19,6 +20,7 @@ export const musicsEminem1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'My Name Is',
@@ -28,6 +30,7 @@ export const musicsEminem1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Guilty Conscience',
@@ -37,6 +40,7 @@ export const musicsEminem1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Brain Damage',
@@ -46,6 +50,7 @@ export const musicsEminem1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Paul (skit)',
@@ -55,6 +60,7 @@ export const musicsEminem1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'If I Had',
@@ -64,6 +70,7 @@ export const musicsEminem1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "'97 Bonnie and Clyde",
@@ -73,6 +80,7 @@ export const musicsEminem1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Bitch (skit)',
@@ -82,6 +90,7 @@ export const musicsEminem1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Role Model',
@@ -91,6 +100,7 @@ export const musicsEminem1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Lounge (skit)',
@@ -100,6 +110,7 @@ export const musicsEminem1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'My Fault',
@@ -109,6 +120,7 @@ export const musicsEminem1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Ken Kaniff (skit)',
@@ -118,6 +130,7 @@ export const musicsEminem1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Cum on Everybody',
@@ -127,6 +140,7 @@ export const musicsEminem1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Rock Bottom',
@@ -136,6 +150,7 @@ export const musicsEminem1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Just Don't Give a Fuck",
@@ -145,6 +160,7 @@ export const musicsEminem1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Soap (skit)',
@@ -154,6 +170,7 @@ export const musicsEminem1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'As the World Turns',
@@ -163,6 +180,7 @@ export const musicsEminem1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "I'm Shady",
@@ -172,6 +190,7 @@ export const musicsEminem1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Bad Meets Evil',
@@ -181,6 +200,7 @@ export const musicsEminem1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Still Don't Give a Fuck",
@@ -190,6 +210,7 @@ export const musicsEminem1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   // Album : The Marshall Mathers LP (2000) - Eminem
@@ -201,6 +222,7 @@ export const musicsEminem1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Kill You',
@@ -210,6 +232,7 @@ export const musicsEminem1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Stan',
@@ -219,6 +242,7 @@ export const musicsEminem1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Paul (skit)',
@@ -228,6 +252,7 @@ export const musicsEminem1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Who Knew',
@@ -237,6 +262,7 @@ export const musicsEminem1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Steve Berman (skit)',
@@ -246,6 +272,7 @@ export const musicsEminem1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'The Way I Am',
@@ -255,6 +282,7 @@ export const musicsEminem1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'The Real Slim Shady',
@@ -264,6 +292,7 @@ export const musicsEminem1: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Remember Me?',
@@ -273,6 +302,7 @@ export const musicsEminem1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "I'm Back",
@@ -282,6 +312,7 @@ export const musicsEminem1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Marshall Mathers',
@@ -291,6 +322,7 @@ export const musicsEminem1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Ken Kaniff (skit)',
@@ -300,6 +332,7 @@ export const musicsEminem1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Drug Ballad',
@@ -309,6 +342,7 @@ export const musicsEminem1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Amityville',
@@ -318,6 +352,7 @@ export const musicsEminem1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Bitch Please II',
@@ -327,6 +362,7 @@ export const musicsEminem1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Kim',
@@ -336,6 +372,7 @@ export const musicsEminem1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Under the Influence',
@@ -345,6 +382,7 @@ export const musicsEminem1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Criminal',
@@ -354,6 +392,7 @@ export const musicsEminem1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   // Album : The Eminem Show (2002) - Eminem
@@ -365,6 +404,7 @@ export const musicsEminem1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'White America',
@@ -374,6 +414,7 @@ export const musicsEminem1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Business',
@@ -383,6 +424,7 @@ export const musicsEminem1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Cleanin' Out My Closet",
@@ -392,6 +434,7 @@ export const musicsEminem1: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Square Dance',
@@ -401,6 +444,7 @@ export const musicsEminem1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'The Kiss (skit)',
@@ -410,6 +454,7 @@ export const musicsEminem1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Soldier',
@@ -419,6 +464,7 @@ export const musicsEminem1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Say Goodbye Hollywood',
@@ -428,6 +474,7 @@ export const musicsEminem1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Drips',
@@ -437,6 +484,7 @@ export const musicsEminem1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Without Me',
@@ -446,6 +494,7 @@ export const musicsEminem1: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Paul Rosenberg (skit)',
@@ -455,6 +504,7 @@ export const musicsEminem1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Sing for the Moment',
@@ -464,6 +514,7 @@ export const musicsEminem1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Superman',
@@ -473,6 +524,7 @@ export const musicsEminem1: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Hailie's Song",
@@ -482,6 +534,7 @@ export const musicsEminem1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Steve Berman (skit)',
@@ -491,6 +544,7 @@ export const musicsEminem1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'When the Music Stops',
@@ -500,6 +554,7 @@ export const musicsEminem1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Say What You Say',
@@ -509,6 +564,7 @@ export const musicsEminem1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "'Till I Collapse",
@@ -518,6 +574,7 @@ export const musicsEminem1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "My Dad's Gone Crazy",
@@ -527,6 +584,7 @@ export const musicsEminem1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Curtains Close (skit)',
@@ -536,6 +594,7 @@ export const musicsEminem1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   // Album : Encore (2004) - Eminem
@@ -547,6 +606,7 @@ export const musicsEminem1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Evil Deeds',
@@ -556,6 +616,7 @@ export const musicsEminem1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Never Enough',
@@ -565,6 +626,7 @@ export const musicsEminem1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Yellow Brick Road',
@@ -574,6 +636,7 @@ export const musicsEminem1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Like Toy Soldiers',
@@ -583,6 +646,7 @@ export const musicsEminem1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Mosh',
@@ -592,6 +656,7 @@ export const musicsEminem1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Puke',
@@ -601,6 +666,7 @@ export const musicsEminem1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'My 1st Single',
@@ -610,6 +676,7 @@ export const musicsEminem1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Paul (skit)',
@@ -619,6 +686,7 @@ export const musicsEminem1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Rain Man',
@@ -628,6 +696,7 @@ export const musicsEminem1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Big Weenie',
@@ -637,6 +706,7 @@ export const musicsEminem1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Em Calls Paul (skit)',
@@ -646,6 +716,7 @@ export const musicsEminem1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Just Lose It',
@@ -655,6 +726,7 @@ export const musicsEminem1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Ass Like That',
@@ -664,6 +736,7 @@ export const musicsEminem1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Spend Some Time',
@@ -673,6 +746,7 @@ export const musicsEminem1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Mockingbird',
@@ -682,6 +756,7 @@ export const musicsEminem1: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Crazy in Love',
@@ -691,6 +766,7 @@ export const musicsEminem1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'One Shot 2 Shot',
@@ -700,6 +776,7 @@ export const musicsEminem1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Final Thought (skit)',
@@ -709,6 +786,7 @@ export const musicsEminem1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Encore/Curtains Down (skit)',
@@ -718,6 +796,7 @@ export const musicsEminem1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   // Autres sorties
@@ -729,6 +808,7 @@ export const musicsEminem1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "When I'm Gone",
@@ -738,6 +818,7 @@ export const musicsEminem1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Go To Sleep',
@@ -747,6 +828,7 @@ export const musicsEminem1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Higher',
@@ -756,6 +838,7 @@ export const musicsEminem1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Beautiful Pain',
@@ -765,6 +848,7 @@ export const musicsEminem1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Zeus (feat. White Gold)',
@@ -774,6 +858,7 @@ export const musicsEminem1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Groundhog Day',
@@ -783,6 +868,7 @@ export const musicsEminem1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Desperation',
@@ -792,5 +878,6 @@ export const musicsEminem1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 ];

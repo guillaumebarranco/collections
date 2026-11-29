@@ -9,6 +9,7 @@ export const musicsBeyonce: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Crazy In Love (feat. Jay-Z)',
@@ -18,6 +19,7 @@ export const musicsBeyonce: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Single Ladies (Put a Ring on It)',
@@ -27,6 +29,7 @@ export const musicsBeyonce: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Halo',
@@ -36,6 +39,7 @@ export const musicsBeyonce: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Survivor',
@@ -45,5 +49,6 @@ export const musicsBeyonce: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 ];

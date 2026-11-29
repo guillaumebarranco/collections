@@ -10,6 +10,7 @@ export const musicsDisiz2: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Alors tu veux rapper ? / Flowmatic',
@@ -19,6 +20,7 @@ export const musicsDisiz2: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Bête de bombe 4',
@@ -28,6 +30,7 @@ export const musicsDisiz2: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "C'est la vérité",
@@ -37,6 +40,7 @@ export const musicsDisiz2: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Quand le peuple va se lever',
@@ -46,6 +50,7 @@ export const musicsDisiz2: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Odyssée',
@@ -55,6 +60,7 @@ export const musicsDisiz2: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "...Derrière l'arbre (interlude)",
@@ -64,6 +70,7 @@ export const musicsDisiz2: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'L.O.V.E.',
@@ -73,6 +80,7 @@ export const musicsDisiz2: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Papa lova',
@@ -82,6 +90,7 @@ export const musicsDisiz2: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Le temps précieux',
@@ -91,6 +100,7 @@ export const musicsDisiz2: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: '27 octobre',
@@ -100,6 +110,7 @@ export const musicsDisiz2: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Il est déjà trop tard',
@@ -109,6 +120,7 @@ export const musicsDisiz2: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "J'ai changé",
@@ -118,6 +130,7 @@ export const musicsDisiz2: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Le monde sur mesure',
@@ -127,6 +140,7 @@ export const musicsDisiz2: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Disiz the end.',
@@ -136,6 +150,7 @@ export const musicsDisiz2: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   // Album : Dans le Ventre du Crocodile (2010) - Disiz Peter Punk
@@ -147,6 +162,7 @@ export const musicsDisiz2: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Dans le ventre du crocodile',
@@ -156,6 +172,7 @@ export const musicsDisiz2: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Rien comme les autres',
@@ -165,6 +182,7 @@ export const musicsDisiz2: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Yeah Yeah Yeah',
@@ -174,6 +192,7 @@ export const musicsDisiz2: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Je t'aime mais je te quitte",
@@ -183,6 +202,7 @@ export const musicsDisiz2: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Jolies planètes',
@@ -192,6 +212,7 @@ export const musicsDisiz2: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Faire la mer',
@@ -201,6 +222,7 @@ export const musicsDisiz2: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Trans-Mauritania',
@@ -210,6 +232,7 @@ export const musicsDisiz2: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Problème XXX',
@@ -219,6 +242,7 @@ export const musicsDisiz2: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Les monstres',
@@ -228,6 +252,7 @@ export const musicsDisiz2: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Paradoxe',
@@ -237,6 +262,7 @@ export const musicsDisiz2: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'La luciole',
@@ -246,6 +272,7 @@ export const musicsDisiz2: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Les équilibristes (Bonus Track)',
@@ -255,6 +282,7 @@ export const musicsDisiz2: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   // Album : Lucide (2012) - Disiz
   {
@@ -265,6 +293,7 @@ export const musicsDisiz2: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Moïse',
@@ -274,6 +303,7 @@ export const musicsDisiz2: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "J'ai la haine",
@@ -283,6 +313,7 @@ export const musicsDisiz2: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Mon amour',
@@ -292,6 +323,7 @@ export const musicsDisiz2: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Un frigo un cœur et des couilles',
@@ -301,6 +333,7 @@ export const musicsDisiz2: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Bête de bombe 5',
@@ -310,6 +343,7 @@ export const musicsDisiz2: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Gagne pain',
@@ -319,6 +353,7 @@ export const musicsDisiz2: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Validé',
@@ -328,6 +363,7 @@ export const musicsDisiz2: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   // Album : Extra-Lucide (2012) - Disiz
@@ -339,6 +375,7 @@ export const musicsDisiz2: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Combien de temps ?',
@@ -348,6 +385,7 @@ export const musicsDisiz2: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Everything',
@@ -357,6 +395,7 @@ export const musicsDisiz2: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Best day',
@@ -366,6 +405,7 @@ export const musicsDisiz2: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Pour l'homme",
@@ -375,6 +415,7 @@ export const musicsDisiz2: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Extra-lucide',
@@ -384,6 +425,7 @@ export const musicsDisiz2: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Tu brilles',
@@ -393,6 +435,7 @@ export const musicsDisiz2: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Toussa toussa (Remix)',
@@ -402,6 +445,7 @@ export const musicsDisiz2: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Go Go Gadget',
@@ -411,6 +455,7 @@ export const musicsDisiz2: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Porte disparue',
@@ -420,6 +465,7 @@ export const musicsDisiz2: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Actarus',
@@ -429,6 +475,7 @@ export const musicsDisiz2: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Je les garde',
@@ -438,6 +485,7 @@ export const musicsDisiz2: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Les bienveillants',
@@ -453,6 +501,7 @@ export const musicsDisiz2: UserMusic[] = [
         lastUpdated: '2026-11-20T17:22',
       },
     ],
+    ratingComment: '',
   },
   {
     title: "C'est ma tournée",
@@ -462,6 +511,7 @@ export const musicsDisiz2: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Fête foraine',
@@ -471,6 +521,7 @@ export const musicsDisiz2: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Salauds d'pauvres",
@@ -480,6 +531,7 @@ export const musicsDisiz2: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Les moyens du bord',
@@ -489,6 +541,7 @@ export const musicsDisiz2: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Fukushima',
@@ -498,6 +551,7 @@ export const musicsDisiz2: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Life is good',
@@ -507,6 +561,7 @@ export const musicsDisiz2: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Polyuréthane (Plastic life)',
@@ -516,6 +571,7 @@ export const musicsDisiz2: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Bullshitter',
@@ -525,6 +581,7 @@ export const musicsDisiz2: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Coeur Gangster',
@@ -534,6 +591,7 @@ export const musicsDisiz2: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Prélude A La Rébellion Des Coeurs',
@@ -543,6 +601,7 @@ export const musicsDisiz2: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   // Album : Transe-Lucide (2014) - Disiz
@@ -554,6 +613,7 @@ export const musicsDisiz2: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Banlieusard Syndrome',
@@ -563,6 +623,7 @@ export const musicsDisiz2: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Miskine',
@@ -572,6 +633,7 @@ export const musicsDisiz2: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Kamikaze',
@@ -581,6 +643,7 @@ export const musicsDisiz2: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Rap Genius',
@@ -590,6 +653,7 @@ export const musicsDisiz2: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Fuck Les Problèmes',
@@ -599,6 +663,7 @@ export const musicsDisiz2: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'MC Kissinger',
@@ -608,6 +673,7 @@ export const musicsDisiz2: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Spirales',
@@ -617,6 +683,7 @@ export const musicsDisiz2: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Burn Out (Sayonara)',
@@ -626,6 +693,7 @@ export const musicsDisiz2: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Eau (Interlude)',
@@ -635,6 +703,7 @@ export const musicsDisiz2: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'King of Cool',
@@ -644,6 +713,7 @@ export const musicsDisiz2: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Kadija',
@@ -653,6 +723,7 @@ export const musicsDisiz2: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Echo',
@@ -662,6 +733,7 @@ export const musicsDisiz2: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Ciel (Interlude)',
@@ -671,6 +743,7 @@ export const musicsDisiz2: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Luv (Prends Le Risque)',
@@ -680,6 +753,7 @@ export const musicsDisiz2: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Complexité Française',
@@ -689,6 +763,7 @@ export const musicsDisiz2: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Happy End',
@@ -698,6 +773,7 @@ export const musicsDisiz2: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Lotus',
@@ -707,5 +783,6 @@ export const musicsDisiz2: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 ];

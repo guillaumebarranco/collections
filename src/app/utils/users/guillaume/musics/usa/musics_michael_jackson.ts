@@ -9,6 +9,7 @@ export const musicsMichaelJackson: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Smooth Criminal',
@@ -18,6 +19,7 @@ export const musicsMichaelJackson: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Beat It',
@@ -27,6 +29,7 @@ export const musicsMichaelJackson: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Billie Jean',
@@ -36,6 +39,7 @@ export const musicsMichaelJackson: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Thriller',
@@ -45,6 +49,7 @@ export const musicsMichaelJackson: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Bad',
@@ -54,5 +59,6 @@ export const musicsMichaelJackson: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 ];

@@ -10,6 +10,7 @@ export const musicsKamini: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Un P'tit Coup de Motherfuck",
@@ -19,6 +20,7 @@ export const musicsKamini: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Psychostar Show',
@@ -28,6 +30,7 @@ export const musicsKamini: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Chevalier',
@@ -37,6 +40,7 @@ export const musicsKamini: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Frustration',
@@ -46,6 +50,7 @@ export const musicsKamini: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Bien Gamin',
@@ -55,6 +60,7 @@ export const musicsKamini: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "J'suis Blanc",
@@ -64,6 +70,7 @@ export const musicsKamini: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Psychostar World',
@@ -73,6 +80,7 @@ export const musicsKamini: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Schizophrène',
@@ -82,6 +90,7 @@ export const musicsKamini: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Faisons Quéquette',
@@ -91,6 +100,7 @@ export const musicsKamini: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Le Déni',
@@ -100,6 +110,7 @@ export const musicsKamini: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Petits Patelins',
@@ -109,6 +120,7 @@ export const musicsKamini: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   // Album : Extraterrien (2015) - Kamini
@@ -120,6 +132,7 @@ export const musicsKamini: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Parce qu'on est Con",
@@ -129,6 +142,7 @@ export const musicsKamini: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'La Bagarre',
@@ -138,6 +152,7 @@ export const musicsKamini: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'En ce moment même',
@@ -147,6 +162,7 @@ export const musicsKamini: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Y'a l'Aziz",
@@ -156,6 +172,7 @@ export const musicsKamini: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Ça c'est Showbizz",
@@ -165,6 +182,7 @@ export const musicsKamini: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Faut que ça Fuck',
@@ -174,6 +192,7 @@ export const musicsKamini: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'La Maladie des Hommes',
@@ -183,6 +202,7 @@ export const musicsKamini: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Interlude',
@@ -192,6 +212,7 @@ export const musicsKamini: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Les Gens',
@@ -201,6 +222,7 @@ export const musicsKamini: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Night Club System',
@@ -210,6 +232,7 @@ export const musicsKamini: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Ovni',
@@ -219,6 +242,7 @@ export const musicsKamini: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Ce que j'aurais aimé être",
@@ -228,6 +252,7 @@ export const musicsKamini: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Son de l'Campagne dans ta Gueule",
@@ -237,5 +262,6 @@ export const musicsKamini: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 ];

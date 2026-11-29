@@ -10,6 +10,7 @@ export const musicsKeryJames: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   // Album : À l'ombre du show business (2008)
@@ -21,6 +22,7 @@ export const musicsKeryJames: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   // Album : Réel (2009)
@@ -32,6 +34,7 @@ export const musicsKeryJames: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Le respect du silence (feat. Le Rat Luciano)',
@@ -41,6 +44,7 @@ export const musicsKeryJames: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   // Album : Dernier MC (2013)
@@ -52,6 +56,7 @@ export const musicsKeryJames: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Vent d'État",
@@ -61,6 +66,7 @@ export const musicsKeryJames: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "À l'horizon (feat. Corneille)",
@@ -70,6 +76,7 @@ export const musicsKeryJames: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Y'a rien (feat. Niro)",
@@ -79,6 +86,7 @@ export const musicsKeryJames: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Quatre Saisons',
@@ -88,6 +96,7 @@ export const musicsKeryJames: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Love Music',
@@ -97,6 +106,7 @@ export const musicsKeryJames: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "94 c'est le Barça",
@@ -106,6 +116,7 @@ export const musicsKeryJames: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'La vie en rêve (feat. Zaho)',
@@ -115,6 +126,7 @@ export const musicsKeryJames: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Jamais sans mon poto',
@@ -124,6 +136,7 @@ export const musicsKeryJames: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Le mystère féminin (feat. Imany)',
@@ -133,6 +146,7 @@ export const musicsKeryJames: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'La mort qui va avec...',
@@ -142,6 +156,7 @@ export const musicsKeryJames: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Des mots (feat. LFDV aka Laura Léda)',
@@ -151,6 +166,7 @@ export const musicsKeryJames: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Contre nous (feat. La Ligue: Médine et Youssoupha)',
@@ -160,6 +176,7 @@ export const musicsKeryJames: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Constat Amer',
@@ -169,6 +186,7 @@ export const musicsKeryJames: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Post Scriptum (écrit par Brav)',
@@ -178,6 +196,7 @@ export const musicsKeryJames: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Parti de loin (feat. Kenyon Dixon)',
@@ -187,6 +206,7 @@ export const musicsKeryJames: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: '9Trap Music',
@@ -196,6 +216,7 @@ export const musicsKeryJames: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Soldier (feat. Capleton)',
@@ -205,6 +226,7 @@ export const musicsKeryJames: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title:
@@ -215,6 +237,7 @@ export const musicsKeryJames: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   // Album : Mouhammad Alix (2016)
@@ -226,6 +249,7 @@ export const musicsKeryJames: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Douleur ébène',
@@ -235,6 +259,7 @@ export const musicsKeryJames: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Pense à moi (featuring Madame Monsieur)',
@@ -244,6 +269,7 @@ export const musicsKeryJames: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Jamais (featuring Nov)',
@@ -253,6 +279,7 @@ export const musicsKeryJames: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'La rue ça fait mal',
@@ -262,6 +289,7 @@ export const musicsKeryJames: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Des morceaux de nous (featuring Cléo)',
@@ -271,6 +299,7 @@ export const musicsKeryJames: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "D'où j'viens",
@@ -280,6 +309,7 @@ export const musicsKeryJames: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Prends le temps (featuring Faada Freddy)',
@@ -289,6 +319,7 @@ export const musicsKeryJames: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Paradoxal (featuring Cléo)',
@@ -298,6 +329,7 @@ export const musicsKeryJames: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Rue de la peine (featuring Toma)',
@@ -307,6 +339,7 @@ export const musicsKeryJames: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Vivre ou mourir ensemble',
@@ -316,6 +349,7 @@ export const musicsKeryJames: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Musique nègre (featuring Lino & Youssoupha)',
@@ -325,6 +359,7 @@ export const musicsKeryJames: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Ailleurs (featuring Toma)',
@@ -334,6 +369,7 @@ export const musicsKeryJames: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "N'importe quoi",
@@ -343,6 +379,7 @@ export const musicsKeryJames: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Racailles',
@@ -352,6 +389,7 @@ export const musicsKeryJames: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "J'suis pas un héros",
@@ -361,6 +399,7 @@ export const musicsKeryJames: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   // Autres sorties
@@ -372,6 +411,7 @@ export const musicsKeryJames: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Jeune Demoiselle',
@@ -381,6 +421,7 @@ export const musicsKeryJames: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'A la Ideal J',
@@ -390,5 +431,6 @@ export const musicsKeryJames: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 ];

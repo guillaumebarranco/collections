@@ -9,6 +9,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Changement',
@@ -18,6 +19,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Soirée ratée',
@@ -27,6 +29,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Différent',
@@ -36,6 +39,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'No Life',
@@ -45,6 +49,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Pour le pire',
@@ -54,6 +59,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Perdu d'avance",
@@ -63,6 +69,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Gros poisson dans une petite mare',
@@ -72,6 +79,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Logo dans le ciel',
@@ -81,6 +89,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: '50 pour cent',
@@ -90,6 +99,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Jimmy Punchline',
@@ -99,6 +109,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Entre bien et mal (feat. Gringe)',
@@ -108,6 +119,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Courez courez',
@@ -117,6 +129,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "La peur de l'échec (feat. Ron Thal)",
@@ -126,6 +139,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Raelsan',
@@ -135,6 +149,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Le Chant des sirènes',
@@ -144,6 +159,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Plus rien ne m'étonne",
@@ -153,6 +169,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Mauvaise idée',
@@ -162,6 +179,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Double vie',
@@ -171,6 +189,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Finir mal',
@@ -180,6 +199,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Si seul',
@@ -189,6 +209,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Des trous dans la tête',
@@ -198,6 +219,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'La Petite Marchande de porte-clefs',
@@ -207,6 +229,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: '1990',
@@ -216,6 +239,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: '2010',
@@ -225,6 +249,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'La Morale',
@@ -234,6 +259,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Elle viendra quand même',
@@ -243,6 +269,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Suicide social',
@@ -252,6 +279,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'La Terre est ronde',
@@ -261,6 +289,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Ils sont cools',
@@ -270,6 +299,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'San',
@@ -279,6 +309,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'La fête est finie',
@@ -288,6 +319,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Basique',
@@ -297,6 +329,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Tout va bien',
@@ -306,6 +339,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Défaite de famille',
@@ -315,6 +349,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'La lumière',
@@ -324,6 +359,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Bonne meuf',
@@ -333,6 +369,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Zone',
@@ -342,6 +379,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Dans ma ville, on traîne',
@@ -351,6 +389,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'La pluie',
@@ -360,6 +399,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Paradis',
@@ -369,6 +409,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Quand est-ce que ça s'arrête",
@@ -378,6 +419,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Christophe',
@@ -387,6 +429,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Notes pour trop tard',
@@ -396,6 +439,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Rêves bizarres',
@@ -405,6 +449,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Fantômes',
@@ -414,6 +459,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Discipline',
@@ -423,6 +469,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Adieu les filles',
@@ -432,6 +479,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Tout ce que je sais',
@@ -441,6 +489,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Épilogue',
@@ -450,6 +499,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Mes grands-parents',
@@ -459,6 +509,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Excuses ou mensonges',
@@ -468,6 +519,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'La famille, la famille',
@@ -477,6 +529,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Dis-moi',
@@ -486,6 +539,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Shonen',
@@ -495,6 +549,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'La Quête',
@@ -504,6 +559,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "L'odeur de l'essence",
@@ -513,6 +569,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Du propre',
@@ -522,6 +579,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Rêve mieux',
@@ -531,6 +589,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Bébéboa',
@@ -540,6 +599,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Manifeste',
@@ -549,6 +609,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Dernier verre',
@@ -558,6 +619,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Ensemble',
@@ -567,6 +629,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Casseurs Flowters Infinity',
@@ -576,6 +639,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Athéna',
@@ -585,6 +649,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Baise le monde',
@@ -594,6 +659,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Jour meilleur',
@@ -603,6 +669,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Seul avec du monde autour',
@@ -612,6 +679,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Civilisation',
@@ -621,6 +689,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Intro Civilisation perdue',
@@ -630,6 +699,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Les aventures de Minisan',
@@ -639,6 +709,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Toujours perdu quand même',
@@ -648,6 +719,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Juste un dernier',
@@ -657,6 +729,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Ok... Super...',
@@ -666,6 +739,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Ah la France',
@@ -675,6 +749,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Point de rupture',
@@ -684,6 +759,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Nous contre le monde',
@@ -693,6 +769,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Évidemment',
@@ -702,6 +779,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'On a gagné',
@@ -711,6 +789,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Le pacte',
@@ -720,6 +799,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Plus rien (feat. Lilas)',
@@ -729,6 +809,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Ailleurs',
@@ -738,6 +819,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Boss',
@@ -747,6 +829,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Deux et demi',
@@ -756,6 +839,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Osaka',
@@ -765,6 +849,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Encore une fois (feat. Yamê)',
@@ -774,6 +859,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Internet',
@@ -783,6 +869,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Dans quelques mois',
@@ -792,6 +879,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Oulalalala (feat. Fifty Fifty)',
@@ -801,6 +889,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Tellement d'amis",
@@ -810,6 +899,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'La petite voix',
@@ -819,6 +909,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Sama',
@@ -828,6 +919,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Soleil levant (feat. SDM)',
@@ -837,6 +929,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Les monstres',
@@ -846,6 +939,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Épiphanie',
@@ -855,6 +949,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Yoroï (feat. Thomas Bangalter)',
@@ -864,6 +959,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Qui dit mieux (feat. Orelsan, Vald & Suikon Blaz AD)',
@@ -873,6 +969,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Bête de bombe 4',
@@ -882,6 +979,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "J'ai changé",
@@ -891,6 +989,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Toussa Toussa',
@@ -900,6 +999,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Moïse',
@@ -909,6 +1009,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Coda vide',
@@ -918,6 +1019,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Combien de temps ?',
@@ -927,6 +1029,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Everything',
@@ -936,6 +1039,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Best day',
@@ -945,6 +1049,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Pour l'homme",
@@ -954,6 +1059,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Extra-lucide',
@@ -963,6 +1069,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Tu brilles',
@@ -972,6 +1079,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Toussa toussa (Remix)',
@@ -981,6 +1089,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Go Go Gadget',
@@ -990,6 +1099,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Porte disparue',
@@ -999,6 +1109,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Actarus',
@@ -1008,6 +1119,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Je les garde',
@@ -1017,6 +1129,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Les bienveillants',
@@ -1026,6 +1139,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "C'est ma tournée",
@@ -1035,6 +1149,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Fête foraine',
@@ -1044,6 +1159,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Salauds d'pauvres",
@@ -1053,6 +1169,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Les moyens du bord',
@@ -1062,6 +1179,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Fukushima',
@@ -1071,6 +1189,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Life is good',
@@ -1080,6 +1199,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Polyuréthane (Plastic life)',
@@ -1089,6 +1209,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Bullshitter',
@@ -1098,6 +1219,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Coeur Gangster',
@@ -1107,6 +1229,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Prélude A La Rébellion Des Coeurs',
@@ -1116,6 +1239,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Terre (Intro)',
@@ -1125,6 +1249,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Banlieusard Syndrome',
@@ -1134,6 +1259,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Miskine',
@@ -1143,6 +1269,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Kamikaze',
@@ -1152,6 +1279,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Rap Genius',
@@ -1161,6 +1289,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Fuck Les Problèmes',
@@ -1170,6 +1299,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'MC Kissinger',
@@ -1179,6 +1309,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Spirales',
@@ -1188,6 +1319,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Burn Out (Sayonara)',
@@ -1197,6 +1329,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Eau (Interlude)',
@@ -1206,6 +1339,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'King of Cool',
@@ -1215,6 +1349,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Kadija',
@@ -1224,6 +1359,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Echo',
@@ -1233,6 +1369,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Ciel (Interlude)',
@@ -1242,6 +1379,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Luv (Prends Le Risque)',
@@ -1251,6 +1389,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Complexité Française',
@@ -1260,6 +1399,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Happy End',
@@ -1269,6 +1409,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Lotus',
@@ -1278,6 +1419,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Basic Instinct',
@@ -1287,6 +1429,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Comme un rappeur (Wa ever)',
@@ -1296,6 +1439,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Oto Moto',
@@ -1305,6 +1449,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Abuzeur',
@@ -1314,6 +1459,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'En réunion',
@@ -1323,6 +1469,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Arrête la voiture / Elle attend son fils',
@@ -1332,6 +1479,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Un jour j'ai fait un tag",
@@ -1341,6 +1489,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Bitchiz',
@@ -1350,6 +1499,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Bonnie sans Clyde',
@@ -1359,6 +1509,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Souveraine',
@@ -1368,6 +1519,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'La promesse',
@@ -1377,6 +1529,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Chaque week-end',
@@ -1386,6 +1539,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Les 10 Commandements du MC',
@@ -1395,6 +1549,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Bête de bombe 6',
@@ -1404,6 +1559,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Heureusement',
@@ -1413,6 +1569,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "On s'comprend pas",
@@ -1422,6 +1579,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Year of the Dragon (Bonus Track)',
@@ -1431,6 +1589,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Malcolm (Bonus Track)',
@@ -1440,6 +1599,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'CASINO',
@@ -1449,6 +1609,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'RENCONTRE',
@@ -1458,6 +1619,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Atlantis',
@@ -1467,6 +1629,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Gangsta',
@@ -1476,6 +1639,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Quand même',
@@ -1485,6 +1649,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Jeunesse influençable',
@@ -1494,6 +1659,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Monsieur tout le monde',
@@ -1503,6 +1669,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'La cour des grands',
@@ -1512,6 +1679,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "C'est qui ces deux-là ?",
@@ -1521,6 +1689,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Comme d'hab",
@@ -1530,6 +1699,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Le bouchon',
@@ -1539,6 +1709,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Marco',
@@ -1548,6 +1719,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "J'attends la vague (solo Bigflo)",
@@ -1557,6 +1729,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Raccroche',
@@ -1566,6 +1739,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Le cordon',
@@ -1575,6 +1749,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Aujourd'hui",
@@ -1584,6 +1759,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Ça coûte rien',
@@ -1593,6 +1769,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Le bijoutier',
@@ -1602,6 +1779,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Nous aussi',
@@ -1611,6 +1789,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Nik ta mère',
@@ -1620,6 +1799,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Le philosophe sans la barbe (solo Oli)',
@@ -1629,6 +1809,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Miroir',
@@ -1638,6 +1819,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "C'est pas du rap…",
@@ -1647,6 +1829,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Mytho',
@@ -1656,6 +1839,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'À mon retour',
@@ -1665,6 +1849,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Début d'empire",
@@ -1674,6 +1859,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Demain c'est nous",
@@ -1683,6 +1869,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'La tempête',
@@ -1692,6 +1879,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Du disque dur au disque d'or",
@@ -1701,6 +1889,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "C'est que le début",
@@ -1710,6 +1899,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Pourquoi pas nous ?',
@@ -1719,6 +1909,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Héritage',
@@ -1728,6 +1919,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'La vraie vie',
@@ -1737,6 +1929,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Alors alors',
@@ -1746,6 +1939,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Personne',
@@ -1755,6 +1949,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Sal*pe !',
@@ -1764,6 +1959,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Trop tard',
@@ -1773,6 +1969,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Papa',
@@ -1782,6 +1979,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Répondez-moi',
@@ -1791,6 +1989,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Olivio (solo Oli)',
@@ -1800,6 +1999,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'La vie normale',
@@ -1809,6 +2009,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Autre part',
@@ -1818,6 +2019,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Dommage',
@@ -1827,6 +2029,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Ça va trop vite',
@@ -1836,6 +2039,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Sac à dos',
@@ -1845,6 +2049,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Dans mon lit',
@@ -1854,6 +2059,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Je suis',
@@ -1863,6 +2069,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Toulouse',
@@ -1872,6 +2079,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Cigarette',
@@ -1881,6 +2089,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Dites rien à ma mère',
@@ -1890,6 +2099,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Pour un pote',
@@ -1899,6 +2109,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Nous aussi 2',
@@ -1908,6 +2119,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Plus tard',
@@ -1917,6 +2129,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Demain',
@@ -1926,6 +2139,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Rentrez chez vous',
@@ -1935,6 +2149,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Bienvenue chez moi',
@@ -1944,6 +2159,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Maman',
@@ -1953,6 +2169,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'La seule',
@@ -1962,6 +2179,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Florian',
@@ -1971,6 +2189,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Ferme les yeux',
@@ -1980,6 +2199,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Rendez-vous là-haut',
@@ -1989,6 +2209,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Sur la lune',
@@ -1998,6 +2219,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "C'est que du rap",
@@ -2007,6 +2229,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Château de sable',
@@ -2016,6 +2239,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Il est où ton frère ?',
@@ -2025,6 +2249,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'La vie de rêve',
@@ -2034,6 +2259,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "La vie d'après",
@@ -2043,6 +2269,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "J'étais pas là",
@@ -2052,6 +2279,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Bons élèves',
@@ -2061,6 +2289,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Booba',
@@ -2070,6 +2299,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Tant pis ou tant mieux',
@@ -2079,6 +2309,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Trust Myself',
@@ -2088,6 +2319,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Super-héros',
@@ -2097,6 +2329,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Fan',
@@ -2106,6 +2339,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Coup de vieux',
@@ -2115,6 +2349,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Lili',
@@ -2124,6 +2359,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Une belle chanson',
@@ -2133,6 +2369,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Ça va beaucoup trop vite',
@@ -2142,6 +2379,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'José et Amar',
@@ -2151,6 +2389,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Le son préféré de mes potes',
@@ -2160,6 +2399,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Sacré bordel',
@@ -2169,6 +2409,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Trèfle',
@@ -2178,6 +2419,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'La familia',
@@ -2187,6 +2429,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Copier / Coller',
@@ -2196,6 +2439,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Les gens tristes',
@@ -2205,6 +2449,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Dernière',
@@ -2214,6 +2459,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Sans transition',
@@ -2223,6 +2469,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Stade',
@@ -2232,6 +2479,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Promesses',
@@ -2241,6 +2489,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Insolent 1',
@@ -2250,6 +2499,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Insolent 2',
@@ -2259,6 +2509,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Insolent 3',
@@ -2268,6 +2519,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Insolent 4',
@@ -2277,6 +2529,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Insolent 5',
@@ -2286,6 +2539,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Tandem',
@@ -2295,6 +2549,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: '30 ans',
@@ -2304,6 +2559,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Coup de Blues / Soleil',
@@ -2313,6 +2569,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Martin Eden',
@@ -2322,6 +2579,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Mon âme',
@@ -2331,6 +2589,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Le horla',
@@ -2340,6 +2599,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Nique les clones, Pt. II',
@@ -2349,6 +2609,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Rêve d'avoir des rêves",
@@ -2358,6 +2619,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Tempête',
@@ -2367,6 +2629,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Égérie',
@@ -2376,6 +2639,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Reuf',
@@ -2385,6 +2649,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'La moue des morts',
@@ -2394,6 +2659,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Laisse aller',
@@ -2403,6 +2669,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'On verra',
@@ -2412,6 +2679,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Ma dope',
@@ -2421,6 +2689,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Jeux d'ombres",
@@ -2430,6 +2699,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Elle en avait envie',
@@ -2439,6 +2709,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Princesse',
@@ -2448,6 +2719,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Risibles amours/Des astres',
@@ -2457,6 +2729,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Point d'interrogation",
@@ -2466,6 +2739,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Être humain',
@@ -2475,6 +2749,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Humanoïde',
@@ -2484,6 +2759,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Mauvaise graine',
@@ -2493,6 +2769,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Squa',
@@ -2502,6 +2779,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Réalité augmentée',
@@ -2511,6 +2789,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Avant tu riais',
@@ -2520,6 +2799,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Esquimaux',
@@ -2529,6 +2809,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'O.D',
@@ -2538,6 +2819,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Vinyle',
@@ -2547,6 +2829,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Saturne',
@@ -2556,6 +2839,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Galatée',
@@ -2565,6 +2849,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Le regard des gens',
@@ -2574,6 +2859,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Programmé',
@@ -2583,6 +2869,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Besoin de sens',
@@ -2592,6 +2879,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Nekketsu',
@@ -2601,6 +2889,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Les Étoiles vagabondes',
@@ -2610,6 +2899,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Alunissons',
@@ -2619,6 +2909,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Cheum',
@@ -2628,6 +2919,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Natsukashii',
@@ -2637,6 +2929,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Takotsubo',
@@ -2646,6 +2939,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Menteur menteur',
@@ -2655,6 +2949,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Écrire',
@@ -2664,6 +2959,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Ciel noir',
@@ -2673,6 +2969,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "L'Air du temps",
@@ -2682,6 +2979,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'De mon mieux',
@@ -2691,6 +2989,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Le Bruit qui court',
@@ -2700,6 +2999,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Elle pleut',
@@ -2709,6 +3009,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Dans l'univers",
@@ -2718,6 +3019,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Premier Pas',
@@ -2727,6 +3029,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Dernier Soupir',
@@ -2736,6 +3039,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Tricheur',
@@ -2745,6 +3049,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Voyage léger',
@@ -2754,6 +3059,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Interlude Fifty',
@@ -2763,6 +3069,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Compte les hommes',
@@ -2772,6 +3079,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Oui et non',
@@ -2781,6 +3089,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Koala mouillé',
@@ -2790,6 +3099,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Jeux vidéo et débats',
@@ -2799,6 +3109,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Ken Kaneki',
@@ -2808,6 +3119,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Cdglaxjfkhndath',
@@ -2817,6 +3129,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Rouge à lèvres',
@@ -2826,6 +3139,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Sous les nuages',
@@ -2835,6 +3149,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Énergie sombre',
@@ -2844,6 +3159,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Ολά Καλά',
@@ -2853,6 +3169,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Pixels',
@@ -2862,6 +3179,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'De mes cendres',
@@ -2871,6 +3189,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Nouvel Homme',
@@ -2880,6 +3199,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Chanson d'amour",
@@ -2889,6 +3209,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Premier rôle',
@@ -2898,6 +3219,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'À la base',
@@ -2907,6 +3229,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "L'Amour",
@@ -2916,6 +3239,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Viens',
@@ -2925,6 +3249,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "J'ai changé",
@@ -2934,6 +3259,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Menace de mort',
@@ -2943,6 +3269,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Histoires vraies',
@@ -2952,6 +3279,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Irréversible',
@@ -2961,6 +3289,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Les Disques de mon père',
@@ -2970,6 +3299,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "L'enfer c'est les autres",
@@ -2979,6 +3309,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'B.A.O.',
@@ -2988,6 +3319,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Gestelude, Pt. 1',
@@ -2997,6 +3329,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Noir désir',
@@ -3006,6 +3339,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Tout l'amour du monde",
@@ -3015,6 +3349,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Dreamin'",
@@ -3024,6 +3359,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Gestelude, Pt. 2',
@@ -3033,6 +3369,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'La vie est belle',
@@ -3042,6 +3379,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Espérance de vie',
@@ -3051,6 +3389,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: '4h37 (Outro)',
@@ -3060,6 +3399,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Poids plume Remix (Bonus Itunes Version)',
@@ -3069,6 +3409,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'On se connaît (Bonus Version Deluxe)',
@@ -3078,6 +3419,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Où est l'amour ?",
@@ -3087,6 +3429,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Salaam',
@@ -3096,6 +3439,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Points communs',
@@ -3105,6 +3449,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Maman m'a dit",
@@ -3114,6 +3459,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Memento',
@@ -3123,6 +3469,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Love Musik',
@@ -3132,6 +3479,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'À cause de moi',
@@ -3141,6 +3489,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Chanson française',
@@ -3150,6 +3499,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Entourage',
@@ -3159,6 +3509,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Le score',
@@ -3168,6 +3519,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Niquer ma vie',
@@ -3177,6 +3529,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Mannschaft',
@@ -3186,6 +3539,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Black Out',
@@ -3195,6 +3549,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Smile',
@@ -3204,6 +3559,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Négritude',
@@ -3213,6 +3569,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Mourir mille fois',
@@ -3222,6 +3579,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Polaroid experience',
@@ -3231,6 +3589,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'La cassette',
@@ -3240,6 +3599,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Devenir vieux',
@@ -3249,6 +3609,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "M'en aller",
@@ -3258,6 +3619,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Avoir de l'argent",
@@ -3267,6 +3629,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Les sentiments à l'envers",
@@ -3276,6 +3639,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Alléluia / 1989',
@@ -3285,6 +3649,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Par amour',
@@ -3294,6 +3659,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Niama na yo',
@@ -3303,6 +3669,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Devant',
@@ -3312,6 +3679,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Mourir ensemble',
@@ -3321,6 +3689,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Le jour où j'ai arrêté le rap",
@@ -3330,6 +3699,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'HOUSTON - INTRO',
@@ -3339,6 +3709,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'ASTRONAUTE',
@@ -3348,6 +3719,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'SOLAAR PLEURE',
@@ -3357,6 +3729,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'GOSPEL',
@@ -3366,6 +3739,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'KASH',
@@ -3375,6 +3749,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'BAGARRER',
@@ -3384,6 +3759,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'MARYAM',
@@ -3393,6 +3769,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'NEPTUNE TERMINUS',
@@ -3402,6 +3779,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'INTERSTELLAR',
@@ -3411,6 +3789,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'MON ROI',
@@ -3420,6 +3799,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'AMBITION - GUINÉE CONAKRY',
@@ -3429,6 +3809,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'COLLISION',
@@ -3438,6 +3819,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'APRÈS-SOIRÉE',
@@ -3447,6 +3829,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'À CHAQUE JOUR...',
@@ -3456,6 +3839,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'BOOMERANG',
@@ -3465,6 +3849,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'LA FIN DU MONDE',
@@ -3474,6 +3859,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Suprême',
@@ -3483,6 +3869,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Zequin theory',
@@ -3492,6 +3879,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Nouveau karaté',
@@ -3501,6 +3889,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Les Almadies (interlude)',
@@ -3510,6 +3899,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Dieu est grande',
@@ -3519,6 +3909,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Faire mieux',
@@ -3528,6 +3919,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Gospel Molotov',
@@ -3537,6 +3929,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Grand boubou des ancêtres',
@@ -3546,6 +3939,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Prose Combat',
@@ -3555,6 +3949,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Amour Suprême',
@@ -3564,6 +3959,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'God Bless',
@@ -3573,6 +3969,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Gigi',
@@ -3582,6 +3979,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Prier sans crainte',
@@ -3591,6 +3989,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: '14h58 - Casseurs Flowters Opening',
@@ -3600,6 +3999,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: '15h02 - Regarde comme il fait beau (dehors)',
@@ -3609,6 +4009,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: '15h45 - Stupide ! Stupide ! Stupide !',
@@ -3618,6 +4019,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "16h00 - Tu m'dois d'l'oseille",
@@ -3627,6 +4029,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: '16h22 - Deux connards dans un abribus',
@@ -3636,6 +4039,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: '17h04 - Prends des pièces',
@@ -3645,6 +4049,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: '18h30 - Bloqué',
@@ -3654,6 +4059,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: '19h26 - La mort du disque',
@@ -3663,6 +4069,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: '20h08 - Dans la place pour être',
@@ -3672,6 +4079,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: '20h13 - La nouvelle paire',
@@ -3681,6 +4089,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: '22h31 - Fais les backs',
@@ -3690,6 +4099,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: '01h14 - Couplet de Claude (Interlude)',
@@ -3699,6 +4109,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: '01h16 - Les putes et moi',
@@ -3708,6 +4119,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: '01h25 - Johnny Galoche',
@@ -3717,6 +4129,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: '01h47 - Change de pote',
@@ -3726,6 +4139,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "03h53 - Manger c'est tricher",
@@ -3735,6 +4149,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: '04h41 - Greenje et Orselane',
@@ -3744,6 +4159,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: '06h16 - Des histoires à raconter',
@@ -3753,6 +4169,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Nouvelle journée',
@@ -3762,6 +4179,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Au bout du compte',
@@ -3771,6 +4189,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "À l'heure où je me couche",
@@ -3780,6 +4199,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Quand ton père t'engueule",
@@ -3789,6 +4209,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'En boucle',
@@ -3798,6 +4219,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Faut qu'on rentre bosser",
@@ -3807,6 +4229,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Freestyle Radio Phoenix',
@@ -3816,6 +4239,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Le mal est fait',
@@ -3825,6 +4249,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "C'est toujours 2 connards dans un abribus",
@@ -3834,6 +4259,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Pas n'importe quel toon",
@@ -3843,6 +4269,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "J'essaye, j'essaye",
@@ -3852,6 +4279,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Promenade imprévue',
@@ -3861,6 +4289,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Xavier',
@@ -3870,6 +4299,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Wondercash',
@@ -3879,6 +4309,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "On est resté à l'hôtel",
@@ -3888,6 +4319,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Si facile',
@@ -3897,6 +4329,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Inachevés',
@@ -3906,6 +4339,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Quand on descend vers le centre',
@@ -3915,6 +4349,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Intro',
@@ -3924,6 +4359,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Intro',
@@ -3933,6 +4369,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Processus 2003',
@@ -3942,6 +4379,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Visions chaotiques',
@@ -3951,6 +4389,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Gravé dans la roche',
@@ -3960,6 +4399,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Pourquoi',
@@ -3969,6 +4409,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Recette maison',
@@ -3978,6 +4419,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Y'a pas de mérite",
@@ -3987,6 +4429,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Sans (re)pères',
@@ -3996,6 +4439,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Ce que j'ai sur le cœur",
@@ -4005,6 +4449,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: '35 heures',
@@ -4014,6 +4459,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Hall Story',
@@ -4023,6 +4469,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Entre deux',
@@ -4032,6 +4479,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Trop vite (solo Blacko)',
@@ -4041,6 +4489,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Jeteur de pierres',
@@ -4050,6 +4499,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Interlude micro ouvert',
@@ -4059,6 +4509,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Panam All Starz',
@@ -4068,6 +4519,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'S.N.I',
@@ -4077,6 +4529,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Dans mon monde',
@@ -4086,6 +4539,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Trait pour trait',
@@ -4095,6 +4549,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Eldorado',
@@ -4104,6 +4559,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Zamalia (solo Blacko)',
@@ -4113,6 +4569,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Génération Tanguy',
@@ -4122,6 +4579,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Donne tout',
@@ -4131,6 +4589,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "La France (itinéraire d'une polémique) (solo Tunisiano)",
@@ -4140,6 +4599,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Hommes de loi',
@@ -4149,6 +4609,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Il était une foi',
@@ -4158,6 +4619,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Radio',
@@ -4167,6 +4629,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Retour aux sources (solo Aketo)',
@@ -4176,6 +4639,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Elle',
@@ -4185,6 +4649,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Brûle',
@@ -4194,6 +4659,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Fallait que je te dise',
@@ -4203,6 +4669,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "L'École du micro d'argent",
@@ -4212,6 +4679,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Dangereux',
@@ -4221,6 +4689,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Nés sous la même étoile',
@@ -4230,6 +4699,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'La Saga',
@@ -4239,6 +4709,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Petit frère',
@@ -4248,6 +4719,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Elle donne son corps avant son nom',
@@ -4257,6 +4729,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "L'Empire du côté obscur",
@@ -4266,6 +4739,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Regarde',
@@ -4275,6 +4749,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "L'Enfer",
@@ -4284,6 +4759,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Quand tu allais, on revenait',
@@ -4293,6 +4769,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Chez le mac',
@@ -4302,6 +4779,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Un bon son brut pour les truands',
@@ -4311,6 +4789,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Bouger la tête',
@@ -4320,6 +4799,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Un cri court dans la nuit',
@@ -4329,6 +4809,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Libère mon imagination',
@@ -4338,6 +4819,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Demain, c'est loin",
@@ -4347,6 +4829,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Spartiate Spirit',
@@ -4356,6 +4839,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Les raisons de la colère',
@@ -4365,6 +4849,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Tous les saints de la terre',
@@ -4374,6 +4859,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'La part du démon',
@@ -4383,6 +4869,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Benkei et Minamoto',
@@ -4392,6 +4879,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: '4.2.1',
@@ -4401,6 +4889,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Marvel',
@@ -4410,6 +4899,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Misère',
@@ -4419,6 +4909,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "L'Amour qu'on me donne",
@@ -4428,6 +4919,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Habitude',
@@ -4437,6 +4929,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Mon encre, si amère',
@@ -4446,6 +4939,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Debout les braves',
@@ -4455,6 +4949,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Après la fête...',
@@ -4464,6 +4959,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Pain au chocolat',
@@ -4473,6 +4969,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Sombres manœuvres / Manœuvres sombres',
@@ -4482,6 +4979,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Notre dame veille',
@@ -4491,6 +4989,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Dernier coup d'éclat",
@@ -4500,6 +4999,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Marly-Gomont',
@@ -4509,6 +5009,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "J'suis Blanc",
@@ -4518,6 +5019,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Schizophrène',
@@ -4527,6 +5029,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Halla Halla',
@@ -4536,6 +5039,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'À la bien!',
@@ -4545,6 +5049,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Ferme les yeux et imagine-toi (feat Blacko)',
@@ -4554,6 +5059,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Hiro (feat. Indila)',
@@ -4563,6 +5069,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "J'étais comme eux (feat. Demon One)",
@@ -4572,6 +5079,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Lettre à la république',
@@ -4581,6 +5089,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Banlieusards',
@@ -4590,6 +5099,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Je représente',
@@ -4599,6 +5109,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Le respect du silence (feat. Le Rat Luciano)',
@@ -4608,6 +5119,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Dernier MC',
@@ -4617,6 +5129,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Vent d'État",
@@ -4626,6 +5139,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "À l'horizon (feat. Corneille)",
@@ -4635,6 +5149,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Y'a rien (feat. Niro)",
@@ -4644,6 +5159,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Quatre Saisons',
@@ -4653,6 +5169,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Love Music',
@@ -4662,6 +5179,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "94 c'est le Barça",
@@ -4671,6 +5189,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'La vie en rêve (feat. Zaho)',
@@ -4680,6 +5199,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Jamais sans mon poto',
@@ -4689,6 +5209,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Le mystère féminin (feat. Imany)',
@@ -4698,6 +5219,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'La mort qui va avec...',
@@ -4707,6 +5229,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Des mots (feat. LFDV aka Laura Léda)',
@@ -4716,6 +5239,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Contre nous (feat. La Ligue: Médine et Youssoupha)',
@@ -4725,6 +5249,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Constat Amer',
@@ -4734,6 +5259,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Post Scriptum (écrit par Brav)',
@@ -4743,6 +5269,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Parti de loin (feat. Kenyon Dixon)',
@@ -4752,6 +5279,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: '9Trap Music',
@@ -4761,6 +5289,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Soldier (feat. Capleton)',
@@ -4770,6 +5299,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title:
@@ -4780,6 +5310,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Intro (Puzzle)',
@@ -4789,6 +5320,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Démonté (feat. De La Hoz)',
@@ -4798,6 +5330,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Algie',
@@ -4807,6 +5340,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: '4 millions',
@@ -4816,6 +5350,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Par habitude',
@@ -4825,6 +5360,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Ikigai',
@@ -4834,6 +5370,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Quand j'étais petit",
@@ -4843,6 +5380,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Adieu',
@@ -4852,6 +5390,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'SOS',
@@ -4861,6 +5400,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "T'es la meilleure",
@@ -4870,6 +5410,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Bandana Mauve',
@@ -4879,6 +5420,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Dernier texto',
@@ -4888,6 +5430,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Megazord (feat. P.Prod)',
@@ -4897,6 +5440,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: '1000 façons',
@@ -4906,6 +5450,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Très loin',
@@ -4915,6 +5460,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Tous les jours',
@@ -4924,6 +5470,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'La Paix',
@@ -4933,6 +5480,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Oui',
@@ -4942,6 +5490,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "L'histoire commence comme ça",
@@ -4951,6 +5500,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Rubi (feat. Rubi)',
@@ -4960,6 +5510,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Encore une',
@@ -4969,6 +5520,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'rap_machinev2.1.exe',
@@ -4978,6 +5530,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Ma tess',
@@ -4987,6 +5540,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Tout ira bien (feat. Soprano)',
@@ -4996,6 +5550,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Nul au foot',
@@ -5005,6 +5560,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Interlude : 5 étoiles',
@@ -5014,6 +5570,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Poudre dodo (feat. Rubi)',
@@ -5023,6 +5580,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Interlude : l'enveloppe verte",
@@ -5032,6 +5590,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Lettre a mon ex',
@@ -5041,6 +5600,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Pachémwa (feat. Bigflo & Oli)',
@@ -5050,6 +5610,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Jamais content',
@@ -5059,6 +5620,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Ça va ?',
@@ -5068,6 +5630,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Au fond du miroir',
@@ -5077,6 +5640,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "L'anniversaire de Julie (feat. Rubi)",
@@ -5086,6 +5650,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Elle sait',
@@ -5095,6 +5660,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'BlaBla',
@@ -5104,6 +5670,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Challenge incroyable',
@@ -5113,6 +5680,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Quoi de neuf?',
@@ -5122,6 +5690,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Rose',
@@ -5131,6 +5700,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'À ma place',
@@ -5140,6 +5710,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Plage 80',
@@ -5149,6 +5720,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Rayon de soleil',
@@ -5158,6 +5730,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'La dernière fois que je parle de toi',
@@ -5167,6 +5740,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title:
@@ -5177,6 +5751,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Intro : T'as vu",
@@ -5186,6 +5761,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Fous ta cagoule',
@@ -5195,6 +5771,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Viens bégère',
@@ -5204,6 +5781,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "J'aime trop ton boule",
@@ -5213,6 +5791,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'MC Chamallow',
@@ -5222,6 +5801,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Viva Bazooka',
@@ -5231,6 +5811,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Saturday Night Kebab',
@@ -5240,6 +5821,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Ouais ma gueule',
@@ -5249,6 +5831,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Ego trip',
@@ -5258,6 +5841,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'MC Introverti',
@@ -5267,6 +5851,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Mauvaise foi nocturne',
@@ -5276,6 +5861,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Sale connasse',
@@ -5285,6 +5871,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Chienne de vie',
@@ -5294,6 +5881,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "C'est une pute !",
@@ -5303,6 +5891,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Auto-clash',
@@ -5312,6 +5901,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'MC Québec City',
@@ -5321,6 +5911,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Parle à ma main',
@@ -5330,6 +5921,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Trankillement',
@@ -5339,6 +5931,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Crêpes au froment',
@@ -5348,6 +5941,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'La Boulette (Génération nan nan)',
@@ -5357,6 +5951,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Jeune Demoiselle',
@@ -5366,6 +5961,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Marine',
@@ -5375,6 +5971,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Dans ma bulle',
@@ -5384,6 +5981,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Confessions nocturnes',
@@ -5393,6 +5991,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Petite banlieusarde',
@@ -5402,6 +6001,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Mémo',
@@ -5411,6 +6011,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'La vérité',
@@ -5420,6 +6021,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Yeux disent',
@@ -5429,6 +6031,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Qui peut me stopper ?',
@@ -5438,6 +6041,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Drôle de parcours',
@@ -5447,6 +6051,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Tombé pour elle (featuring Amel Bent)',
@@ -5456,6 +6061,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Du ferme',
@@ -5465,6 +6071,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Immortelles',
@@ -5474,6 +6081,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Tous les mêmes',
@@ -5483,6 +6091,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Mes repères',
@@ -5492,6 +6101,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Tous les cris les S.O.S.',
@@ -5501,6 +6111,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Je ne suis pas un héros',
@@ -5510,6 +6121,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Le chanteur',
@@ -5519,6 +6131,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Mon fils ma bataille',
@@ -5528,6 +6141,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "L'Aziza",
@@ -5537,6 +6151,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Le Dîner',
@@ -5546,6 +6161,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'La Thune',
@@ -5555,6 +6171,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Balance ton quoi',
@@ -5564,6 +6181,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Jalousie',
@@ -5573,6 +6191,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Tout oublier',
@@ -5582,6 +6201,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'La Loi de Murphy',
@@ -5591,6 +6211,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Nombreux',
@@ -5600,6 +6221,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Victime des réseaux',
@@ -5609,6 +6231,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Les matins',
@@ -5618,6 +6241,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Je veux tes yeux',
@@ -5627,6 +6251,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Ta reine',
@@ -5636,6 +6261,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Flemme',
@@ -5645,6 +6271,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Flou',
@@ -5654,6 +6281,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Perdus',
@@ -5663,6 +6291,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Oui ou non',
@@ -5672,6 +6301,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Insomnies',
@@ -5681,6 +6311,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Tu me regardes',
@@ -5690,6 +6321,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "J'entends",
@@ -5699,6 +6331,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Que du love',
@@ -5708,6 +6341,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Ta reine (Version orchestrale)',
@@ -5717,6 +6351,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Bruxelles je t'aime",
@@ -5726,6 +6361,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Libre',
@@ -5735,6 +6371,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "On s'habitue",
@@ -5744,6 +6381,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Solo',
@@ -5753,6 +6391,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Pensées positives',
@@ -5762,6 +6401,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Taxi',
@@ -5771,6 +6411,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Démons',
@@ -5780,6 +6421,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Plus de sens',
@@ -5789,6 +6431,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Tempête',
@@ -5798,6 +6441,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Profite',
@@ -5807,6 +6451,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Mots justes',
@@ -5816,6 +6461,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Mauvais rêves',
@@ -5825,6 +6471,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Je t'aimais, je t'aime, je t'aimerai",
@@ -5834,6 +6481,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Je l'aime à mourir",
@@ -5843,6 +6491,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Mistral gagnant',
@@ -5852,6 +6501,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Ma liberté de penser',
@@ -5861,6 +6511,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "J'ai demandé à la lune",
@@ -5870,6 +6521,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "L'aventurier",
@@ -5879,6 +6531,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Trois nuits par semaine',
@@ -5888,6 +6541,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Dis-moi',
@@ -5897,6 +6551,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Dernière danse',
@@ -5906,6 +6561,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Le chemin (feat. Sita)',
@@ -5915,6 +6571,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Sous le vent',
@@ -5924,6 +6581,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'La lettre',
@@ -5933,6 +6591,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Parce qu'on vient de loin",
@@ -5942,6 +6601,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Elle a les yeux revolver',
@@ -5951,6 +6611,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Ma philosophie',
@@ -5960,6 +6621,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Emmenez-moi',
@@ -5969,6 +6631,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Face à la mer',
@@ -5978,6 +6641,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'La bohème',
@@ -5987,6 +6651,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Il avait les mots',
@@ -5996,6 +6661,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "L'Hymne de nos campagnes",
@@ -6005,6 +6671,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Désolé pour hier soir',
@@ -6014,6 +6681,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Ce soir, tu vas prendre',
@@ -6023,6 +6691,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Susan Boyle',
@@ -6032,6 +6701,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Chatroulette',
@@ -6041,6 +6711,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Joyeux Noël',
@@ -6050,6 +6721,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "J'aime les moches",
@@ -6059,6 +6731,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Mon coloc'",
@@ -6068,6 +6741,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Tous des mythos',
@@ -6077,6 +6751,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "J'aimerais tellement",
@@ -6086,6 +6761,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Stronger',
@@ -6095,6 +6771,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'DNA.',
@@ -6104,6 +6781,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Bad Romance',
@@ -6113,6 +6791,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Alejandro',
@@ -6122,6 +6801,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Monster',
@@ -6131,6 +6811,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Just Dance',
@@ -6140,6 +6821,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Paparazzi',
@@ -6149,6 +6831,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Poker Face',
@@ -6158,6 +6841,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Smack That',
@@ -6167,6 +6851,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Lonely',
@@ -6176,6 +6861,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Beautiful',
@@ -6185,6 +6871,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Toxic',
@@ -6194,6 +6881,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Womanizer',
@@ -6203,6 +6891,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: '...Baby One More Time',
@@ -6212,6 +6901,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'I Gotta Feeling',
@@ -6221,6 +6911,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Where Is The Love?',
@@ -6230,6 +6921,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Tik Tok',
@@ -6239,6 +6931,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Crazy In Love (feat. Jay-Z)',
@@ -6248,6 +6941,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Single Ladies (Put a Ring on It)',
@@ -6257,6 +6951,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'You Rock My World',
@@ -6266,6 +6961,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Beat It',
@@ -6275,6 +6971,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Billie Jean',
@@ -6284,6 +6981,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Thriller',
@@ -6293,6 +6991,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Bad',
@@ -6302,6 +7001,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'We Will Rock You',
@@ -6311,6 +7011,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Promiscuous',
@@ -6320,6 +7021,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'The Final Countdown',
@@ -6329,6 +7031,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Can't Hold Us (feat. Ray Dalton)",
@@ -6338,6 +7041,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Empire State Of Mind',
@@ -6347,6 +7051,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Can't Hold Us (feat. Ray Dalton)",
@@ -6356,6 +7061,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Bring Me To Life',
@@ -6365,6 +7071,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Eye of the Tiger',
@@ -6374,6 +7081,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Umbrella',
@@ -6383,6 +7091,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'No One',
@@ -6392,6 +7101,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Cry Me a River',
@@ -6401,6 +7111,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Don't Stop Me Now",
@@ -6410,6 +7121,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Paper Planes',
@@ -6419,6 +7131,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Starships',
@@ -6428,6 +7141,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Whenever, Wherever',
@@ -6437,6 +7151,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'SexyBack (feat. Timbaland)',
@@ -6446,6 +7161,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'What About Us',
@@ -6455,6 +7171,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Call Me Maybe',
@@ -6464,6 +7181,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Shape of You',
@@ -6473,6 +7191,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Take on Me',
@@ -6482,6 +7201,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Apologize',
@@ -6491,6 +7211,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'I Kissed A Girl',
@@ -6500,6 +7221,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Get Lucky (Radio Edit) [feat. Pharrell Williams and Nile Rodgers]',
@@ -6509,6 +7231,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'This Love',
@@ -6518,6 +7241,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Boléro (Ravel)',
@@ -6527,6 +7251,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Walk on Water',
@@ -6536,6 +7261,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Believe',
@@ -6545,6 +7271,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Chloraseptic',
@@ -6554,6 +7281,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Untouchable',
@@ -6563,6 +7291,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'River',
@@ -6572,6 +7301,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Remind Me (intro)',
@@ -6581,6 +7311,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Remind Me',
@@ -6590,6 +7321,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Revival (interlude)',
@@ -6599,6 +7331,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Like Home',
@@ -6608,6 +7341,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Bad Husband',
@@ -6617,6 +7351,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Tragic Endings',
@@ -6626,6 +7361,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Framed',
@@ -6635,6 +7371,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Nowhere Fast',
@@ -6644,6 +7381,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Heat',
@@ -6653,6 +7391,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Offended',
@@ -6662,6 +7401,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Need Me',
@@ -6671,6 +7411,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'In Your Head',
@@ -6680,6 +7421,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Castle',
@@ -6689,6 +7431,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Arose',
@@ -6698,6 +7441,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'The Ringer',
@@ -6707,6 +7451,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Greatest',
@@ -6716,6 +7461,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Lucky You',
@@ -6725,6 +7471,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Paul (skit)',
@@ -6734,6 +7481,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Normal',
@@ -6743,6 +7491,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Em Calls Paul (skit)',
@@ -6752,6 +7501,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Stepping Stone',
@@ -6761,6 +7511,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Not Alike',
@@ -6770,6 +7521,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Kamikaze',
@@ -6779,6 +7531,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Fall',
@@ -6788,6 +7541,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Nice Guy',
@@ -6797,6 +7551,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Good Guy',
@@ -6806,6 +7561,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Venom',
@@ -6815,6 +7571,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Premonition (Intro)',
@@ -6824,6 +7581,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Unaccommodating',
@@ -6833,6 +7591,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "You Gon' Learn",
@@ -6842,6 +7601,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Alfred (interlude)',
@@ -6851,6 +7611,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Those Kinda Nights',
@@ -6860,6 +7621,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'In Too Deep',
@@ -6869,6 +7631,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Godzilla',
@@ -6878,6 +7641,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Darkness',
@@ -6887,6 +7651,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Leaving Heaven',
@@ -6896,6 +7661,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Yah Yah',
@@ -6905,6 +7671,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Stepdad (Intro)',
@@ -6914,6 +7681,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Stepdad',
@@ -6923,6 +7691,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Marsh',
@@ -6932,6 +7701,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Never Love Again',
@@ -6941,6 +7711,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Little Engine',
@@ -6950,6 +7721,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Lock It Up',
@@ -6959,6 +7731,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Farewell',
@@ -6968,6 +7741,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'No Regrets',
@@ -6977,6 +7751,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'I Will',
@@ -6986,6 +7761,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Alfred (Outro)',
@@ -6995,6 +7771,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Dr. West (skit)',
@@ -7004,6 +7781,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: '3 a.m.',
@@ -7013,6 +7791,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'My Mom',
@@ -7022,6 +7801,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Insane',
@@ -7031,6 +7811,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Bagpipes From Baghdad',
@@ -7040,6 +7821,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Hello',
@@ -7049,6 +7831,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Tonya (skit)',
@@ -7058,6 +7841,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Same Song & Dance',
@@ -7067,6 +7851,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'We Made You',
@@ -7076,6 +7861,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Medicine Ball',
@@ -7085,6 +7871,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Paul (skit)',
@@ -7094,6 +7881,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Stay Wide Awake',
@@ -7103,6 +7891,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Old Time's Sake",
@@ -7112,6 +7901,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Must Be the Ganja',
@@ -7121,6 +7911,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Mr. Mathers (skit)',
@@ -7130,6 +7921,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Déjà Vu',
@@ -7139,6 +7931,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Beautiful',
@@ -7148,6 +7941,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Crack a Bottle',
@@ -7157,6 +7951,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Steve berman (skit)',
@@ -7166,6 +7961,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Underground',
@@ -7175,6 +7971,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Cold Wind Blows',
@@ -7184,6 +7981,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Talkin' 2 Myself",
@@ -7193,6 +7991,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'On Fire',
@@ -7202,6 +8001,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Won't Back Down",
@@ -7211,6 +8011,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'W.T.P.',
@@ -7220,6 +8021,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Going Through Changes',
@@ -7229,6 +8031,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Not Afraid',
@@ -7238,6 +8041,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Seduction',
@@ -7247,6 +8051,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'No Love',
@@ -7256,6 +8061,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Space Bound',
@@ -7265,6 +8071,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Cinderella Man',
@@ -7274,6 +8081,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: '25 to Life',
@@ -7283,6 +8091,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'So Bad',
@@ -7292,6 +8101,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Almost Famous',
@@ -7301,6 +8111,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Love the Way You Lie',
@@ -7310,6 +8121,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "You're Never Over",
@@ -7319,6 +8131,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Untitled',
@@ -7328,6 +8141,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Bad Guy',
@@ -7337,6 +8151,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Parking Lot (skit)',
@@ -7346,6 +8161,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Rhyme or Reason',
@@ -7355,6 +8171,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'So Much Better',
@@ -7364,6 +8181,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Survival',
@@ -7373,6 +8191,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Legacy',
@@ -7382,6 +8201,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Asshole',
@@ -7391,6 +8211,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Berzerk',
@@ -7400,6 +8221,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Rap God',
@@ -7409,6 +8231,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Brainless',
@@ -7418,6 +8241,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Stronger Than I Was',
@@ -7427,6 +8251,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'The Monster',
@@ -7436,6 +8261,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'So Far...',
@@ -7445,6 +8271,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Love Game',
@@ -7454,6 +8281,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Headlights',
@@ -7463,6 +8291,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Evil Twin',
@@ -7472,6 +8301,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Remind Me (Intro)',
@@ -7481,6 +8311,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Public Service Announcement (skit)',
@@ -7490,6 +8321,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'My Name Is',
@@ -7499,6 +8331,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Guilty Conscience',
@@ -7508,6 +8341,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Brain Damage',
@@ -7517,6 +8351,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Paul (skit)',
@@ -7526,6 +8361,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'If I Had',
@@ -7535,6 +8371,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "'97 Bonnie and Clyde",
@@ -7544,6 +8381,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Bitch (skit)',
@@ -7553,6 +8391,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Role Model',
@@ -7562,6 +8401,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Lounge (skit)',
@@ -7571,6 +8411,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'My Fault',
@@ -7580,6 +8421,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Ken Kaniff (skit)',
@@ -7589,6 +8431,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Cum on Everybody',
@@ -7598,6 +8441,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Rock Bottom',
@@ -7607,6 +8451,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Just Don't Give a Fuck",
@@ -7616,6 +8461,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Soap (skit)',
@@ -7625,6 +8471,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'As the World Turns',
@@ -7634,6 +8481,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "I'm Shady",
@@ -7643,6 +8491,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Bad Meets Evil',
@@ -7652,6 +8501,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Still Don't Give a Fuck",
@@ -7661,6 +8511,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Public Service Announcement 2000',
@@ -7670,6 +8521,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Kill You',
@@ -7679,6 +8531,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Stan',
@@ -7688,6 +8541,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Paul (skit)',
@@ -7697,6 +8551,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Who Knew',
@@ -7706,6 +8561,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Steve Berman (skit)',
@@ -7715,6 +8571,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'The Way I Am',
@@ -7724,6 +8581,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'The Real Slim Shady',
@@ -7733,6 +8591,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Remember Me?',
@@ -7742,6 +8601,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "I'm Back",
@@ -7751,6 +8611,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Marshall Mathers',
@@ -7760,6 +8621,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Ken Kaniff (skit)',
@@ -7769,6 +8631,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Drug Ballad',
@@ -7778,6 +8641,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Amityville',
@@ -7787,6 +8651,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Bitch Please II',
@@ -7796,6 +8661,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Kim',
@@ -7805,6 +8671,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Under the Influence',
@@ -7814,6 +8681,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Criminal',
@@ -7823,6 +8691,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Curtains Up (skit)',
@@ -7832,6 +8701,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'White America',
@@ -7841,6 +8711,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Business',
@@ -7850,6 +8721,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Cleanin' Out My Closet",
@@ -7859,6 +8731,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Square Dance',
@@ -7868,6 +8741,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'The Kiss (skit)',
@@ -7877,6 +8751,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Soldier',
@@ -7886,6 +8761,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Say Goodbye Hollywood',
@@ -7895,6 +8771,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Drips',
@@ -7904,6 +8781,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Without Me',
@@ -7913,6 +8791,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Paul Rosenberg (skit)',
@@ -7922,6 +8801,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Sing for the Moment',
@@ -7931,6 +8811,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Superman',
@@ -7940,6 +8821,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Hailie's Song",
@@ -7949,6 +8831,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Steve Berman (skit)',
@@ -7958,6 +8841,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'When the Music Stops',
@@ -7967,6 +8851,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Say What You Say',
@@ -7976,6 +8861,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "'Till I Collapse",
@@ -7985,6 +8871,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "My Dad's Gone Crazy",
@@ -7994,6 +8881,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Curtains Close (skit)',
@@ -8003,6 +8891,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Curtains Up (skit)',
@@ -8012,6 +8901,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Evil Deeds',
@@ -8021,6 +8911,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Never Enough',
@@ -8030,6 +8921,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Yellow Brick Road',
@@ -8039,6 +8931,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Like Toy Soldiers',
@@ -8048,6 +8941,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Mosh',
@@ -8057,6 +8951,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Puke',
@@ -8066,6 +8961,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'My 1st Single',
@@ -8075,6 +8971,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Paul (skit)',
@@ -8084,6 +8981,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Rain Man',
@@ -8093,6 +8991,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Big Weenie',
@@ -8102,6 +9001,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Em Calls Paul (skit)',
@@ -8111,6 +9011,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Just Lose It',
@@ -8120,6 +9021,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Ass Like That',
@@ -8129,6 +9031,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Spend Some Time',
@@ -8138,6 +9041,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Mockingbird',
@@ -8147,6 +9051,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Crazy in Love',
@@ -8156,6 +9061,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'One Shot 2 Shot',
@@ -8165,6 +9071,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Final Thought (skit)',
@@ -8174,6 +9081,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Encore/Curtains Down (skit)',
@@ -8183,6 +9091,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Lose Yourself',
@@ -8192,6 +9101,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Go To Sleep',
@@ -8201,6 +9111,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Higher',
@@ -8210,6 +9121,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Beautiful Pain',
@@ -8219,6 +9131,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Zeus (feat. White Gold)',
@@ -8228,6 +9141,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Groundhog Day',
@@ -8237,6 +9151,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Desperation',
@@ -8246,6 +9161,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Still D.R.E.',
@@ -8255,6 +9171,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -8265,6 +9182,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Cornfield Chase',
@@ -8274,6 +9192,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Day One',
@@ -8283,6 +9202,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'The Breaking of the Fellowship (feat. "In Dreams")',
@@ -8292,6 +9212,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Theme From Jurassic Park',
@@ -8301,6 +9222,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Hedwig's Theme",
@@ -8310,6 +9232,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Back To The Future: Back To The Future - From "Back To The Future"',
@@ -8319,6 +9242,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Autobots',
@@ -8328,6 +9252,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'No Sacrifice, No Victory',
@@ -8337,6 +9262,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'The Batman Theme',
@@ -8346,6 +9272,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Spider-Man 2 Main Title',
@@ -8355,6 +9282,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'End Credits',
@@ -8364,6 +9292,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Main Title',
@@ -8373,6 +9302,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Finale',
@@ -8382,6 +9312,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'The Avengers',
@@ -8391,6 +9322,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Becoming one of "The People" Becoming one with Neytiri',
@@ -8400,6 +9332,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Arrival to Earth',
@@ -8409,6 +9342,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Concerning Hobbits',
@@ -8418,6 +9352,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Light of the Seven',
@@ -8427,6 +9362,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Lily's Theme",
@@ -8436,6 +9372,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Death of Cedric',
@@ -8445,6 +9382,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Dumbledore\'s Farewell ("Harry Potter & The Half-Blood Prince")',
@@ -8454,6 +9392,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Ezio's Family",
@@ -8463,6 +9402,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Uncharted, Drake's Fortune: Nate's Theme",
@@ -8472,6 +9412,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title:
@@ -8482,6 +9423,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Dream Is Collapsing',
@@ -8491,6 +9433,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Iron Man 3',
@@ -8500,6 +9443,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "I'm Big",
@@ -8509,6 +9453,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Rey's Theme",
@@ -8518,6 +9463,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'A Dark Knight',
@@ -8527,6 +9473,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'My Enemy',
@@ -8536,6 +9483,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Sacrifice',
@@ -8545,6 +9493,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Flight',
@@ -8554,6 +9503,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Adagio in D Minor',
@@ -8563,6 +9513,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Heroes',
@@ -8572,6 +9523,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'The Fastest Man Alive - Always Late',
@@ -8581,6 +9533,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "At Wit's End",
@@ -8590,6 +9543,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Up Is Down',
@@ -8599,6 +9553,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'One Day',
@@ -8608,6 +9563,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Tennessee',
@@ -8617,6 +9573,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Now We Are Free',
@@ -8627,6 +9584,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Jake enters his avatar world',
@@ -8636,6 +9594,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Infinite White',
@@ -8645,6 +9604,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Anakin vs. Obi-Wan',
@@ -8654,6 +9614,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Washington Ending / Raiders March',
@@ -8663,6 +9624,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Prologue',
@@ -8672,6 +9634,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Main Title - Alternate',
@@ -8681,6 +9644,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Pacific Rim (feat. Tom Morello)',
@@ -8690,6 +9654,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Misty Mountains',
@@ -8699,6 +9664,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "You're a Creed",
@@ -8708,6 +9674,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Main Title',
@@ -8717,6 +9684,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Further',
@@ -8726,6 +9694,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Nate's Theme 3.0",
@@ -8735,6 +9704,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "A Thief's End",
@@ -8744,6 +9714,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Emma',
@@ -8753,6 +9724,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Into the Water',
@@ -8763,6 +9735,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Davy Jones',
@@ -8772,6 +9745,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'The Son of Flynn',
@@ -8781,6 +9755,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Soldiers',
@@ -8790,6 +9765,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'The Born King',
@@ -8799,6 +9775,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Truth',
@@ -8808,6 +9785,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Goodbye Brother',
@@ -8817,6 +9795,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'What Is Dead May Never Die',
@@ -8826,6 +9805,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Winter Is Here',
@@ -8835,6 +9815,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Master of War',
@@ -8844,6 +9825,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Portals',
@@ -8853,6 +9835,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Porch',
@@ -8862,6 +9845,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Even for You',
@@ -8871,6 +9855,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Becoming the Tomb Raider',
@@ -8880,6 +9865,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Endings',
@@ -8889,6 +9875,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title:
@@ -8899,6 +9886,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'I Have To Try',
@@ -8908,6 +9896,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Hope (Xavier's Theme)",
@@ -8917,6 +9906,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Sons of Odin',
@@ -8926,6 +9916,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Gonna Fly Now',
@@ -8935,6 +9926,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'The Final Bell - From The "Rocky" Soundtrack',
@@ -8944,6 +9936,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "The Vikings are Told of Ragnar's Death",
@@ -8953,6 +9946,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Motorball',
@@ -8962,6 +9956,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Hymn to the Sea (From "Titanic" Soundtrack)',
@@ -8971,6 +9966,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Runaway (HBO® Westworld)',
@@ -8980,6 +9976,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'The Tower (Bonus Track)',
@@ -8989,6 +9986,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Winter Has Come',
@@ -8998,6 +9996,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "The Birth of the Twins and Padmé's Destiny",
@@ -9007,6 +10006,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title:
@@ -9017,6 +10017,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Duel of the Fates',
@@ -9026,6 +10027,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Dragonborn',
@@ -9035,6 +10037,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Theme from Superman - Concert Version',
@@ -9044,6 +10047,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Echoes of the Roman Ruins',
@@ -9053,6 +10057,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'City of Rome',
@@ -9062,6 +10067,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Assassin's Creed III Main Theme",
@@ -9071,6 +10077,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Assassin's Creed IV Black Flag Main Theme",
@@ -9080,6 +10087,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'The Ends of the Earth',
@@ -9089,6 +10097,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'The Bottle of Solitude',
@@ -9098,6 +10107,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Harnessing Anger',
@@ -9107,6 +10117,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'If You Were Flying',
@@ -9116,6 +10127,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Winds of Cyrene',
@@ -9125,6 +10137,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Moonlight on the Nile',
@@ -9134,6 +10147,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Ezio's Family - Origins Version",
@@ -9143,6 +10157,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "She'll Kill You",
@@ -9152,6 +10167,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Mountains',
@@ -9161,6 +10177,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Coward',
@@ -9170,6 +10187,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Legend of the Eagle Bearer (Main Theme)',
@@ -9179,6 +10197,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Sentinel Prime (From "Transformers: Dark of the Moon")',
@@ -9188,6 +10207,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'It\'s Our Fight (From "Transformers: Dark of the Moon")',
@@ -9197,6 +10217,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Our Final Hope (From "Transformers: Dark of the Moon")',
@@ -9206,6 +10227,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Gandalf the White',
@@ -9215,6 +10237,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Théoden King / "The Funeral of Théodred" (feat. Miranda Otto)',
@@ -9224,6 +10247,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'One of the Dúnedain / "Evenstar" (feat. Isabel Bayrakdarian)',
@@ -9233,6 +10257,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Aragorn's Return",
@@ -9242,6 +10267,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Where Is the Horse and the Rider?',
@@ -9251,6 +10277,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Sacrifice',
@@ -9260,6 +10287,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Purity of Heart',
@@ -9269,6 +10297,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Seglass Ni Tonday',
@@ -9278,6 +10307,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Cogman Sings',
@@ -9287,6 +10317,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'I Had My Moment',
@@ -9296,6 +10327,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Did You Forget Who I Am',
@@ -9305,6 +10337,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'We Have to Go',
@@ -9314,6 +10347,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Sir Edmund Burton',
@@ -9323,6 +10357,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Inner Demon',
@@ -9332,6 +10367,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Spread the Word',
@@ -9341,6 +10377,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Wands into the Earth',
@@ -9350,6 +10387,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Leta's Theme - Solo Piano",
@@ -9359,6 +10397,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'The Grace of Undómiel (feat. Renée Fleming)',
@@ -9368,6 +10407,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Flight from Edoras',
@@ -9377,6 +10417,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'The Siege of Gondor',
@@ -9386,6 +10427,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Back Together',
@@ -9395,6 +10437,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'The Kiss',
@@ -9404,6 +10447,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Over Hill',
@@ -9413,6 +10457,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'The Forest River - Extended Version',
@@ -9422,6 +10467,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Sons Of Durin',
@@ -9431,6 +10477,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Courage And Wisdom',
@@ -9440,6 +10487,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Ironfoot - Extended Version',
@@ -9449,6 +10497,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'The Legend of Excalibur',
@@ -9458,6 +10507,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Sixteen Hundred Men (From "1917" Soundtrack)',
@@ -9467,6 +10517,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Come Back to Us (From "1917" Soundtrack)',
@@ -9476,6 +10527,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Kizuna',
@@ -9485,6 +10537,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'FAIRY TAIL Main Theme',
@@ -9494,6 +10547,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Dragon Slayer',
@@ -9503,6 +10557,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Mirajane's Theme",
@@ -9512,6 +10567,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Shukumei',
@@ -9521,6 +10577,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Kanashiki Kako',
@@ -9530,6 +10587,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Saigo no Mahou',
@@ -9539,6 +10597,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Fairy Tail Main Theme - Slow ver.',
@@ -9548,6 +10607,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Tsuioku - Mezameru Tamashii -',
@@ -9557,6 +10617,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Seigi no Chikara',
@@ -9566,6 +10627,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'A Normal Life',
@@ -9575,6 +10637,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'The Brothers Drake',
@@ -9584,6 +10647,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Epilogue',
@@ -9593,6 +10657,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'The Lane Family',
@@ -9602,6 +10667,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Days Gone (From "Days Gone" Soundtrack)',
@@ -9611,6 +10677,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'We\'ve All Done Things (From "Days Gone" Soundtrack)',
@@ -9620,6 +10687,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Light One Candle (From "Days Gone" Soundtrack)',
@@ -9629,6 +10697,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Why We Fight (From "Days Gone" Soundtrack)',
@@ -9638,6 +10707,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'The Path of the Wind - Instrumental',
@@ -9647,6 +10717,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Caesar's Home",
@@ -9656,6 +10727,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Paradise Found',
@@ -9665,6 +10737,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Power',
@@ -9674,6 +10747,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Taken',
@@ -9683,6 +10757,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Idyll's End",
@@ -9692,6 +10767,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Red Warrior',
@@ -9701,6 +10777,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Power Rangers Theme',
@@ -9710,6 +10787,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Seek Those Who Are Worthy',
@@ -9719,6 +10797,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "It's Morphing Time!",
@@ -9728,6 +10807,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Let's Ride",
@@ -9737,6 +10817,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'This Is What Matters',
@@ -9746,6 +10827,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Kingdom Of Atlantis',
@@ -9755,6 +10837,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Swimming Lessons',
@@ -9764,6 +10847,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'What Could Be Greater Than A King?',
@@ -9773,6 +10857,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'He Commands The Sea',
@@ -9782,6 +10867,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'The Team Leaves',
@@ -9791,6 +10877,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'This Spark in You',
@@ -9800,6 +10887,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Saying Goodbye',
@@ -9809,6 +10897,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Shoulder Touch',
@@ -9818,6 +10907,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Aftermath',
@@ -9827,6 +10917,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Spider-Man',
@@ -9836,6 +10927,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'The Golden Age',
@@ -9845,6 +10937,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'City of Hope',
@@ -9854,6 +10947,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Worlds Colliding',
@@ -9863,6 +10957,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Responsibility',
@@ -9872,6 +10967,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Behind the Mask',
@@ -9881,6 +10977,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Don't Give Up",
@@ -9890,6 +10987,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "New York's Only Spider-Man",
@@ -9899,6 +10997,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Make It Right',
@@ -9908,6 +11007,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Won't Give Up",
@@ -9917,6 +11017,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'If You Love These People',
@@ -9926,6 +11027,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Tornado',
@@ -9935,6 +11037,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title:
@@ -9945,6 +11048,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'A Hunter Gathers',
@@ -9954,6 +11058,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'No Dog, No Master',
@@ -9963,6 +11068,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Superman Rising, Pt. 1 / A Book of Hours',
@@ -9972,6 +11078,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Beyond Good and Evil',
@@ -9981,6 +11088,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Flight Is Our Nature',
@@ -9990,6 +11098,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Superman Rising, Pt. 2 / Immovable',
@@ -9999,6 +11108,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'At the Speed of Force',
@@ -10008,6 +11118,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'An Eternal Reoccurrence of Change',
@@ -10017,6 +11128,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'We Slay Ourselves',
@@ -10026,6 +11138,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "The Foundation Theme (from Zack Snyder's Justice League)",
@@ -10035,6 +11148,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Overture',
@@ -10044,6 +11158,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Outlands',
@@ -10053,6 +11168,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Solar Sailer',
@@ -10062,6 +11178,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Disc Wars',
@@ -10071,6 +11188,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Flynn Lives',
@@ -10080,6 +11198,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Encom Part II',
@@ -10089,6 +11208,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Daredevil',
@@ -10098,6 +11218,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Drink Up Me Hearties Yo Ho',
@@ -10107,6 +11228,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Laptop Breaks / Home Movies',
@@ -10116,6 +11238,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Hiding In The Woods',
@@ -10125,6 +11248,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'The Throne',
@@ -10134,6 +11258,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Betrayed',
@@ -10143,6 +11268,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'The Druun Close In',
@@ -10152,6 +11278,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Return',
@@ -10161,6 +11288,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'The Next Screen (Bonus)',
@@ -10170,6 +11298,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'How to Find the Good Ones',
@@ -10179,6 +11308,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Go Find Out for Me',
@@ -10188,6 +11318,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Eptesicus',
@@ -10197,6 +11328,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "I'm Spider-Man",
@@ -10206,6 +11338,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "I'm Moving to England",
@@ -10215,6 +11348,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'I Chose You',
@@ -10224,6 +11358,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "You're That Spider Guy",
@@ -10233,6 +11368,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Raquel y Sergio Juntos',
@@ -10242,6 +11378,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'La Vida de Raquel',
@@ -10251,6 +11388,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Spider Training',
@@ -10260,6 +11398,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'My Name is.. Peter B. Parker',
@@ -10269,6 +11408,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Spider-Man: No Way Home - Trailer Music - Cover Version',
@@ -10278,6 +11418,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Spider-Man Loves You',
@@ -10287,6 +11428,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Main Title',
@@ -10296,6 +11438,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'At Long Last, Love',
@@ -10305,6 +11448,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Geralt of Rivia',
@@ -10314,6 +11458,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'The Time of Axe and Sword Is Now',
@@ -10324,6 +11469,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'The Knight Who Was Taught to Save Dragons',
@@ -10333,6 +11479,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'The Law of Surprise',
@@ -10342,6 +11489,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Here's Your Destiny",
@@ -10351,6 +11499,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Arachnoverture - from "Spider-Man: No Way Home" Soundtrack',
@@ -10360,6 +11509,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Deal's Changed",
@@ -10369,6 +11519,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Revenge',
@@ -10378,6 +11529,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'The Bridge',
@@ -10387,6 +11539,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "She's Back",
@@ -10396,6 +11549,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Fallout',
@@ -10405,6 +11559,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'The Batman',
@@ -10414,6 +11569,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Destroying the Castle',
@@ -10423,6 +11579,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Top Gun Anthem - From "Top Gun" Original Soundtrack',
@@ -10432,6 +11589,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Run Up HIll Win',
@@ -10442,6 +11600,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Prelude: The Atlas March',
@@ -10452,6 +11611,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'All Boundaries Are Conventions',
@@ -10462,6 +11622,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Cloud Atlas Finale',
@@ -10472,6 +11633,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Elden Ring',
@@ -10481,6 +11643,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Erdtree Avatar',
@@ -10490,6 +11653,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Why Do We Fall?',
@@ -10499,6 +11663,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'PRINCE (Les princes de la ville)',
@@ -10508,6 +11673,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'ASSAULT',
@@ -10517,6 +11683,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'ORION',
@@ -10526,6 +11693,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'The Prince That Was Promised',
@@ -10535,6 +11703,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'The Green Dress',
@@ -10544,6 +11713,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'The Crown of Jaehaerys',
@@ -10553,6 +11723,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Destiny',
@@ -10562,6 +11733,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Aemond Rides Vhagar',
@@ -10571,6 +11743,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'The Inquisitor',
@@ -10580,6 +11753,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Soldiers Are Here',
@@ -10589,6 +11763,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Dooku vs Yaddle',
@@ -10598,6 +11773,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Crossing Over',
@@ -10607,6 +11783,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Befriending Spirits',
@@ -10616,6 +11793,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Leia's News/Light of the Force - Medley",
@@ -10625,6 +11803,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Fields',
@@ -10634,6 +11813,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Hana',
@@ -10643,6 +11823,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Adira's Spirit Dive",
@@ -10653,6 +11834,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Mountain Shrine',
@@ -10662,6 +11844,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Pandora',
@@ -10671,6 +11854,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Buckbeak's Flight",
@@ -10680,6 +11864,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Wakanda',
@@ -10689,6 +11874,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Phambili',
@@ -10698,6 +11884,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Ancestral Plane',
@@ -10707,6 +11894,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Past/Present Suite',
@@ -10716,6 +11904,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Climb!',
@@ -10725,6 +11914,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Niamos! (Galaxy Mix)',
@@ -10734,6 +11924,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title:
@@ -10744,6 +11935,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Svartalfheim (From "God of War Ragnarök" Soundtrack) (feat. Eivør)',
@@ -10753,6 +11945,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'The Hidden Beast (From "God of War Ragnarök" Soundtrack)',
@@ -10762,6 +11955,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title:
@@ -10772,6 +11966,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Ragnarök (From "God of War Ragnarök" Soundtrack)',
@@ -10781,6 +11976,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'The All-Father (From "God of War Ragnarök" Soundtrack)',
@@ -10790,6 +11986,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Raeb\'s Lament (From "God of War Ragnarök" Soundtrack)',
@@ -10799,6 +11996,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Letting Go (From "God of War Ragnarök" Soundtrack)',
@@ -10808,6 +12006,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'One Way Out - Parts 5-7',
@@ -10817,6 +12016,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'One Way Out - Part 8',
@@ -10826,6 +12026,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'My Name Is Kino Loy',
@@ -10835,6 +12036,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Eulogy',
@@ -10844,6 +12046,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Cassian Will Find Us',
@@ -10853,6 +12056,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'The Rebellion Suite',
@@ -10862,6 +12066,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Assassins Creed Theme',
@@ -10871,6 +12076,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Manny and Nellie's Theme",
@@ -10880,6 +12086,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Ain't Life Grand",
@@ -10889,6 +12096,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Run It Suite (From "Creed III" Score) - Vocal Version',
@@ -10898,6 +12106,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Training Montage (From "Creed III" Score)',
@@ -10907,6 +12116,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Round 12 (From "Creed III" Score)',
@@ -10916,6 +12126,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "You've Made Your Choice",
@@ -10925,6 +12136,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Niamh's Lullaby",
@@ -10934,6 +12146,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Tribute',
@@ -10943,6 +12156,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'It Really Is Good to Have Friends',
@@ -10952,6 +12166,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Into the Light',
@@ -10961,6 +12176,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Mantis and the Abelisk',
@@ -10970,6 +12186,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Use Your Heart Boy',
@@ -10979,6 +12196,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'The High Evolutionary',
@@ -10988,6 +12206,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Who We Are',
@@ -10997,6 +12216,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Did That Look Cool?',
@@ -11006,6 +12226,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'All Life Has Meaning',
@@ -11015,6 +12236,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Spider-Woman (Gwen Stacy)',
@@ -11024,6 +12246,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Rio and Miles',
@@ -11033,6 +12256,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Welcome to Nueva York (Earth-928)',
@@ -11042,6 +12266,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Nueva York Train Chase',
@@ -11051,6 +12276,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Falling Apart',
@@ -11060,6 +12286,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Under the Clocktower',
@@ -11069,6 +12296,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Canon Event',
@@ -11078,6 +12306,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'I Beat Them All',
@@ -11087,6 +12316,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Nick Fury (Main Title Theme) - From "Secret Invasion"',
@@ -11096,6 +12326,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'None Shall Live',
@@ -11105,6 +12336,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Jim Transforms',
@@ -11114,6 +12346,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'The Wedding',
@@ -11123,6 +12356,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'We Are!',
@@ -11132,6 +12366,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "I'm Gonna Be King Of The Pirates / We Are!",
@@ -11141,6 +12376,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'A Hundred Million Berry',
@@ -11150,6 +12386,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Not Sailors, We Are Pirates',
@@ -11159,6 +12396,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'The Going Merry',
@@ -11168,6 +12406,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Gum Gum Battle Axe',
@@ -11177,6 +12416,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'I Have My Friends',
@@ -11186,6 +12426,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Can You Hear The Music',
@@ -11195,6 +12436,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Gravity Swallows Light',
@@ -11204,6 +12446,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Standby',
@@ -11213,6 +12456,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Missile Launch',
@@ -11222,6 +12466,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Prayer',
@@ -11231,6 +12476,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'TVA Title Card',
@@ -11240,6 +12486,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'One Shot',
@@ -11249,6 +12496,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Ahsoka - End Credits - From "Ahsoka"',
@@ -11258,6 +12506,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'The Tour',
@@ -11267,6 +12516,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'The Hanging Tree - From "The Hunger Games: Mockingjay" Soundtraclk',
@@ -11276,6 +12526,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Anakin's Betrayal",
@@ -11285,6 +12536,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'A Plague Tale Requiem',
@@ -11295,6 +12547,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'No Turning Back',
@@ -11304,6 +12557,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Siblings',
@@ -11313,6 +12567,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Brother',
@@ -11323,6 +12578,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'A Time of Quiet Between the Storms',
@@ -11332,6 +12588,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Kiss the Ring',
@@ -11341,6 +12598,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Mercédès',
@@ -11350,6 +12608,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Le trésor',
@@ -11359,6 +12618,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Edmond et Mercédès',
@@ -11368,6 +12628,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Haydée supplie Albert',
@@ -11377,6 +12638,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Albert rejoint Haydée',
@@ -11386,6 +12648,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Main Title',
@@ -11395,6 +12658,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'The Kiss',
@@ -11404,6 +12668,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Deploying Rescue Transmitter',
@@ -11413,6 +12678,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Hatching',
@@ -11422,6 +12688,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'I Could Use a Boost',
@@ -11431,6 +12698,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Task Complete',
@@ -11440,6 +12708,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'I Have Everything I Need',
@@ -11449,6 +12718,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'You Don’t Have To',
@@ -11458,6 +12728,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Roz’s Story',
@@ -11467,6 +12738,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Sevika's Speech",
@@ -11476,6 +12748,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Blisters and Bedrock',
@@ -11485,6 +12758,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "That's Not Vander",
@@ -11494,6 +12768,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'A Big Distraction',
@@ -11503,6 +12778,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Vow (feat. Ray Chen)',
@@ -11512,6 +12788,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Agony',
@@ -11521,6 +12798,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Tell Me There's a Chance",
@@ -11530,6 +12808,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'You Will Never Be a Passenger',
@@ -11539,6 +12818,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Desperate Measures',
@@ -11548,6 +12828,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'The Price of Ambition',
@@ -11557,6 +12838,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'I Promised You (feat. Ray Chen)',
@@ -11566,6 +12848,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'The Bridge (Reprise) (feat. Ray Chen, Kelci Hahn)',
@@ -11575,6 +12858,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Funeral (feat. Andrew Kierszenbaum)',
@@ -11584,6 +12868,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Honor Him',
@@ -11593,6 +12878,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "La valse d'Amélie",
@@ -11602,6 +12888,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Comptine d'un autre été, l'après-midi",
@@ -11611,6 +12898,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Returning Home',
@@ -11620,6 +12908,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'The Murdocks',
@@ -11629,6 +12918,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'End Credits',
@@ -11638,6 +12928,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Subway Feels',
@@ -11647,6 +12938,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Passion and Danger',
@@ -11656,6 +12948,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "L'uomo dell'armonica",
@@ -11665,6 +12958,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Marvel's Daredevil: Born Again Main Theme",
@@ -11674,6 +12968,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "I Was Hoping It'd Be You",
@@ -11683,6 +12978,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Ponte Dei Conzafelzi',
@@ -11692,6 +12988,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Meet Ben',
@@ -11701,6 +12998,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "L'aveu",
@@ -11710,6 +13008,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Test Driving Toothless (from How to Train Your Dragon)',
@@ -11719,6 +13018,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Alicia',
@@ -11728,6 +13028,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Lumière',
@@ -11737,6 +13038,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Spring Meadows - Éveil',
@@ -11746,6 +13048,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'The Fantastic Four: First Steps Main Theme Extended Version',
@@ -11755,6 +13058,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Une vie à t'aimer",
@@ -11764,6 +13068,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Gustave',
@@ -11773,6 +13078,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Clair-Obscur',
@@ -11782,6 +13088,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'We Lost',
@@ -11791,6 +13098,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Lumière - Lumière à l’Aube',
@@ -11800,6 +13108,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Lost Voice',
@@ -11809,6 +13118,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Aline',
@@ -11818,6 +13128,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Paintress',
@@ -11827,6 +13138,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "L'Amour d'une Mère",
@@ -11836,6 +13148,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Aux Lendemains non Écrits',
@@ -11845,6 +13158,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Maelle',
@@ -11854,6 +13168,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'World Map - Déchire la Toile',
@@ -11863,6 +13178,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Promentory',
@@ -11872,6 +13188,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'The Winner Is',
@@ -11881,6 +13198,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Change The World',
@@ -11890,6 +13208,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'The Skylab Plan',
@@ -11899,6 +13218,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Revenge',
@@ -11908,6 +13228,7 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'The Nature Of People',
@@ -11917,5 +13238,6 @@ export const ronanMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 ];

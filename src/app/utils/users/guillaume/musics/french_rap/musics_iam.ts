@@ -9,6 +9,7 @@ export const musicsIAM: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   // Album : L'École du micro d'argent (1997) - IAM
   {
@@ -19,6 +20,7 @@ export const musicsIAM: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Dangereux',
@@ -28,6 +30,7 @@ export const musicsIAM: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Nés sous la même étoile',
@@ -37,6 +40,7 @@ export const musicsIAM: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'La Saga',
@@ -46,6 +50,7 @@ export const musicsIAM: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Petit frère',
@@ -55,6 +60,7 @@ export const musicsIAM: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Elle donne son corps avant son nom',
@@ -64,6 +70,7 @@ export const musicsIAM: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "L'Empire du côté obscur",
@@ -73,6 +80,7 @@ export const musicsIAM: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Regarde',
@@ -82,6 +90,7 @@ export const musicsIAM: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "L'Enfer",
@@ -91,6 +100,7 @@ export const musicsIAM: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Quand tu allais, on revenait',
@@ -100,6 +110,7 @@ export const musicsIAM: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Chez le mac',
@@ -109,6 +120,7 @@ export const musicsIAM: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Un bon son brut pour les truands',
@@ -118,6 +130,7 @@ export const musicsIAM: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Bouger la tête',
@@ -127,6 +140,7 @@ export const musicsIAM: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Un cri court dans la nuit',
@@ -136,6 +150,7 @@ export const musicsIAM: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Libère mon imagination',
@@ -145,6 +160,7 @@ export const musicsIAM: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Demain, c'est loin",
@@ -154,6 +170,7 @@ export const musicsIAM: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   // Album : Arts Martiens (2013) - IAM
@@ -165,6 +182,7 @@ export const musicsIAM: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Les raisons de la colère',
@@ -174,6 +192,7 @@ export const musicsIAM: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Tous les saints de la terre',
@@ -183,6 +202,7 @@ export const musicsIAM: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'La part du démon',
@@ -192,6 +212,7 @@ export const musicsIAM: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Benkei et Minamoto',
@@ -201,6 +222,7 @@ export const musicsIAM: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: '4.2.1',
@@ -210,6 +232,7 @@ export const musicsIAM: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Marvel',
@@ -219,6 +242,7 @@ export const musicsIAM: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Misère',
@@ -228,6 +252,7 @@ export const musicsIAM: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "L'Amour qu'on me donne",
@@ -237,6 +262,7 @@ export const musicsIAM: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Habitude',
@@ -246,6 +272,7 @@ export const musicsIAM: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Mon encre, si amère',
@@ -255,6 +282,7 @@ export const musicsIAM: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Debout les braves',
@@ -264,6 +292,7 @@ export const musicsIAM: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Après la fête...',
@@ -273,6 +302,7 @@ export const musicsIAM: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Pain au chocolat',
@@ -282,6 +312,7 @@ export const musicsIAM: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Sombres manœuvres / Manœuvres sombres',
@@ -291,6 +322,7 @@ export const musicsIAM: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Notre dame veille',
@@ -300,6 +332,7 @@ export const musicsIAM: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Dernier coup d'éclat",
@@ -309,6 +342,7 @@ export const musicsIAM: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   // Album : Yasuke (2024) - IAM
@@ -320,6 +354,7 @@ export const musicsIAM: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Yasuke',
@@ -329,6 +364,7 @@ export const musicsIAM: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Mosaïque',
@@ -338,6 +374,7 @@ export const musicsIAM: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Self Made Men',
@@ -347,6 +384,7 @@ export const musicsIAM: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Les choses, telles qu'elles paraissent",
@@ -356,6 +394,7 @@ export const musicsIAM: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'On va tous les zinguer',
@@ -365,6 +404,7 @@ export const musicsIAM: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Eldorado',
@@ -374,6 +414,7 @@ export const musicsIAM: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Le train de l'argent",
@@ -383,6 +424,7 @@ export const musicsIAM: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Qui est ?',
@@ -392,6 +434,7 @@ export const musicsIAM: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Remember',
@@ -401,6 +444,7 @@ export const musicsIAM: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Rap Warrior',
@@ -410,6 +454,7 @@ export const musicsIAM: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Good Morning Song',
@@ -419,6 +464,7 @@ export const musicsIAM: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Fin des illusions',
@@ -428,6 +474,7 @@ export const musicsIAM: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Quand est-ce qu'on s'aime",
@@ -437,6 +484,7 @@ export const musicsIAM: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'MC, tu perds ton sang froid',
@@ -446,6 +494,7 @@ export const musicsIAM: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Once Upon a Time',
@@ -455,6 +504,7 @@ export const musicsIAM: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   // Autres sorties
@@ -467,5 +517,6 @@ export const musicsIAM: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 ];

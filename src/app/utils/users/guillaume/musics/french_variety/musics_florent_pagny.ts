@@ -9,6 +9,7 @@ export const musicsFlorentPagny: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Et un jour une femme',
@@ -18,6 +19,7 @@ export const musicsFlorentPagny: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Savoir aimer',
@@ -27,5 +29,6 @@ export const musicsFlorentPagny: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 ];

@@ -10,6 +10,7 @@ export const musicsKesha: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Tik Tok',
@@ -19,6 +20,7 @@ export const musicsKesha: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Take It Off',
@@ -28,6 +30,7 @@ export const musicsKesha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Kiss N Tell',
@@ -37,6 +40,7 @@ export const musicsKesha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Stephen',
@@ -46,6 +50,7 @@ export const musicsKesha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Blah Blah Blah (feat. 3OH!3)',
@@ -55,6 +60,7 @@ export const musicsKesha: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Hungover',
@@ -64,6 +70,7 @@ export const musicsKesha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Party at a Rich Dude's House",
@@ -73,6 +80,7 @@ export const musicsKesha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Backstabber',
@@ -82,6 +90,7 @@ export const musicsKesha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Blind',
@@ -91,6 +100,7 @@ export const musicsKesha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Dinosaur',
@@ -100,6 +110,7 @@ export const musicsKesha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Dancing with Tears in My Eyes',
@@ -109,6 +120,7 @@ export const musicsKesha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Boots & Boys',
@@ -118,6 +130,7 @@ export const musicsKesha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Animal',
@@ -127,6 +140,7 @@ export const musicsKesha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   // Autres
@@ -138,5 +152,6 @@ export const musicsKesha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 ];

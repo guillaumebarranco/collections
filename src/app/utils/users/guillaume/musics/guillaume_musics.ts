@@ -9,6 +9,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Try Everything',
@@ -18,6 +19,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -28,6 +30,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -38,6 +41,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -48,6 +52,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -58,6 +63,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -68,6 +74,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -79,6 +86,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -89,6 +97,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -99,6 +108,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -109,6 +119,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -119,6 +130,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -129,6 +141,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -139,6 +152,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -149,6 +163,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -159,6 +174,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -169,6 +185,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -179,6 +196,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -189,6 +207,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -199,6 +218,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -209,6 +229,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -219,6 +240,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -229,6 +251,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -239,6 +262,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -249,6 +273,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -259,6 +284,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -269,6 +295,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -279,6 +306,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -289,6 +317,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -299,6 +328,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -309,6 +339,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -319,6 +350,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -329,6 +361,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -339,6 +372,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -349,6 +383,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -359,6 +394,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -369,6 +405,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -379,6 +416,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -389,6 +427,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -399,6 +438,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -409,6 +449,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -419,6 +460,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -429,6 +471,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -439,6 +482,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -449,6 +493,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -459,6 +504,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -469,6 +515,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -479,6 +526,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -489,6 +537,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -499,6 +548,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -509,6 +559,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -519,6 +570,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -529,6 +581,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -539,6 +592,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -549,6 +603,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -559,6 +614,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -569,6 +625,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -579,6 +636,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -589,6 +647,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -599,6 +658,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -609,6 +669,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -619,6 +680,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -629,6 +691,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -639,6 +702,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -649,6 +713,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -659,6 +724,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -669,6 +735,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -679,6 +746,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -689,6 +757,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -699,6 +768,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -709,6 +779,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -719,6 +790,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -729,6 +801,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -739,6 +812,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -749,6 +823,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -759,6 +834,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -769,6 +845,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -779,6 +856,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -789,6 +867,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -799,6 +878,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -809,6 +889,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -819,6 +900,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -829,6 +911,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -839,6 +922,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -849,6 +933,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -859,6 +944,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -869,6 +955,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -879,6 +966,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -889,6 +977,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -899,6 +988,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -909,6 +999,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -919,6 +1010,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -930,6 +1022,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -940,6 +1033,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -950,6 +1044,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -960,6 +1055,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -970,6 +1066,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -980,6 +1077,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -990,6 +1088,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -1000,6 +1099,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -1010,6 +1110,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -1020,6 +1121,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -1030,6 +1132,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -1040,6 +1143,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -1050,6 +1154,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -1060,6 +1165,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -1070,6 +1176,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -1080,6 +1187,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -1090,6 +1198,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -1100,6 +1209,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -1110,6 +1220,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -1120,6 +1231,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -1130,6 +1242,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -1140,6 +1253,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -1150,6 +1264,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -1160,6 +1275,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -1170,6 +1286,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -1180,6 +1297,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -1190,6 +1308,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -1200,6 +1319,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -1210,6 +1330,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -1220,6 +1341,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -1230,6 +1352,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -1240,6 +1363,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -1250,6 +1374,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -1260,6 +1385,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -1270,6 +1396,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -1280,6 +1407,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -1290,6 +1418,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -1300,6 +1429,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -1310,6 +1440,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -1320,6 +1451,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -1330,6 +1462,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -1340,6 +1473,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -1350,6 +1484,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -1360,6 +1495,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -1370,6 +1506,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -1380,6 +1517,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -1390,6 +1528,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -1400,6 +1539,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -1410,6 +1550,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -1420,6 +1561,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -1430,6 +1572,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -1440,6 +1583,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -1450,6 +1594,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -1460,6 +1605,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -1470,6 +1616,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -1480,6 +1627,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -1490,6 +1638,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -1500,6 +1649,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -1510,6 +1660,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -1520,6 +1671,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -1530,6 +1682,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -1540,6 +1693,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -1550,6 +1704,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -1560,6 +1715,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -1570,6 +1726,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -1580,6 +1737,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -1590,6 +1748,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -1600,6 +1759,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -1610,6 +1770,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -1620,6 +1781,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -1630,6 +1792,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -1640,6 +1803,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -1650,6 +1814,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -1660,6 +1825,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -1670,6 +1836,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -1680,6 +1847,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -1690,6 +1858,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -1700,6 +1869,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -1710,6 +1880,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -1720,6 +1891,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -1730,6 +1902,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -1740,6 +1913,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -1750,6 +1924,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -1760,6 +1935,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -1770,6 +1946,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -1780,6 +1957,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -1790,6 +1968,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -1800,6 +1979,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -1810,6 +1990,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -1820,6 +2001,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -1830,6 +2012,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -1840,6 +2023,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -1850,6 +2034,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -1860,6 +2045,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -1870,6 +2056,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -1880,6 +2067,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -1890,6 +2078,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -1900,6 +2089,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -1910,6 +2100,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -1920,6 +2111,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -1930,6 +2122,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -1940,6 +2133,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -1950,6 +2144,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -1960,6 +2155,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -1970,6 +2166,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -1980,6 +2177,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -1990,6 +2188,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -2000,6 +2199,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -2010,6 +2210,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -2020,6 +2221,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -2030,6 +2232,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -2040,6 +2243,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -2050,6 +2254,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -2060,6 +2265,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -2070,6 +2276,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -2080,6 +2287,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -2090,6 +2298,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -2100,6 +2309,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -2110,6 +2320,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -2120,6 +2331,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -2130,6 +2342,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -2140,6 +2353,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -2150,6 +2364,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -2160,6 +2375,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -2170,6 +2386,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -2180,6 +2397,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -2190,6 +2408,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -2200,6 +2419,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -2210,6 +2430,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -2220,6 +2441,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -2230,6 +2452,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -2240,6 +2463,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -2250,6 +2474,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -2260,6 +2485,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -2270,6 +2496,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -2280,6 +2507,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -2290,6 +2518,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -2300,6 +2529,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -2310,6 +2540,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -2320,6 +2551,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -2330,6 +2562,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -2340,6 +2573,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -2350,6 +2584,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -2360,6 +2595,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -2370,6 +2606,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -2380,6 +2617,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -2390,6 +2628,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -2400,6 +2639,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -2410,6 +2650,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -2420,6 +2661,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -2430,6 +2672,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -2440,6 +2683,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -2450,6 +2694,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -2460,6 +2705,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -2470,6 +2716,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -2480,6 +2727,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -2490,6 +2738,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -2500,6 +2749,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -2510,6 +2760,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -2520,6 +2771,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -2530,6 +2782,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -2540,6 +2793,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -2550,6 +2804,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -2560,6 +2815,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -2570,6 +2826,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -2580,6 +2837,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -2590,6 +2848,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -2600,6 +2859,7 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -2610,5 +2870,6 @@ export const guillaumeMusics: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 ];

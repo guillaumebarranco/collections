@@ -10,6 +10,7 @@ export const musicsZippo: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Le meilleur des mondes',
@@ -19,6 +20,7 @@ export const musicsZippo: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Google',
@@ -28,6 +30,7 @@ export const musicsZippo: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "L'homme a la tete creuse",
@@ -37,6 +40,7 @@ export const musicsZippo: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Greenwashing',
@@ -46,6 +50,7 @@ export const musicsZippo: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Charlie',
@@ -55,6 +60,7 @@ export const musicsZippo: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Palme d'or",
@@ -64,6 +70,7 @@ export const musicsZippo: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'La mer monte',
@@ -73,6 +80,7 @@ export const musicsZippo: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Hemorragie',
@@ -82,6 +90,7 @@ export const musicsZippo: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Cap 3000',
@@ -91,6 +100,7 @@ export const musicsZippo: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Le dernier cri',
@@ -100,6 +110,7 @@ export const musicsZippo: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'In girum imus nocte',
@@ -109,6 +120,7 @@ export const musicsZippo: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'i-monde',
@@ -118,6 +130,7 @@ export const musicsZippo: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'In mars we trust',
@@ -127,6 +140,7 @@ export const musicsZippo: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Etincelle',
@@ -136,6 +150,7 @@ export const musicsZippo: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   // Autres sorties
@@ -147,6 +162,7 @@ export const musicsZippo: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Chiens sauvages',
@@ -156,6 +172,7 @@ export const musicsZippo: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Echo',
@@ -165,6 +182,7 @@ export const musicsZippo: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Pouces rouges',
@@ -174,6 +192,7 @@ export const musicsZippo: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Lego',
@@ -183,6 +202,7 @@ export const musicsZippo: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'JDD',
@@ -192,5 +212,6 @@ export const musicsZippo: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 ];

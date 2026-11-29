@@ -10,6 +10,7 @@ export const musicsEminem3: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Believe',
@@ -19,6 +20,7 @@ export const musicsEminem3: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Chloraseptic',
@@ -28,6 +30,7 @@ export const musicsEminem3: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Untouchable',
@@ -37,6 +40,7 @@ export const musicsEminem3: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'River',
@@ -46,6 +50,7 @@ export const musicsEminem3: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Remind Me (intro)',
@@ -55,6 +60,7 @@ export const musicsEminem3: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Remind Me',
@@ -64,6 +70,7 @@ export const musicsEminem3: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Revival (interlude)',
@@ -73,6 +80,7 @@ export const musicsEminem3: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Like Home',
@@ -82,6 +90,7 @@ export const musicsEminem3: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Bad Husband',
@@ -91,6 +100,7 @@ export const musicsEminem3: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Tragic Endings',
@@ -100,6 +110,7 @@ export const musicsEminem3: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Framed',
@@ -109,6 +120,7 @@ export const musicsEminem3: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Nowhere Fast',
@@ -118,6 +130,7 @@ export const musicsEminem3: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Heat',
@@ -127,6 +140,7 @@ export const musicsEminem3: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Offended',
@@ -136,6 +150,7 @@ export const musicsEminem3: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Need Me',
@@ -145,6 +160,7 @@ export const musicsEminem3: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'In Your Head',
@@ -154,6 +170,7 @@ export const musicsEminem3: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Castle',
@@ -163,6 +180,7 @@ export const musicsEminem3: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Arose',
@@ -172,6 +190,7 @@ export const musicsEminem3: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   // Album : Kamikaze (2018) - Eminem
@@ -183,6 +202,7 @@ export const musicsEminem3: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Greatest',
@@ -192,6 +212,7 @@ export const musicsEminem3: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Lucky You',
@@ -201,6 +222,7 @@ export const musicsEminem3: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Paul (skit)',
@@ -210,6 +232,7 @@ export const musicsEminem3: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Normal',
@@ -219,6 +242,7 @@ export const musicsEminem3: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Em Calls Paul (skit)',
@@ -228,6 +252,7 @@ export const musicsEminem3: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Stepping Stone',
@@ -237,6 +262,7 @@ export const musicsEminem3: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Not Alike',
@@ -246,6 +272,7 @@ export const musicsEminem3: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Kamikaze',
@@ -255,6 +282,7 @@ export const musicsEminem3: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Fall',
@@ -264,6 +292,7 @@ export const musicsEminem3: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Nice Guy',
@@ -273,6 +302,7 @@ export const musicsEminem3: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Good Guy',
@@ -282,6 +312,7 @@ export const musicsEminem3: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Venom',
@@ -291,6 +322,7 @@ export const musicsEminem3: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   // Album : Music to Be Murdered By (2020) - Eminem
@@ -302,6 +334,7 @@ export const musicsEminem3: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Unaccommodating',
@@ -311,6 +344,7 @@ export const musicsEminem3: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "You Gon' Learn",
@@ -320,6 +354,7 @@ export const musicsEminem3: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Alfred (interlude)',
@@ -329,6 +364,7 @@ export const musicsEminem3: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Those Kinda Nights',
@@ -338,6 +374,7 @@ export const musicsEminem3: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'In Too Deep',
@@ -347,6 +384,7 @@ export const musicsEminem3: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Godzilla',
@@ -356,6 +394,7 @@ export const musicsEminem3: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Darkness',
@@ -365,6 +404,7 @@ export const musicsEminem3: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Leaving Heaven',
@@ -374,6 +414,7 @@ export const musicsEminem3: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Yah Yah',
@@ -383,6 +424,7 @@ export const musicsEminem3: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Stepdad (Intro)',
@@ -392,6 +434,7 @@ export const musicsEminem3: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Stepdad',
@@ -401,6 +444,7 @@ export const musicsEminem3: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Marsh',
@@ -410,6 +454,7 @@ export const musicsEminem3: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Never Love Again',
@@ -419,6 +464,7 @@ export const musicsEminem3: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Little Engine',
@@ -428,6 +474,7 @@ export const musicsEminem3: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Lock It Up',
@@ -437,6 +484,7 @@ export const musicsEminem3: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Farewell',
@@ -446,6 +494,7 @@ export const musicsEminem3: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'No Regrets',
@@ -455,6 +504,7 @@ export const musicsEminem3: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'I Will',
@@ -464,6 +514,7 @@ export const musicsEminem3: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Alfred (Outro)',
@@ -473,5 +524,6 @@ export const musicsEminem3: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 ];

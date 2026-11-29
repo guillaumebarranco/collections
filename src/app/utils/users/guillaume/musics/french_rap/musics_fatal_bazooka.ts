@@ -10,6 +10,7 @@ export const musicsFatalBazooka: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Stach Stach',
@@ -19,6 +20,7 @@ export const musicsFatalBazooka: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   // Album : T'as vu ? (2007) - Fatal Bazooka
   {
@@ -29,6 +31,7 @@ export const musicsFatalBazooka: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Fous ta cagoule',
@@ -38,6 +41,7 @@ export const musicsFatalBazooka: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Viens bégère',
@@ -47,6 +51,7 @@ export const musicsFatalBazooka: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "J'aime trop ton boule",
@@ -56,6 +61,7 @@ export const musicsFatalBazooka: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'MC Chamallow',
@@ -65,6 +71,7 @@ export const musicsFatalBazooka: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Viva Bazooka',
@@ -74,6 +81,7 @@ export const musicsFatalBazooka: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Saturday Night Kebab',
@@ -83,6 +91,7 @@ export const musicsFatalBazooka: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Ouais ma gueule',
@@ -92,6 +101,7 @@ export const musicsFatalBazooka: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Ego trip',
@@ -101,6 +111,7 @@ export const musicsFatalBazooka: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'MC Introverti',
@@ -110,6 +121,7 @@ export const musicsFatalBazooka: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Mauvaise foi nocturne',
@@ -119,6 +131,7 @@ export const musicsFatalBazooka: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Sale connasse',
@@ -128,6 +141,7 @@ export const musicsFatalBazooka: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Chienne de vie',
@@ -137,6 +151,7 @@ export const musicsFatalBazooka: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "C'est une pute !",
@@ -146,6 +161,7 @@ export const musicsFatalBazooka: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Auto-clash',
@@ -155,6 +171,7 @@ export const musicsFatalBazooka: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'MC Québec City',
@@ -164,6 +181,7 @@ export const musicsFatalBazooka: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Parle à ma main',
@@ -173,6 +191,7 @@ export const musicsFatalBazooka: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Trankillement',
@@ -182,6 +201,7 @@ export const musicsFatalBazooka: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Crêpes au froment',
@@ -191,5 +211,6 @@ export const musicsFatalBazooka: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 ];

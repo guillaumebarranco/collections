@@ -10,6 +10,7 @@ export const musicsJamesDeano: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Les Blancs ne savent pas danser',
@@ -19,6 +20,7 @@ export const musicsJamesDeano: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Arrête de fuir',
@@ -28,6 +30,7 @@ export const musicsJamesDeano: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: '11 du 9',
@@ -37,6 +40,7 @@ export const musicsJamesDeano: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Sans exception',
@@ -46,6 +50,7 @@ export const musicsJamesDeano: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Chercheur d'énergie",
@@ -55,6 +60,7 @@ export const musicsJamesDeano: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Le Fils du commissaire',
@@ -64,6 +70,7 @@ export const musicsJamesDeano: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Ma vie de célibataire',
@@ -73,6 +80,7 @@ export const musicsJamesDeano: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Drogué dur à la drogue douce',
@@ -82,6 +90,7 @@ export const musicsJamesDeano: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Riz sauce rien',
@@ -91,6 +100,7 @@ export const musicsJamesDeano: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Koh Lanta',
@@ -100,6 +110,7 @@ export const musicsJamesDeano: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Les Femmes',
@@ -109,6 +120,7 @@ export const musicsJamesDeano: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Les gens sont stressés',
@@ -118,6 +130,7 @@ export const musicsJamesDeano: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Tu t'es vu quand t'abuses",
@@ -127,6 +140,7 @@ export const musicsJamesDeano: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Loin de la vérité',
@@ -136,6 +150,7 @@ export const musicsJamesDeano: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Le Son du cosmos',
@@ -145,6 +160,7 @@ export const musicsJamesDeano: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Battle et fontaine',
@@ -154,6 +170,7 @@ export const musicsJamesDeano: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Cash Money',
@@ -163,6 +180,7 @@ export const musicsJamesDeano: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: '13 piges',
@@ -172,6 +190,7 @@ export const musicsJamesDeano: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: '11/09',
@@ -181,6 +200,7 @@ export const musicsJamesDeano: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   // Album : Putain de boucher (2011) - James Deano
   {
@@ -191,6 +211,7 @@ export const musicsJamesDeano: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Ailes d'oiseau",
@@ -200,6 +221,7 @@ export const musicsJamesDeano: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Ça fait plaisir',
@@ -209,6 +231,7 @@ export const musicsJamesDeano: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Travailler plus',
@@ -218,6 +241,7 @@ export const musicsJamesDeano: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Les Frangins',
@@ -227,6 +251,7 @@ export const musicsJamesDeano: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Allume les lights',
@@ -236,6 +261,7 @@ export const musicsJamesDeano: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Je cherche une femme',
@@ -245,6 +271,7 @@ export const musicsJamesDeano: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Bien acquis',
@@ -254,6 +281,7 @@ export const musicsJamesDeano: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Tiéquart',
@@ -263,6 +291,7 @@ export const musicsJamesDeano: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Libre comme l'air",
@@ -272,6 +301,7 @@ export const musicsJamesDeano: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Rien à déclarer',
@@ -281,6 +311,7 @@ export const musicsJamesDeano: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Partir loin',
@@ -290,6 +321,7 @@ export const musicsJamesDeano: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "J'aime pas la house (par contre la techno...)",
@@ -299,6 +331,7 @@ export const musicsJamesDeano: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Squatter les terrasses',
@@ -308,6 +341,7 @@ export const musicsJamesDeano: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Le printemps',
@@ -317,6 +351,7 @@ export const musicsJamesDeano: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Fuir la guerre',
@@ -326,6 +361,7 @@ export const musicsJamesDeano: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   // Autres sorties
@@ -337,6 +373,7 @@ export const musicsJamesDeano: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'La tête dans les étoiles',
@@ -346,6 +383,7 @@ export const musicsJamesDeano: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Sans exceptions (feat. Diams)',
@@ -355,6 +393,7 @@ export const musicsJamesDeano: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'La mitraillette',
@@ -364,5 +403,6 @@ export const musicsJamesDeano: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 ];

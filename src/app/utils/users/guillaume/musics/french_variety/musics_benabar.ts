@@ -10,6 +10,7 @@ export const musicsBenabar: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Maritie et Gilbert Carpentier',
@@ -19,6 +20,7 @@ export const musicsBenabar: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Quatre murs et un toit',
@@ -28,6 +30,7 @@ export const musicsBenabar: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Bruxelles',
@@ -37,6 +40,7 @@ export const musicsBenabar: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Triste compagne',
@@ -46,6 +50,7 @@ export const musicsBenabar: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'La Berceuse',
@@ -55,6 +60,7 @@ export const musicsBenabar: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Les Épices du souk du Caire',
@@ -64,6 +70,7 @@ export const musicsBenabar: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Qu'est-ce que tu voulais que je lui dise ?",
@@ -73,6 +80,7 @@ export const musicsBenabar: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Le Méchant de James Bond',
@@ -82,6 +90,7 @@ export const musicsBenabar: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Le Fou Rire',
@@ -91,6 +100,7 @@ export const musicsBenabar: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Tu peux compter sur moi',
@@ -100,6 +110,7 @@ export const musicsBenabar: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Le Cahier de solfège',
@@ -109,6 +120,7 @@ export const musicsBenabar: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   // Album : Bénabar (2001)
@@ -120,6 +132,7 @@ export const musicsBenabar: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Y'a une fille qu'habite chez moi",
@@ -129,6 +142,7 @@ export const musicsBenabar: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Vélo',
@@ -138,6 +152,7 @@ export const musicsBenabar: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Porcelaine',
@@ -147,6 +162,7 @@ export const musicsBenabar: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'À notre santé',
@@ -156,6 +172,7 @@ export const musicsBenabar: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Majorette',
@@ -165,6 +182,7 @@ export const musicsBenabar: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Couche-tard et lève-tôt',
@@ -174,6 +192,7 @@ export const musicsBenabar: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Coup du lapin',
@@ -183,6 +202,7 @@ export const musicsBenabar: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Saturne',
@@ -192,6 +212,7 @@ export const musicsBenabar: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Dramelet',
@@ -201,6 +222,7 @@ export const musicsBenabar: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Approchez',
@@ -210,6 +232,7 @@ export const musicsBenabar: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'À poings fermés',
@@ -219,6 +242,7 @@ export const musicsBenabar: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   // Album : Les risques du métier (2003)
@@ -230,6 +254,7 @@ export const musicsBenabar: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Dis-lui oui',
@@ -239,6 +264,7 @@ export const musicsBenabar: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Paresseuse',
@@ -248,6 +274,7 @@ export const musicsBenabar: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Je suis de celles',
@@ -257,6 +284,7 @@ export const musicsBenabar: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Vade retro téléphone',
@@ -266,6 +294,7 @@ export const musicsBenabar: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "L'Itinéraire",
@@ -275,6 +304,7 @@ export const musicsBenabar: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Sac à main',
@@ -284,6 +314,7 @@ export const musicsBenabar: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'La Station Mir',
@@ -293,6 +324,7 @@ export const musicsBenabar: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'La Coquette',
@@ -302,6 +334,7 @@ export const musicsBenabar: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Les Mots d'amour",
@@ -311,6 +344,7 @@ export const musicsBenabar: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Monsieur René',
@@ -320,6 +354,7 @@ export const musicsBenabar: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Le zoo de Vincennes',
@@ -329,6 +364,7 @@ export const musicsBenabar: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   // Album : Les bénéfices du doute (2007)
@@ -340,6 +376,7 @@ export const musicsBenabar: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Les Râteaux',
@@ -349,6 +386,7 @@ export const musicsBenabar: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "L'Agneau",
@@ -358,6 +396,7 @@ export const musicsBenabar: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "La phrase qu'on n'a pas dite",
@@ -367,6 +406,7 @@ export const musicsBenabar: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Alors, c'est ça ma vie !",
@@ -376,6 +416,7 @@ export const musicsBenabar: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Moins vite',
@@ -385,6 +426,7 @@ export const musicsBenabar: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Les Mirabelles',
@@ -394,6 +436,7 @@ export const musicsBenabar: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Perdre la raison',
@@ -403,6 +446,7 @@ export const musicsBenabar: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Faute de goût',
@@ -412,6 +456,7 @@ export const musicsBenabar: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Après de près',
@@ -421,6 +466,7 @@ export const musicsBenabar: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Différents ?',
@@ -430,6 +476,7 @@ export const musicsBenabar: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Quelle histoire !',
@@ -439,6 +486,7 @@ export const musicsBenabar: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "C'est d'l'amour",
@@ -448,6 +496,7 @@ export const musicsBenabar: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   // Album : Infréquentable (2012)
@@ -459,6 +508,7 @@ export const musicsBenabar: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Allez !',
@@ -468,6 +518,7 @@ export const musicsBenabar: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Les numéros',
@@ -477,6 +528,7 @@ export const musicsBenabar: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Malgré tout',
@@ -486,6 +538,7 @@ export const musicsBenabar: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Tout vu tout lu',
@@ -495,6 +548,7 @@ export const musicsBenabar: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Pas du tout',
@@ -504,6 +558,7 @@ export const musicsBenabar: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Où t'étais passé ?",
@@ -513,6 +568,7 @@ export const musicsBenabar: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Voir sans être vu',
@@ -522,6 +578,7 @@ export const musicsBenabar: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'À la campagne',
@@ -531,6 +588,7 @@ export const musicsBenabar: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Les Reflets verts',
@@ -540,6 +598,7 @@ export const musicsBenabar: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Si j'avais su",
@@ -549,6 +608,7 @@ export const musicsBenabar: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Infréquentable',
@@ -558,6 +618,7 @@ export const musicsBenabar: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   // Autres sorties
@@ -569,6 +630,7 @@ export const musicsBenabar: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Chez les Corses',
@@ -578,6 +640,7 @@ export const musicsBenabar: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Adolescente - Version 2007',
@@ -587,6 +650,7 @@ export const musicsBenabar: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Christelle est une ordure',
@@ -596,6 +660,7 @@ export const musicsBenabar: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Tous les divorcés - Radio Edit',
@@ -605,6 +670,7 @@ export const musicsBenabar: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title:
@@ -615,5 +681,6 @@ export const musicsBenabar: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 ];

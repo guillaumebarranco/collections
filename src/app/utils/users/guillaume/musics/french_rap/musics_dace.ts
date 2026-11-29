@@ -10,6 +10,7 @@ export const musicsDace: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Musique Hip Hop',
@@ -19,6 +20,7 @@ export const musicsDace: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Rêve',
@@ -28,6 +30,7 @@ export const musicsDace: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Payer Comptant',
@@ -37,6 +40,7 @@ export const musicsDace: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'PTR',
@@ -46,6 +50,7 @@ export const musicsDace: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "J'ai la flemme",
@@ -55,6 +60,7 @@ export const musicsDace: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Le temps ne nous appartient pas',
@@ -64,6 +70,7 @@ export const musicsDace: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Mangas 2',
@@ -73,6 +80,7 @@ export const musicsDace: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Petite sœur',
@@ -82,6 +90,7 @@ export const musicsDace: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Zouzou',
@@ -91,6 +100,7 @@ export const musicsDace: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Et si',
@@ -100,6 +110,7 @@ export const musicsDace: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'LTQT - La tête qui tourne',
@@ -109,6 +120,7 @@ export const musicsDace: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Pardonne-moi',
@@ -118,6 +130,7 @@ export const musicsDace: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Commercial',
@@ -127,6 +140,7 @@ export const musicsDace: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Viking',
@@ -136,6 +150,7 @@ export const musicsDace: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Le sang',
@@ -145,6 +160,7 @@ export const musicsDace: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'La concurrence',
@@ -154,6 +170,7 @@ export const musicsDace: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   // Autres sorties
@@ -165,5 +182,6 @@ export const musicsDace: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 ];

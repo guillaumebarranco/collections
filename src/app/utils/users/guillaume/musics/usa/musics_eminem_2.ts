@@ -10,6 +10,7 @@ export const musicsEminem2: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: '3 a.m.',
@@ -19,6 +20,7 @@ export const musicsEminem2: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'My Mom',
@@ -28,6 +30,7 @@ export const musicsEminem2: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Insane',
@@ -37,6 +40,7 @@ export const musicsEminem2: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Bagpipes From Baghdad',
@@ -46,6 +50,7 @@ export const musicsEminem2: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Hello',
@@ -55,6 +60,7 @@ export const musicsEminem2: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Tonya (skit)',
@@ -64,6 +70,7 @@ export const musicsEminem2: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Same Song & Dance',
@@ -73,6 +80,7 @@ export const musicsEminem2: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'We Made You',
@@ -82,6 +90,7 @@ export const musicsEminem2: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Medicine Ball',
@@ -91,6 +100,7 @@ export const musicsEminem2: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Paul (skit)',
@@ -100,6 +110,7 @@ export const musicsEminem2: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Stay Wide Awake',
@@ -109,6 +120,7 @@ export const musicsEminem2: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Old Time's Sake",
@@ -118,6 +130,7 @@ export const musicsEminem2: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Must Be the Ganja',
@@ -127,6 +140,7 @@ export const musicsEminem2: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Mr. Mathers (skit)',
@@ -136,6 +150,7 @@ export const musicsEminem2: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Déjà Vu',
@@ -145,6 +160,7 @@ export const musicsEminem2: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Beautiful',
@@ -154,6 +170,7 @@ export const musicsEminem2: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Crack a Bottle',
@@ -163,6 +180,7 @@ export const musicsEminem2: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Steve berman (skit)',
@@ -172,6 +190,7 @@ export const musicsEminem2: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Underground',
@@ -181,6 +200,7 @@ export const musicsEminem2: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   // Album : Recovery (2010) - Eminem
@@ -192,6 +212,7 @@ export const musicsEminem2: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Talkin' 2 Myself",
@@ -201,6 +222,7 @@ export const musicsEminem2: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'On Fire',
@@ -210,6 +232,7 @@ export const musicsEminem2: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Won't Back Down",
@@ -219,6 +242,7 @@ export const musicsEminem2: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'W.T.P.',
@@ -228,6 +252,7 @@ export const musicsEminem2: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Going Through Changes',
@@ -237,6 +262,7 @@ export const musicsEminem2: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Not Afraid',
@@ -246,6 +272,7 @@ export const musicsEminem2: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Seduction',
@@ -255,6 +282,7 @@ export const musicsEminem2: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'No Love',
@@ -264,6 +292,7 @@ export const musicsEminem2: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Space Bound',
@@ -273,6 +302,7 @@ export const musicsEminem2: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Cinderella Man',
@@ -282,6 +312,7 @@ export const musicsEminem2: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: '25 to Life',
@@ -291,6 +322,7 @@ export const musicsEminem2: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'So Bad',
@@ -300,6 +332,7 @@ export const musicsEminem2: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Almost Famous',
@@ -309,6 +342,7 @@ export const musicsEminem2: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Love the Way You Lie',
@@ -318,6 +352,7 @@ export const musicsEminem2: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "You're Never Over",
@@ -327,6 +362,7 @@ export const musicsEminem2: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Untitled',
@@ -336,6 +372,7 @@ export const musicsEminem2: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   // Album : The Marshall Mathers LP 2 (2013) - Eminem
@@ -347,6 +384,7 @@ export const musicsEminem2: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Parking Lot (skit)',
@@ -356,6 +394,7 @@ export const musicsEminem2: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Rhyme or Reason',
@@ -365,6 +404,7 @@ export const musicsEminem2: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'So Much Better',
@@ -374,6 +414,7 @@ export const musicsEminem2: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Survival',
@@ -383,6 +424,7 @@ export const musicsEminem2: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Legacy',
@@ -392,6 +434,7 @@ export const musicsEminem2: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Asshole',
@@ -401,6 +444,7 @@ export const musicsEminem2: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Berzerk',
@@ -410,6 +454,7 @@ export const musicsEminem2: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Rap God',
@@ -419,6 +464,7 @@ export const musicsEminem2: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Brainless',
@@ -428,6 +474,7 @@ export const musicsEminem2: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Stronger Than I Was',
@@ -437,6 +484,7 @@ export const musicsEminem2: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'The Monster',
@@ -446,6 +494,7 @@ export const musicsEminem2: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'So Far...',
@@ -455,6 +504,7 @@ export const musicsEminem2: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Love Game',
@@ -464,6 +514,7 @@ export const musicsEminem2: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Headlights',
@@ -473,6 +524,7 @@ export const musicsEminem2: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Evil Twin',
@@ -482,5 +534,6 @@ export const musicsEminem2: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 ];

@@ -9,6 +9,7 @@ export const musicsVarietyUsVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Sound of Freedom',
@@ -18,6 +19,7 @@ export const musicsVarietyUsVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'What I Want',
@@ -27,6 +29,7 @@ export const musicsVarietyUsVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Coffin (feat. Eminem)',
@@ -36,6 +39,7 @@ export const musicsVarietyUsVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   {
@@ -46,6 +50,7 @@ export const musicsVarietyUsVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'My Boo',
@@ -55,6 +60,7 @@ export const musicsVarietyUsVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'U Remind Me',
@@ -64,6 +70,7 @@ export const musicsVarietyUsVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Love in this club',
@@ -73,6 +80,7 @@ export const musicsVarietyUsVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'I Like To Move It',
@@ -82,6 +90,7 @@ export const musicsVarietyUsVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'We Will Rock You',
@@ -91,6 +100,7 @@ export const musicsVarietyUsVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Temperature',
@@ -100,6 +110,7 @@ export const musicsVarietyUsVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'What Goes Around.../...Comes Around (Interlude)',
@@ -109,6 +120,7 @@ export const musicsVarietyUsVarious: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'The Magic Key',
@@ -118,6 +130,7 @@ export const musicsVarietyUsVarious: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Right Round',
@@ -127,6 +140,7 @@ export const musicsVarietyUsVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Hips Don't Lie (feat. Wyclef Jean)",
@@ -136,6 +150,7 @@ export const musicsVarietyUsVarious: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Let's Get Loud",
@@ -145,6 +160,7 @@ export const musicsVarietyUsVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Girlfriend',
@@ -154,6 +170,7 @@ export const musicsVarietyUsVarious: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Complicated',
@@ -163,6 +180,7 @@ export const musicsVarietyUsVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Who Let The Dogs Out',
@@ -172,6 +190,7 @@ export const musicsVarietyUsVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Hey Ya!',
@@ -181,6 +200,7 @@ export const musicsVarietyUsVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Promiscuous',
@@ -190,6 +210,7 @@ export const musicsVarietyUsVarious: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'The Final Countdown',
@@ -199,6 +220,7 @@ export const musicsVarietyUsVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'You Give Love A Bad Name',
@@ -208,6 +230,7 @@ export const musicsVarietyUsVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Uptown Girl',
@@ -217,6 +240,7 @@ export const musicsVarietyUsVarious: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Like a Boy',
@@ -226,6 +250,7 @@ export const musicsVarietyUsVarious: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'When I Grow Up',
@@ -235,6 +260,7 @@ export const musicsVarietyUsVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Get Busy',
@@ -244,6 +270,7 @@ export const musicsVarietyUsVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Cotton Eye Joe',
@@ -253,6 +280,7 @@ export const musicsVarietyUsVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Me & U',
@@ -262,6 +290,7 @@ export const musicsVarietyUsVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Can't Hold Us (feat. Ray Dalton)",
@@ -271,6 +300,7 @@ export const musicsVarietyUsVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Empire State Of Mind',
@@ -280,6 +310,7 @@ export const musicsVarietyUsVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Jenny from the Block',
@@ -289,6 +320,7 @@ export const musicsVarietyUsVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Low (feat. T-Pain)',
@@ -298,6 +330,7 @@ export const musicsVarietyUsVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Who's That Girl?",
@@ -307,6 +340,7 @@ export const musicsVarietyUsVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Let Me Blow Ya Mind',
@@ -316,6 +350,7 @@ export const musicsVarietyUsVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Homeless',
@@ -325,6 +360,7 @@ export const musicsVarietyUsVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Can't Hold Us (feat. Ray Dalton)",
@@ -334,6 +370,7 @@ export const musicsVarietyUsVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Wannabe',
@@ -343,6 +380,7 @@ export const musicsVarietyUsVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Bring Me To Life',
@@ -352,6 +390,7 @@ export const musicsVarietyUsVarious: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Always On Time',
@@ -361,6 +400,7 @@ export const musicsVarietyUsVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Eye of the Tiger',
@@ -370,6 +410,7 @@ export const musicsVarietyUsVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'End Of The Road',
@@ -379,6 +420,7 @@ export const musicsVarietyUsVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Sweet Dreams (Are Made of This)',
@@ -388,6 +430,7 @@ export const musicsVarietyUsVarious: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Umbrella',
@@ -397,6 +440,7 @@ export const musicsVarietyUsVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Every Breath You Take',
@@ -406,6 +450,7 @@ export const musicsVarietyUsVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "If I Ain't Got You",
@@ -415,6 +460,7 @@ export const musicsVarietyUsVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'No One',
@@ -424,6 +470,7 @@ export const musicsVarietyUsVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Girl on Fire',
@@ -433,6 +480,7 @@ export const musicsVarietyUsVarious: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Cry Me a River',
@@ -442,6 +490,7 @@ export const musicsVarietyUsVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Don't Stop Me Now",
@@ -451,6 +500,7 @@ export const musicsVarietyUsVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'I Only Have Eyes For You',
@@ -460,6 +510,7 @@ export const musicsVarietyUsVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Summer Jam 2003 - Remix',
@@ -469,6 +520,7 @@ export const musicsVarietyUsVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'thank u, next',
@@ -478,6 +530,7 @@ export const musicsVarietyUsVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Beautiful Girls',
@@ -487,6 +540,7 @@ export const musicsVarietyUsVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Paper Planes',
@@ -496,6 +550,7 @@ export const musicsVarietyUsVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'American Boy',
@@ -505,6 +560,7 @@ export const musicsVarietyUsVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Starships',
@@ -514,6 +570,7 @@ export const musicsVarietyUsVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Rude Boy',
@@ -523,6 +580,7 @@ export const musicsVarietyUsVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Whenever, Wherever',
@@ -532,6 +590,7 @@ export const musicsVarietyUsVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'SexyBack (feat. Timbaland)',
@@ -541,6 +600,7 @@ export const musicsVarietyUsVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'What About Us',
@@ -550,6 +610,7 @@ export const musicsVarietyUsVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Kiss Kiss (feat. T-Pain)',
@@ -559,6 +620,7 @@ export const musicsVarietyUsVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Call Me Maybe',
@@ -568,6 +630,7 @@ export const musicsVarietyUsVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Shape of You',
@@ -577,6 +640,7 @@ export const musicsVarietyUsVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Buttons',
@@ -586,6 +650,7 @@ export const musicsVarietyUsVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Anyone Who Knows What Love Is (feat. Amber Riley)',
@@ -595,6 +660,7 @@ export const musicsVarietyUsVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'No One Else Comes Close',
@@ -604,6 +670,7 @@ export const musicsVarietyUsVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Table for two',
@@ -613,6 +680,7 @@ export const musicsVarietyUsVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Numb',
@@ -622,6 +690,7 @@ export const musicsVarietyUsVarious: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: '7 rings',
@@ -631,6 +700,7 @@ export const musicsVarietyUsVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Macarena',
@@ -640,6 +710,7 @@ export const musicsVarietyUsVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Crazy',
@@ -649,6 +720,7 @@ export const musicsVarietyUsVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Swish Swish',
@@ -658,6 +730,7 @@ export const musicsVarietyUsVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Take on Me',
@@ -667,6 +740,7 @@ export const musicsVarietyUsVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'The Way I Are',
@@ -676,6 +750,7 @@ export const musicsVarietyUsVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Beep',
@@ -685,6 +760,7 @@ export const musicsVarietyUsVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Apologize',
@@ -694,6 +770,7 @@ export const musicsVarietyUsVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Butterfly',
@@ -703,6 +780,7 @@ export const musicsVarietyUsVarious: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'So What',
@@ -712,6 +790,7 @@ export const musicsVarietyUsVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Girls Just Want to Have Fun',
@@ -721,6 +800,7 @@ export const musicsVarietyUsVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'I Want To Hold Your Hand - Remastered 2015',
@@ -730,6 +810,7 @@ export const musicsVarietyUsVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'I Kissed A Girl',
@@ -739,6 +820,7 @@ export const musicsVarietyUsVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Get Lucky (Radio Edit) [feat. Pharrell Williams and Nile Rodgers]',
@@ -748,6 +830,7 @@ export const musicsVarietyUsVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Twist And Shout - Remastered 2009',
@@ -757,6 +840,7 @@ export const musicsVarietyUsVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'This Love',
@@ -766,6 +850,7 @@ export const musicsVarietyUsVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Pon de Replay',
@@ -775,6 +860,7 @@ export const musicsVarietyUsVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Boléro (Ravel)',
@@ -784,6 +870,7 @@ export const musicsVarietyUsVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Scream & Shout',
@@ -793,6 +880,7 @@ export const musicsVarietyUsVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Waka Waka',
@@ -802,6 +890,7 @@ export const musicsVarietyUsVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'You Will Never Find (with Cristina Bianchi)',
@@ -811,6 +900,7 @@ export const musicsVarietyUsVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'On The Floor',
@@ -820,6 +910,7 @@ export const musicsVarietyUsVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Ebony And Ivory',
@@ -829,6 +920,7 @@ export const musicsVarietyUsVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Sounds Like Heaven',
@@ -838,6 +930,7 @@ export const musicsVarietyUsVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Yesterday - Remastered 2009',
@@ -847,5 +940,6 @@ export const musicsVarietyUsVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 ];

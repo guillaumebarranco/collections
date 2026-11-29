@@ -10,6 +10,7 @@ export const musicsHippocampeFou: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Le Dindon',
@@ -19,6 +20,7 @@ export const musicsHippocampeFou: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Le Marchand de sable',
@@ -28,6 +30,7 @@ export const musicsHippocampeFou: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'H&M',
@@ -37,6 +40,7 @@ export const musicsHippocampeFou: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Papa au foyer',
@@ -46,6 +50,7 @@ export const musicsHippocampeFou: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Hymne au cinéma',
@@ -55,6 +60,7 @@ export const musicsHippocampeFou: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Le condor et la taupe',
@@ -64,6 +70,7 @@ export const musicsHippocampeFou: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Qui aime bien, châtie bien',
@@ -73,6 +80,7 @@ export const musicsHippocampeFou: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Retroman',
@@ -82,6 +90,7 @@ export const musicsHippocampeFou: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Nul en sport',
@@ -91,6 +100,7 @@ export const musicsHippocampeFou: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Crise de nerfs optiques',
@@ -100,6 +110,7 @@ export const musicsHippocampeFou: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "J'sais pas rouler",
@@ -109,6 +120,7 @@ export const musicsHippocampeFou: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Aquabadtrip',
@@ -118,6 +130,7 @@ export const musicsHippocampeFou: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Jour de fête',
@@ -127,6 +140,7 @@ export const musicsHippocampeFou: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   // Album : Céleste (2017) - Hippocampe Fou
@@ -138,6 +152,7 @@ export const musicsHippocampeFou: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Mes échecs',
@@ -147,6 +162,7 @@ export const musicsHippocampeFou: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Obélix',
@@ -156,6 +172,7 @@ export const musicsHippocampeFou: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Si j'étais",
@@ -165,6 +182,7 @@ export const musicsHippocampeFou: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Pubis ennemi',
@@ -174,6 +192,7 @@ export const musicsHippocampeFou: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Presque rien',
@@ -183,6 +202,7 @@ export const musicsHippocampeFou: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'La grande évasion',
@@ -192,6 +212,7 @@ export const musicsHippocampeFou: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Dream',
@@ -201,6 +222,7 @@ export const musicsHippocampeFou: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Chasse aux sorcières',
@@ -210,6 +232,7 @@ export const musicsHippocampeFou: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Chorale des orphelins à la langue coupée',
@@ -219,6 +242,7 @@ export const musicsHippocampeFou: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   // Album : Terminus (2019) - Hippocampe Fou
@@ -230,6 +254,7 @@ export const musicsHippocampeFou: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Du bout des doigts',
@@ -239,6 +264,7 @@ export const musicsHippocampeFou: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Dans le fond',
@@ -248,6 +274,7 @@ export const musicsHippocampeFou: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Triste',
@@ -257,6 +284,7 @@ export const musicsHippocampeFou: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Fallait pas rigoler',
@@ -266,6 +294,7 @@ export const musicsHippocampeFou: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Lent',
@@ -275,6 +304,7 @@ export const musicsHippocampeFou: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Dormez-vous',
@@ -284,6 +314,7 @@ export const musicsHippocampeFou: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Pas le temps',
@@ -293,6 +324,7 @@ export const musicsHippocampeFou: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Mes voisins',
@@ -302,6 +334,7 @@ export const musicsHippocampeFou: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Underground',
@@ -311,6 +344,7 @@ export const musicsHippocampeFou: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Le mal du pays',
@@ -320,6 +354,7 @@ export const musicsHippocampeFou: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Langue paternelle',
@@ -329,6 +364,7 @@ export const musicsHippocampeFou: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   // Album : Pas pour les jeunes (2021) - Hippocampe Fou
@@ -340,6 +376,7 @@ export const musicsHippocampeFou: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'La thune de ma femme',
@@ -349,6 +386,7 @@ export const musicsHippocampeFou: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Swipe right',
@@ -358,6 +396,7 @@ export const musicsHippocampeFou: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Wiki freestyle',
@@ -367,6 +406,7 @@ export const musicsHippocampeFou: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Tiens-moi la main',
@@ -376,6 +416,7 @@ export const musicsHippocampeFou: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   // Album : Présent (2023) - Hippocampe Fou
@@ -392,6 +433,7 @@ export const musicsHippocampeFou: UserMusic[] = [
         lastUpdated: "2026-11-20T17:22",
       },
     ],
+    ratingComment: '',
   },
   {
     title: "J'ai fini le taf",
@@ -401,6 +443,7 @@ export const musicsHippocampeFou: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Un peu de magie',
@@ -410,6 +453,7 @@ export const musicsHippocampeFou: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Berceuse',
@@ -419,6 +463,7 @@ export const musicsHippocampeFou: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'DJ PS',
@@ -428,6 +473,7 @@ export const musicsHippocampeFou: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Pool',
@@ -437,6 +483,7 @@ export const musicsHippocampeFou: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Sieste',
@@ -446,6 +493,7 @@ export const musicsHippocampeFou: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Tapalaref',
@@ -455,6 +503,7 @@ export const musicsHippocampeFou: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Tout seul',
@@ -464,6 +513,7 @@ export const musicsHippocampeFou: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Écho (Élodie)',
@@ -473,6 +523,7 @@ export const musicsHippocampeFou: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'On a beau dire',
@@ -482,6 +533,7 @@ export const musicsHippocampeFou: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "L'éternité (Papa)",
@@ -491,6 +543,7 @@ export const musicsHippocampeFou: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Respire',
@@ -500,6 +553,7 @@ export const musicsHippocampeFou: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Au revoir',
@@ -509,6 +563,7 @@ export const musicsHippocampeFou: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   // Autres sorties
@@ -520,6 +575,7 @@ export const musicsHippocampeFou: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Cligne des yeux',
@@ -529,6 +585,7 @@ export const musicsHippocampeFou: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Arbuste généalogique',
@@ -538,6 +595,7 @@ export const musicsHippocampeFou: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Aurore boréale',
@@ -547,6 +605,7 @@ export const musicsHippocampeFou: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'La calvitie',
@@ -556,5 +615,6 @@ export const musicsHippocampeFou: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 ];

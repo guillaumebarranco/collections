@@ -9,6 +9,7 @@ export const musicsRapFrVarious: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Ma femme',
@@ -18,6 +19,7 @@ export const musicsRapFrVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Au summum',
@@ -27,6 +29,7 @@ export const musicsRapFrVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'La tribu de Dana',
@@ -36,6 +39,7 @@ export const musicsRapFrVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Wati by Night',
@@ -45,6 +49,7 @@ export const musicsRapFrVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Le bilan',
@@ -54,6 +59,7 @@ export const musicsRapFrVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Petit Martien',
@@ -63,6 +69,7 @@ export const musicsRapFrVarious: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Le Vice',
@@ -72,6 +79,7 @@ export const musicsRapFrVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'La gagne (feat. Tonton David)',
@@ -81,6 +89,7 @@ export const musicsRapFrVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'La source',
@@ -90,6 +99,7 @@ export const musicsRapFrVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'La Suite',
@@ -99,6 +109,7 @@ export const musicsRapFrVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'à chaque ligne',
@@ -108,6 +119,7 @@ export const musicsRapFrVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Réel',
@@ -117,6 +129,7 @@ export const musicsRapFrVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'On gère',
@@ -126,6 +139,7 @@ export const musicsRapFrVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Surnakkurel 3',
@@ -135,6 +149,7 @@ export const musicsRapFrVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Chanson Triste',
@@ -144,6 +159,7 @@ export const musicsRapFrVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Marche',
@@ -153,6 +169,7 @@ export const musicsRapFrVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Bienvenue Dans La Secte',
@@ -162,6 +179,7 @@ export const musicsRapFrVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Titi parisien - Remix',
@@ -171,6 +189,7 @@ export const musicsRapFrVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title:
@@ -181,6 +200,7 @@ export const musicsRapFrVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Garçon',
@@ -190,6 +210,7 @@ export const musicsRapFrVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Simple et funky',
@@ -199,6 +220,7 @@ export const musicsRapFrVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Seum',
@@ -208,6 +230,7 @@ export const musicsRapFrVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'R&B 2 Rue',
@@ -217,6 +240,7 @@ export const musicsRapFrVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Partis de rien',
@@ -226,6 +250,7 @@ export const musicsRapFrVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'R.A.P',
@@ -235,6 +260,7 @@ export const musicsRapFrVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'A chaque jour...',
@@ -244,6 +270,7 @@ export const musicsRapFrVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Mémo',
@@ -253,6 +280,7 @@ export const musicsRapFrVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Mon papa à moi est un gangster',
@@ -262,6 +290,7 @@ export const musicsRapFrVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: '1000°C',
@@ -271,6 +300,7 @@ export const musicsRapFrVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Accusé de réflexion chapitre 2',
@@ -280,6 +310,7 @@ export const musicsRapFrVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Les princes (feat. Nekfeu)',
@@ -289,6 +320,7 @@ export const musicsRapFrVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Air Max',
@@ -298,6 +330,7 @@ export const musicsRapFrVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Demi-tour (feat Hippocampe fou)',
@@ -307,6 +340,7 @@ export const musicsRapFrVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Bangerang',
@@ -316,6 +350,7 @@ export const musicsRapFrVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Nature morte',
@@ -325,6 +360,7 @@ export const musicsRapFrVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Sommet',
@@ -334,6 +370,7 @@ export const musicsRapFrVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Tôt le matin',
@@ -343,6 +380,7 @@ export const musicsRapFrVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Paradis noir (feat. DJ Pone)',
@@ -352,6 +390,7 @@ export const musicsRapFrVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'ça dégénère',
@@ -361,6 +400,7 @@ export const musicsRapFrVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'La vérité',
@@ -370,6 +410,7 @@ export const musicsRapFrVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Namek',
@@ -379,6 +420,7 @@ export const musicsRapFrVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'MQTB',
@@ -388,6 +430,7 @@ export const musicsRapFrVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'à deux pas',
@@ -397,6 +440,7 @@ export const musicsRapFrVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Mon pote (feat Orelsan)',
@@ -406,6 +450,7 @@ export const musicsRapFrVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Bataclan',
@@ -415,6 +460,7 @@ export const musicsRapFrVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Respect - Radio Edit',
@@ -424,6 +470,7 @@ export const musicsRapFrVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Boomer',
@@ -433,6 +480,7 @@ export const musicsRapFrVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Hardcore',
@@ -442,6 +490,7 @@ export const musicsRapFrVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Là-haut',
@@ -451,6 +500,7 @@ export const musicsRapFrVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Apocalypse 894',
@@ -460,6 +510,7 @@ export const musicsRapFrVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Dépasse tes limites (starring Joey Starr)',
@@ -469,6 +520,7 @@ export const musicsRapFrVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Primitif',
@@ -478,6 +530,7 @@ export const musicsRapFrVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Les Voyages En Train',
@@ -487,6 +540,7 @@ export const musicsRapFrVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Mômes',
@@ -496,6 +550,7 @@ export const musicsRapFrVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'éternité',
@@ -505,6 +560,7 @@ export const musicsRapFrVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'No limites',
@@ -514,6 +570,7 @@ export const musicsRapFrVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Irruption',
@@ -523,6 +580,7 @@ export const musicsRapFrVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Madara',
@@ -532,6 +590,7 @@ export const musicsRapFrVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Yeux disent',
@@ -541,6 +600,7 @@ export const musicsRapFrVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Demi-tour vers le futur',
@@ -550,6 +610,7 @@ export const musicsRapFrVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Bromance',
@@ -559,6 +620,7 @@ export const musicsRapFrVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Allez là',
@@ -568,6 +630,7 @@ export const musicsRapFrVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Hotel Room',
@@ -577,6 +640,7 @@ export const musicsRapFrVarious: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Hey sexy wow',
@@ -586,6 +650,7 @@ export const musicsRapFrVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Show Chaud',
@@ -595,6 +660,7 @@ export const musicsRapFrVarious: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Pom pom pom',
@@ -604,6 +670,7 @@ export const musicsRapFrVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Brandon & Brenda (Clash Sinik & Diam's)",
@@ -613,6 +680,7 @@ export const musicsRapFrVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Ghetto Girls',
@@ -622,5 +690,6 @@ export const musicsRapFrVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 ];

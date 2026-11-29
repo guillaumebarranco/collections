@@ -10,6 +10,7 @@ export const musicsDiams: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Incassables',
@@ -19,6 +20,7 @@ export const musicsDiams: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Mon répertoire',
@@ -28,6 +30,7 @@ export const musicsDiams: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Cruelle à vie',
@@ -37,6 +40,7 @@ export const musicsDiams: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'DJ',
@@ -46,6 +50,7 @@ export const musicsDiams: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Madame qui ?',
@@ -55,6 +60,7 @@ export const musicsDiams: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: '1980',
@@ -64,6 +70,7 @@ export const musicsDiams: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Où je vais',
@@ -73,6 +80,7 @@ export const musicsDiams: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Vénus',
@@ -82,6 +90,7 @@ export const musicsDiams: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Ma souffrance',
@@ -91,6 +100,7 @@ export const musicsDiams: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Évasion',
@@ -100,6 +110,7 @@ export const musicsDiams: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Amoré',
@@ -109,6 +120,7 @@ export const musicsDiams: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Daddy',
@@ -118,6 +130,7 @@ export const musicsDiams: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Parce que',
@@ -127,6 +140,7 @@ export const musicsDiams: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Suzy (2003)',
@@ -136,6 +150,7 @@ export const musicsDiams: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   // Album : Dans ma bulle (2006)
@@ -147,6 +162,7 @@ export const musicsDiams: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'La Boulette (Génération nan nan)',
@@ -156,6 +172,7 @@ export const musicsDiams: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Ma France à moi',
@@ -165,6 +182,7 @@ export const musicsDiams: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Feuille blanche',
@@ -174,6 +192,7 @@ export const musicsDiams: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Jeune Demoiselle',
@@ -183,6 +202,7 @@ export const musicsDiams: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Car tu portes mon nom',
@@ -192,6 +212,7 @@ export const musicsDiams: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Marine',
@@ -201,6 +222,7 @@ export const musicsDiams: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Dans ma bulle',
@@ -210,6 +232,7 @@ export const musicsDiams: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Par amour',
@@ -219,6 +242,7 @@ export const musicsDiams: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Big up',
@@ -228,6 +252,7 @@ export const musicsDiams: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Confessions nocturnes',
@@ -237,6 +262,7 @@ export const musicsDiams: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'T.S.',
@@ -246,6 +272,7 @@ export const musicsDiams: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Me revoilà',
@@ -255,6 +282,7 @@ export const musicsDiams: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Cause à effet',
@@ -264,6 +292,7 @@ export const musicsDiams: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Petite banlieusarde',
@@ -273,5 +302,6 @@ export const musicsDiams: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 ];

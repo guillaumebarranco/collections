@@ -9,6 +9,7 @@ export const musicsBalavoine: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Je ne suis pas un héros',
@@ -18,6 +19,7 @@ export const musicsBalavoine: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Le chanteur',
@@ -27,6 +29,7 @@ export const musicsBalavoine: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Lucie',
@@ -36,6 +39,7 @@ export const musicsBalavoine: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Mon fils ma bataille',
@@ -45,6 +49,7 @@ export const musicsBalavoine: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Aimer est plus fort que d'être aimé",
@@ -54,6 +59,7 @@ export const musicsBalavoine: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Dieu que c'est beau",
@@ -63,6 +69,7 @@ export const musicsBalavoine: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "L'Aziza",
@@ -72,6 +79,7 @@ export const musicsBalavoine: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "La vie ne m'apprend rien",
@@ -81,6 +89,7 @@ export const musicsBalavoine: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Vivre ou survivre',
@@ -90,6 +99,7 @@ export const musicsBalavoine: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   // Autres sorties
@@ -101,6 +111,7 @@ export const musicsBalavoine: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Sauver l'amour",
@@ -110,6 +121,7 @@ export const musicsBalavoine: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "S.O.S. d'un terrien en détresse",
@@ -119,6 +131,7 @@ export const musicsBalavoine: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Soulève-moi',
@@ -128,6 +141,7 @@ export const musicsBalavoine: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Petit homme mort au combat',
@@ -137,6 +151,7 @@ export const musicsBalavoine: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Rien à Foutre',
@@ -146,6 +161,7 @@ export const musicsBalavoine: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Partir avant les miens',
@@ -155,5 +171,6 @@ export const musicsBalavoine: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 ];

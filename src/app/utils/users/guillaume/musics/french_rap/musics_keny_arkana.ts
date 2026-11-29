@@ -10,6 +10,7 @@ export const musicsKenyArkana: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Le Missile Suit Sa Lancée',
@@ -19,6 +20,7 @@ export const musicsKenyArkana: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "J'Viens De L'Incendie",
@@ -28,6 +30,7 @@ export const musicsKenyArkana: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "J'Me Barre",
@@ -37,6 +40,7 @@ export const musicsKenyArkana: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'La Mère Des Enfants Perdus',
@@ -46,6 +50,7 @@ export const musicsKenyArkana: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Entre Les Lignes : Clouée Au Sol',
@@ -55,6 +60,7 @@ export const musicsKenyArkana: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Eh Connard',
@@ -64,6 +70,7 @@ export const musicsKenyArkana: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'La Rage',
@@ -73,6 +80,7 @@ export const musicsKenyArkana: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Le Fardeau',
@@ -82,6 +90,7 @@ export const musicsKenyArkana: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Cueille Ta Vie',
@@ -91,6 +100,7 @@ export const musicsKenyArkana: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Nettoyage Au Kärcher',
@@ -100,6 +110,7 @@ export const musicsKenyArkana: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Victoria',
@@ -120,6 +131,7 @@ export const musicsKenyArkana: UserMusic[] = [
         lastUpdated: '2026-11-20T17:35',
       },
     ],
+    ratingComment: '',
   },
   {
     title: 'Entre Les Mots : Du Local Au Global',
@@ -129,6 +141,7 @@ export const musicsKenyArkana: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Jeunesse Du Monde',
@@ -138,6 +151,7 @@ export const musicsKenyArkana: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Ils Ont Peur De La Liberté',
@@ -147,6 +161,7 @@ export const musicsKenyArkana: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Je Suis La Solitaire',
@@ -156,6 +171,7 @@ export const musicsKenyArkana: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Sans Terre D'Asile",
@@ -165,6 +181,7 @@ export const musicsKenyArkana: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Entre Les Lignes : Une Goutte De Plus',
@@ -174,6 +191,7 @@ export const musicsKenyArkana: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Entre Les Lignes : Prière',
@@ -183,6 +201,7 @@ export const musicsKenyArkana: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   // Album : Tout tourne autour du soleil (2012)
@@ -194,6 +213,7 @@ export const musicsKenyArkana: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Esprits libres',
@@ -203,6 +223,7 @@ export const musicsKenyArkana: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Le Syndrome de l'exclu (feat. RPZ)",
@@ -212,6 +233,7 @@ export const musicsKenyArkana: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Capitale de la rupture',
@@ -221,6 +243,7 @@ export const musicsKenyArkana: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Entre les lignes #1 : Car nous sommes le monde',
@@ -230,6 +253,7 @@ export const musicsKenyArkana: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Vie d'artiste",
@@ -239,6 +263,7 @@ export const musicsKenyArkana: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Gens pressés',
@@ -248,6 +273,7 @@ export const musicsKenyArkana: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Cynisme vous a tué ?',
@@ -257,6 +283,7 @@ export const musicsKenyArkana: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Indignados',
@@ -266,6 +293,7 @@ export const musicsKenyArkana: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Casse le schéma',
@@ -275,6 +303,7 @@ export const musicsKenyArkana: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "J'ai osé",
@@ -284,6 +313,7 @@ export const musicsKenyArkana: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Entre les lignes #2 : 20.12',
@@ -293,6 +323,7 @@ export const musicsKenyArkana: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Y a urgence !',
@@ -302,6 +333,7 @@ export const musicsKenyArkana: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Le monde est notre reflet',
@@ -311,6 +343,7 @@ export const musicsKenyArkana: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Cherche en toi',
@@ -320,6 +353,7 @@ export const musicsKenyArkana: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Fille du vent',
@@ -329,6 +363,7 @@ export const musicsKenyArkana: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Tout tourne autour du soleil',
@@ -338,6 +373,7 @@ export const musicsKenyArkana: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Retour à la terre / Le Retour de l'enfant prodigue",
@@ -347,5 +383,6 @@ export const musicsKenyArkana: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 ];

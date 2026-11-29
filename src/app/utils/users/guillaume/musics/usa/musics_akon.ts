@@ -10,6 +10,7 @@ export const musicsAkon: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Blown Away',
@@ -19,6 +20,7 @@ export const musicsAkon: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Smack That',
@@ -28,6 +30,7 @@ export const musicsAkon: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'I Wanna Love You',
@@ -37,6 +40,7 @@ export const musicsAkon: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'The Rain',
@@ -46,6 +50,7 @@ export const musicsAkon: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Never Took the Time',
@@ -55,6 +60,7 @@ export const musicsAkon: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Mama Africa',
@@ -64,6 +70,7 @@ export const musicsAkon: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "I Can't Wait",
@@ -73,6 +80,7 @@ export const musicsAkon: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Gangsta Bop',
@@ -82,6 +90,7 @@ export const musicsAkon: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Tired of Runnin'",
@@ -91,6 +100,7 @@ export const musicsAkon: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Once in a While',
@@ -100,6 +110,7 @@ export const musicsAkon: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Don't Matter",
@@ -109,6 +120,7 @@ export const musicsAkon: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Sorry, Blame It On Me',
@@ -118,6 +130,7 @@ export const musicsAkon: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Rush',
@@ -127,6 +140,7 @@ export const musicsAkon: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Don't Matter (Calypso Remix)",
@@ -136,6 +150,7 @@ export const musicsAkon: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Gringo',
@@ -145,6 +160,7 @@ export const musicsAkon: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   // Album: Trouble (2004)
@@ -156,6 +172,7 @@ export const musicsAkon: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Trouble Nobody',
@@ -165,6 +182,7 @@ export const musicsAkon: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Bananza (Belly Dancer)',
@@ -174,6 +192,7 @@ export const musicsAkon: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Gangsta',
@@ -183,6 +202,7 @@ export const musicsAkon: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Ghetto',
@@ -192,6 +212,7 @@ export const musicsAkon: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Pot of Gold',
@@ -201,6 +222,7 @@ export const musicsAkon: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Show Out',
@@ -210,6 +232,7 @@ export const musicsAkon: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Lonely',
@@ -219,6 +242,7 @@ export const musicsAkon: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "When the Time's Right",
@@ -228,6 +252,7 @@ export const musicsAkon: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Journey',
@@ -237,6 +262,7 @@ export const musicsAkon: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Don't Let Up",
@@ -246,6 +272,7 @@ export const musicsAkon: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Easy Road',
@@ -255,6 +282,7 @@ export const musicsAkon: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Locked Up (Remix)',
@@ -264,6 +292,7 @@ export const musicsAkon: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   // Album: Freedom (2008)
@@ -275,6 +304,7 @@ export const musicsAkon: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Beautiful',
@@ -284,6 +314,7 @@ export const musicsAkon: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Keep You Much Longer',
@@ -293,6 +324,7 @@ export const musicsAkon: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Troublemaker',
@@ -302,6 +334,7 @@ export const musicsAkon: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "We Don't Care",
@@ -311,6 +344,7 @@ export const musicsAkon: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "I'm So Paid",
@@ -320,6 +354,7 @@ export const musicsAkon: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Holla Holla',
@@ -329,6 +364,7 @@ export const musicsAkon: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Against the Grain',
@@ -338,6 +374,7 @@ export const musicsAkon: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Be With You',
@@ -347,6 +384,7 @@ export const musicsAkon: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Sunny Day',
@@ -356,6 +394,7 @@ export const musicsAkon: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Birthmark',
@@ -365,6 +404,7 @@ export const musicsAkon: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Over the Edge',
@@ -374,6 +414,7 @@ export const musicsAkon: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Freedom',
@@ -383,6 +424,7 @@ export const musicsAkon: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   // Chanson "Dangerous" (album non spécifié dans les données)
@@ -394,5 +436,6 @@ export const musicsAkon: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 ];

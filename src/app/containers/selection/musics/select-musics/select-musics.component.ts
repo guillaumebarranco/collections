@@ -480,6 +480,7 @@ export class SelectMusicsComponent
         byHeart: false,
         favorite: false,
         quotes: [],
+        ratingComment: '',
       }))
     );
   }

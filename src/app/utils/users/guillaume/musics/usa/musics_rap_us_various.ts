@@ -9,6 +9,7 @@ export const musicsRapUsVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Hey Sexy Lady',
@@ -18,6 +19,7 @@ export const musicsRapUsVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Angel',
@@ -32,6 +34,7 @@ export const musicsRapUsVarious: UserMusic[] = [
         lastUpdated: "2026-11-20T17:22",
       },
     ],
+    ratingComment: '',
   },
   {
     title: "It Wasn't Me",
@@ -41,6 +44,7 @@ export const musicsRapUsVarious: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Live Your Life',
@@ -50,6 +54,7 @@ export const musicsRapUsVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'My Love (feat. T.I.)',
@@ -59,6 +64,7 @@ export const musicsRapUsVarious: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Whatever You Like',
@@ -68,6 +74,7 @@ export const musicsRapUsVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Ms. Jackson',
@@ -77,6 +84,7 @@ export const musicsRapUsVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Drop It Like It's Hot",
@@ -86,6 +94,7 @@ export const musicsRapUsVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Hate It Or Love It',
@@ -95,6 +104,7 @@ export const musicsRapUsVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Stronger',
@@ -104,6 +114,7 @@ export const musicsRapUsVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'DNA.',
@@ -113,6 +124,7 @@ export const musicsRapUsVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'King Kunta',
@@ -122,6 +134,7 @@ export const musicsRapUsVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Crank That (Soulja Boy)',
@@ -131,6 +144,7 @@ export const musicsRapUsVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Family Affair',
@@ -140,6 +154,7 @@ export const musicsRapUsVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'How We Do',
@@ -149,6 +164,7 @@ export const musicsRapUsVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Bump, Bump, Bump (feat. P. Diddy)',
@@ -158,6 +174,7 @@ export const musicsRapUsVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'You Be Killin Em',
@@ -167,6 +184,7 @@ export const musicsRapUsVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Disco Inferno',
@@ -176,6 +194,7 @@ export const musicsRapUsVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Candy Shop',
@@ -185,6 +204,7 @@ export const musicsRapUsVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'In Da Club',
@@ -194,6 +214,7 @@ export const musicsRapUsVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: '21 Questions',
@@ -203,6 +224,7 @@ export const musicsRapUsVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'P.I.M.P.',
@@ -212,6 +234,7 @@ export const musicsRapUsVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Snitch',
@@ -221,6 +244,7 @@ export const musicsRapUsVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Bar One',
@@ -230,6 +254,7 @@ export const musicsRapUsVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Super Bass',
@@ -239,6 +264,7 @@ export const musicsRapUsVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Barbie World (with Aqua) [From Barbie The Album]',
@@ -248,6 +274,7 @@ export const musicsRapUsVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Moment 4 Life',
@@ -257,5 +284,6 @@ export const musicsRapUsVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 ];

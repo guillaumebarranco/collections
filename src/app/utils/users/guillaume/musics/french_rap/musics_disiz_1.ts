@@ -10,6 +10,7 @@ export const musicsDisiz1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Le challenger',
@@ -19,6 +20,7 @@ export const musicsDisiz1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Un scratch, un beat, un rap',
@@ -28,6 +30,7 @@ export const musicsDisiz1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "J'pète les plombs",
@@ -37,6 +40,7 @@ export const musicsDisiz1: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "C'est ça la France",
@@ -46,6 +50,7 @@ export const musicsDisiz1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Dieu seul sait quand le glas sonne',
@@ -55,6 +60,7 @@ export const musicsDisiz1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "J'irai cracher sur vos tombes",
@@ -64,6 +70,7 @@ export const musicsDisiz1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Ghetto sitcom',
@@ -73,6 +80,7 @@ export const musicsDisiz1: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Fuck Disiz',
@@ -82,6 +90,7 @@ export const musicsDisiz1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Klash pas quand même',
@@ -91,6 +100,7 @@ export const musicsDisiz1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Plus l'temps",
@@ -100,6 +110,7 @@ export const musicsDisiz1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "L'associé du diable",
@@ -109,6 +120,7 @@ export const musicsDisiz1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "L'avocat des anges",
@@ -118,6 +130,7 @@ export const musicsDisiz1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Lyrics de gamin',
@@ -127,6 +140,7 @@ export const musicsDisiz1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Gnibi',
@@ -136,6 +150,7 @@ export const musicsDisiz1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'La philosophie du hall',
@@ -145,6 +160,7 @@ export const musicsDisiz1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Le poisson rouge',
@@ -154,6 +170,7 @@ export const musicsDisiz1: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Les rumeurs',
@@ -163,6 +180,7 @@ export const musicsDisiz1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Le 6e sens',
@@ -172,6 +190,7 @@ export const musicsDisiz1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Outro',
@@ -181,6 +200,7 @@ export const musicsDisiz1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   // Album : Jeu de Société (2003) - Disiz La Peste
@@ -192,6 +212,7 @@ export const musicsDisiz1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Déjà-vu',
@@ -201,6 +222,7 @@ export const musicsDisiz1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Jeu de société',
@@ -210,6 +232,7 @@ export const musicsDisiz1: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "C'est toujours ça, la France",
@@ -219,6 +242,7 @@ export const musicsDisiz1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Oh, le ouf !',
@@ -228,6 +252,7 @@ export const musicsDisiz1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Evry Slang',
@@ -237,6 +262,7 @@ export const musicsDisiz1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Trop de chichis',
@@ -246,6 +272,7 @@ export const musicsDisiz1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Le Réveil',
@@ -255,6 +282,7 @@ export const musicsDisiz1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Nébuleuse',
@@ -264,6 +292,7 @@ export const musicsDisiz1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'MC Pikachu (interlude)',
@@ -273,6 +302,7 @@ export const musicsDisiz1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Système D',
@@ -282,6 +312,7 @@ export const musicsDisiz1: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'La Trêve',
@@ -291,6 +322,7 @@ export const musicsDisiz1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: '91 Unda',
@@ -300,6 +332,7 @@ export const musicsDisiz1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'À nos actes manqués',
@@ -309,6 +342,7 @@ export const musicsDisiz1: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Cours d'histoire",
@@ -318,6 +352,7 @@ export const musicsDisiz1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Insécurité sociale',
@@ -327,6 +362,7 @@ export const musicsDisiz1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Je suis guèze !',
@@ -336,6 +372,7 @@ export const musicsDisiz1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Viens, on discute',
@@ -345,6 +382,7 @@ export const musicsDisiz1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Le bien, c'est ma cible",
@@ -354,6 +392,7 @@ export const musicsDisiz1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   // Album : Itinéraire d'un Enfant Bronzé (2004) - Disiz La Peste
@@ -365,6 +404,7 @@ export const musicsDisiz1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Gnibi',
@@ -374,6 +414,7 @@ export const musicsDisiz1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Sant Yalla',
@@ -383,6 +424,7 @@ export const musicsDisiz1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Ayoh Neneh',
@@ -392,6 +434,7 @@ export const musicsDisiz1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Djiguën',
@@ -401,6 +444,7 @@ export const musicsDisiz1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Môm',
@@ -410,6 +454,7 @@ export const musicsDisiz1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "N'Dioukel",
@@ -419,6 +464,7 @@ export const musicsDisiz1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Voix du Sénégal',
@@ -428,6 +474,7 @@ export const musicsDisiz1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Sama Ajana',
@@ -437,6 +484,7 @@ export const musicsDisiz1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Sénégalais de France',
@@ -446,6 +494,7 @@ export const musicsDisiz1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Soldat de la paix',
@@ -455,6 +504,7 @@ export const musicsDisiz1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "L'homme rendra des comptes",
@@ -464,6 +514,7 @@ export const musicsDisiz1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Aime ton prochain comme toi-même',
@@ -473,6 +524,7 @@ export const musicsDisiz1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "N'Jillou (Part II)",
@@ -482,6 +534,7 @@ export const musicsDisiz1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   // Album : Les Histoires Extraordinaires d'un Jeune de Banlieue (2006) - Disiz La Peste
@@ -493,6 +546,7 @@ export const musicsDisiz1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Une Histoire Extraordinaire',
@@ -508,6 +562,7 @@ export const musicsDisiz1: UserMusic[] = [
         lastUpdated: '2026-11-20T17:22',
       },
     ],
+    ratingComment: '',
   },
   {
     title: 'Inspecteur Disiz (Street Fabulous Remix)',
@@ -517,6 +572,7 @@ export const musicsDisiz1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Fuck You (Part 1)',
@@ -526,6 +582,7 @@ export const musicsDisiz1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Jeune de Banlieue',
@@ -535,6 +592,7 @@ export const musicsDisiz1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Lily',
@@ -544,6 +602,7 @@ export const musicsDisiz1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Mélissa',
@@ -553,6 +612,7 @@ export const musicsDisiz1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Bo Gosse',
@@ -562,6 +622,7 @@ export const musicsDisiz1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'La Fille Facile',
@@ -571,6 +632,7 @@ export const musicsDisiz1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Miss Désillusion',
@@ -580,6 +642,7 @@ export const musicsDisiz1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Mc Pikachou (Ping Pong & King Kong) (interlude)',
@@ -589,6 +652,7 @@ export const musicsDisiz1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Fuck You (Part 2)',
@@ -598,6 +662,7 @@ export const musicsDisiz1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Juste Kiffer',
@@ -607,6 +672,7 @@ export const musicsDisiz1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Outro (Les Mille Et une Nuits)',
@@ -616,6 +682,7 @@ export const musicsDisiz1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Métis(Se) (Remix)',
@@ -625,6 +692,7 @@ export const musicsDisiz1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Dans Tes Rêves (Radar Mix) (Titres bonus)',
@@ -634,6 +702,7 @@ export const musicsDisiz1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Ultra Bogoss',
@@ -643,5 +712,6 @@ export const musicsDisiz1: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 ];

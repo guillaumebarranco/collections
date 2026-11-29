@@ -10,6 +10,7 @@ export const musicsCasseursFlowters: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: '15h02 - Regarde comme il fait beau (dehors)',
@@ -19,6 +20,7 @@ export const musicsCasseursFlowters: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: '15h45 - Stupide ! Stupide ! Stupide !',
@@ -28,6 +30,7 @@ export const musicsCasseursFlowters: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "16h00 - Tu m'dois d'l'oseille",
@@ -37,6 +40,7 @@ export const musicsCasseursFlowters: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: '16h22 - Deux connards dans un abribus',
@@ -46,6 +50,7 @@ export const musicsCasseursFlowters: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: '17h04 - Prends des pièces',
@@ -55,6 +60,7 @@ export const musicsCasseursFlowters: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: '18h30 - Bloqué',
@@ -64,6 +70,7 @@ export const musicsCasseursFlowters: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: '19h26 - La mort du disque',
@@ -73,6 +80,7 @@ export const musicsCasseursFlowters: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: '20h08 - Dans la place pour être',
@@ -82,6 +90,7 @@ export const musicsCasseursFlowters: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: '20h13 - La nouvelle paire',
@@ -91,6 +100,7 @@ export const musicsCasseursFlowters: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: '22h31 - Fais les backs',
@@ -100,6 +110,7 @@ export const musicsCasseursFlowters: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: '01h14 - Couplet de Claude (Interlude)',
@@ -109,6 +120,7 @@ export const musicsCasseursFlowters: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: '01h16 - Les putes et moi',
@@ -118,6 +130,7 @@ export const musicsCasseursFlowters: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: '01h25 - Johnny Galoche',
@@ -127,6 +140,7 @@ export const musicsCasseursFlowters: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: '01h47 - Change de pote',
@@ -136,6 +150,7 @@ export const musicsCasseursFlowters: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "03h53 - Manger c'est tricher",
@@ -145,6 +160,7 @@ export const musicsCasseursFlowters: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: '04h41 - Greenje et Orselane',
@@ -154,6 +170,7 @@ export const musicsCasseursFlowters: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: '06h16 - Des histoires à raconter',
@@ -163,6 +180,7 @@ export const musicsCasseursFlowters: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   // Album : Comment c'est loin (2015) - Casseurs Flowters
@@ -174,6 +192,7 @@ export const musicsCasseursFlowters: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Au bout du compte',
@@ -183,6 +202,7 @@ export const musicsCasseursFlowters: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "À l'heure où je me couche",
@@ -192,6 +212,7 @@ export const musicsCasseursFlowters: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Quand ton père t'engueule",
@@ -201,6 +222,7 @@ export const musicsCasseursFlowters: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'En boucle',
@@ -210,6 +232,7 @@ export const musicsCasseursFlowters: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Faut qu'on rentre bosser",
@@ -219,6 +242,7 @@ export const musicsCasseursFlowters: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Freestyle Radio Phoenix',
@@ -228,6 +252,7 @@ export const musicsCasseursFlowters: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Le mal est fait',
@@ -237,6 +262,7 @@ export const musicsCasseursFlowters: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "C'est toujours 2 connards dans un abribus",
@@ -246,6 +272,7 @@ export const musicsCasseursFlowters: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Pas n'importe quel toon",
@@ -255,6 +282,7 @@ export const musicsCasseursFlowters: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "J'essaye, j'essaye",
@@ -264,6 +292,7 @@ export const musicsCasseursFlowters: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Promenade imprévue',
@@ -273,6 +302,7 @@ export const musicsCasseursFlowters: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Xavier',
@@ -282,6 +312,7 @@ export const musicsCasseursFlowters: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Wondercash',
@@ -291,6 +322,7 @@ export const musicsCasseursFlowters: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "On est resté à l'hôtel",
@@ -300,6 +332,7 @@ export const musicsCasseursFlowters: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Si facile',
@@ -309,6 +342,7 @@ export const musicsCasseursFlowters: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Inachevés',
@@ -328,6 +362,7 @@ export const musicsCasseursFlowters: UserMusic[] = [
         lastUpdated: '2026-11-20T17:22',
       },
     ],
+    ratingComment: '',
   },
   {
     title: 'Quand on descend vers le centre',
@@ -337,5 +372,6 @@ export const musicsCasseursFlowters: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 ];

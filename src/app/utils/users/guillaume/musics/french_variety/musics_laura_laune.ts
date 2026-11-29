@@ -10,6 +10,7 @@ export const musicsLauraLaune: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Bon ben super',
@@ -19,6 +20,7 @@ export const musicsLauraLaune: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Voldemort',
@@ -28,6 +30,7 @@ export const musicsLauraLaune: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Cordialement',
@@ -37,6 +40,7 @@ export const musicsLauraLaune: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Noël dans ta famille',
@@ -46,6 +50,7 @@ export const musicsLauraLaune: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Voldemort (Acoustique)',
@@ -55,5 +60,6 @@ export const musicsLauraLaune: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 ];

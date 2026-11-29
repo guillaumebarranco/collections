@@ -10,6 +10,7 @@ export const musicsSinik: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: '2 victimes / Un coupable',
@@ -19,6 +20,7 @@ export const musicsSinik: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Mots pour maux',
@@ -28,6 +30,7 @@ export const musicsSinik: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Viens',
@@ -37,6 +40,7 @@ export const musicsSinik: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Men in block',
@@ -46,6 +50,7 @@ export const musicsSinik: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Rêves et cauchemars',
@@ -55,6 +60,7 @@ export const musicsSinik: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'D 3.3.2.',
@@ -64,6 +70,7 @@ export const musicsSinik: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Le même sang',
@@ -73,6 +80,7 @@ export const musicsSinik: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Sombre',
@@ -82,6 +90,7 @@ export const musicsSinik: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Règlement extérieur',
@@ -91,6 +100,7 @@ export const musicsSinik: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Rue du paradis',
@@ -100,6 +110,7 @@ export const musicsSinik: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Pardonnez-moi',
@@ -109,6 +120,7 @@ export const musicsSinik: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: '100 mesures de haines',
@@ -118,6 +130,7 @@ export const musicsSinik: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Cœur de pierre',
@@ -127,6 +140,7 @@ export const musicsSinik: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "L'assassin",
@@ -136,6 +150,7 @@ export const musicsSinik: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Dis-leur 2 ma part',
@@ -145,6 +160,7 @@ export const musicsSinik: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   // Album : Sang froid (2006)
@@ -156,6 +172,7 @@ export const musicsSinik: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Autodestruction',
@@ -165,6 +182,7 @@ export const musicsSinik: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Sarkozik',
@@ -174,6 +192,7 @@ export const musicsSinik: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Descente aux enfers',
@@ -183,6 +202,7 @@ export const musicsSinik: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Un monde meilleur',
@@ -192,6 +212,7 @@ export const musicsSinik: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Mon pire ennemi',
@@ -201,6 +222,7 @@ export const musicsSinik: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Ne dis jamais',
@@ -210,6 +232,7 @@ export const musicsSinik: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Précieuse',
@@ -219,6 +242,7 @@ export const musicsSinik: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Rien n'a changé",
@@ -228,6 +252,7 @@ export const musicsSinik: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Bonhomme',
@@ -237,6 +262,7 @@ export const musicsSinik: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Il faut toujours un drame',
@@ -246,6 +272,7 @@ export const musicsSinik: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'La cité des anges',
@@ -255,6 +282,7 @@ export const musicsSinik: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Si proche des miens',
@@ -264,6 +292,7 @@ export const musicsSinik: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Démence',
@@ -273,6 +302,7 @@ export const musicsSinik: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Zone interdite',
@@ -282,6 +312,7 @@ export const musicsSinik: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Mon pire ennemi (Remix)',
@@ -291,6 +322,7 @@ export const musicsSinik: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Le mot de la fin',
@@ -300,6 +332,7 @@ export const musicsSinik: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   // Autres sorties
   {
@@ -310,5 +343,6 @@ export const musicsSinik: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 ];

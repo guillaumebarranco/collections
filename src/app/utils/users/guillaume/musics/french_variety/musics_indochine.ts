@@ -9,6 +9,7 @@ export const musicsIndochine: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "L'aventurier",
@@ -18,6 +19,7 @@ export const musicsIndochine: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Trois nuits par semaine',
@@ -27,5 +29,6 @@ export const musicsIndochine: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 ];

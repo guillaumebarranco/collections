@@ -10,6 +10,7 @@ export const musicsJenaLee: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Du style',
@@ -19,6 +20,7 @@ export const musicsJenaLee: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "J'aimerais tellement",
@@ -28,6 +30,7 @@ export const musicsJenaLee: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Banalité',
@@ -37,6 +40,7 @@ export const musicsJenaLee: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Redeviens toi-même',
@@ -46,6 +50,7 @@ export const musicsJenaLee: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Je rêve en enfer',
@@ -55,6 +60,7 @@ export const musicsJenaLee: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Dépendance',
@@ -64,6 +70,7 @@ export const musicsJenaLee: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Emo/Rnb',
@@ -73,6 +80,7 @@ export const musicsJenaLee: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Je suis',
@@ -82,6 +90,7 @@ export const musicsJenaLee: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Je préfère',
@@ -91,6 +100,7 @@ export const musicsJenaLee: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Victime idéale',
@@ -100,6 +110,7 @@ export const musicsJenaLee: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Vous remercier / remerciements',
@@ -109,5 +120,6 @@ export const musicsJenaLee: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 ];

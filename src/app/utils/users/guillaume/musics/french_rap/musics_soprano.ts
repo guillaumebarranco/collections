@@ -10,6 +10,7 @@ export const musicsSoprano: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Le divan',
@@ -19,6 +20,7 @@ export const musicsSoprano: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Mélancolique anonyme (feat Diam's)",
@@ -28,6 +30,7 @@ export const musicsSoprano: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Bombe humaine',
@@ -37,6 +40,7 @@ export const musicsSoprano: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Halla Halla',
@@ -46,6 +50,7 @@ export const musicsSoprano: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Dans ma tête',
@@ -55,6 +60,7 @@ export const musicsSoprano: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Moi j'ai pas",
@@ -64,6 +70,7 @@ export const musicsSoprano: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'La famille (feat Léa Castel)',
@@ -73,6 +80,7 @@ export const musicsSoprano: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Tant que Dieu (Remix) (feat Mino)',
@@ -82,6 +90,7 @@ export const musicsSoprano: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Juste fais le (feat Le Rat Luciano)',
@@ -91,6 +100,7 @@ export const musicsSoprano: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Le bistro du coin',
@@ -100,6 +110,7 @@ export const musicsSoprano: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'À la bien!',
@@ -109,6 +120,7 @@ export const musicsSoprano: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Welcome (feat Psy 4 de la rime)',
@@ -118,6 +130,7 @@ export const musicsSoprano: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Parle-moi',
@@ -127,6 +140,7 @@ export const musicsSoprano: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Ferme les yeux et imagine-toi (feat Blacko)',
@@ -136,6 +150,7 @@ export const musicsSoprano: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Passe-moi le mic',
@@ -145,6 +160,7 @@ export const musicsSoprano: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Puisqu'il faut vivre",
@@ -154,6 +170,7 @@ export const musicsSoprano: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "L'hiver d'un été (Bonus)",
@@ -163,6 +180,7 @@ export const musicsSoprano: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   // Album : Cosmopolitanie (2009)
@@ -174,6 +192,7 @@ export const musicsSoprano: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Cosmo',
@@ -183,6 +202,7 @@ export const musicsSoprano: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Ils nous connaissent pas',
@@ -192,6 +212,7 @@ export const musicsSoprano: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Clown',
@@ -201,6 +222,7 @@ export const musicsSoprano: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Fresh Prince (featuring Uncle Phil)',
@@ -210,6 +232,7 @@ export const musicsSoprano: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Hello',
@@ -219,6 +242,7 @@ export const musicsSoprano: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Justice',
@@ -228,6 +252,7 @@ export const musicsSoprano: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Le pain',
@@ -237,6 +262,7 @@ export const musicsSoprano: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Danse ce soir / Midnightlude',
@@ -246,6 +272,7 @@ export const musicsSoprano: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Kalash & Roses',
@@ -255,6 +282,7 @@ export const musicsSoprano: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Ti Amo',
@@ -264,6 +292,7 @@ export const musicsSoprano: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Même pas un peu',
@@ -273,6 +302,7 @@ export const musicsSoprano: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'M. et Mme Smith (featuring Kayna Samet)',
@@ -282,6 +312,7 @@ export const musicsSoprano: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Luna',
@@ -291,6 +322,7 @@ export const musicsSoprano: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Mélancolie',
@@ -300,6 +332,7 @@ export const musicsSoprano: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Bomb [Titre Bonus iTunes]',
@@ -309,6 +342,7 @@ export const musicsSoprano: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   // Album : E = 2 MC's (2011)
@@ -320,6 +354,7 @@ export const musicsSoprano: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Flow siamois',
@@ -329,6 +364,7 @@ export const musicsSoprano: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Avant de s'en aller",
@@ -338,6 +374,7 @@ export const musicsSoprano: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Meskine',
@@ -347,6 +384,7 @@ export const musicsSoprano: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "J'ai vu",
@@ -356,6 +394,7 @@ export const musicsSoprano: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Simple constat 5',
@@ -365,6 +404,7 @@ export const musicsSoprano: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Rêves et illusions',
@@ -374,6 +414,7 @@ export const musicsSoprano: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Le temps d'une pause (avec Sarah Riani)",
@@ -383,6 +424,7 @@ export const musicsSoprano: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Afrika',
@@ -392,6 +434,7 @@ export const musicsSoprano: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Je rappe comme ça me chante',
@@ -401,6 +444,7 @@ export const musicsSoprano: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Secret de polichinelle (avec Carpe Diem)',
@@ -410,6 +454,7 @@ export const musicsSoprano: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'A plumes ouvertes',
@@ -419,6 +464,7 @@ export const musicsSoprano: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   // Psy 4 de la Rime
@@ -430,6 +476,7 @@ export const musicsSoprano: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Le monde est stone',
@@ -439,6 +486,7 @@ export const musicsSoprano: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   // Autres sorties
@@ -450,6 +498,7 @@ export const musicsSoprano: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Soprakountach',
@@ -459,6 +508,7 @@ export const musicsSoprano: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Millionnaire',
@@ -468,6 +518,7 @@ export const musicsSoprano: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Hiro (feat. Indila)',
@@ -477,6 +528,7 @@ export const musicsSoprano: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Inaya',
@@ -486,6 +538,7 @@ export const musicsSoprano: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'La force de reconstruire (feat. Don Diego et K-Rlos)',
@@ -495,6 +548,7 @@ export const musicsSoprano: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "J'étais comme eux (feat. Demon One)",
@@ -504,5 +558,6 @@ export const musicsSoprano: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 ];

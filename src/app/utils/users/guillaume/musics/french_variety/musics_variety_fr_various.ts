@@ -9,6 +9,7 @@ export const musicsVarietyFrVarious: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Je te promets',
@@ -18,6 +19,7 @@ export const musicsVarietyFrVarious: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Dis-moi',
@@ -27,6 +29,7 @@ export const musicsVarietyFrVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Dernière danse',
@@ -36,6 +39,7 @@ export const musicsVarietyFrVarious: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Le chemin (feat. Sita)',
@@ -45,6 +49,7 @@ export const musicsVarietyFrVarious: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Sous le vent',
@@ -54,6 +59,7 @@ export const musicsVarietyFrVarious: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'La lettre',
@@ -63,6 +69,7 @@ export const musicsVarietyFrVarious: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Place des grands hommes',
@@ -72,6 +79,7 @@ export const musicsVarietyFrVarious: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Chanter pour ceux qui sont loin de chez eux - Remasterisé en 2002',
@@ -81,6 +89,7 @@ export const musicsVarietyFrVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Trop peu de temps',
@@ -90,6 +99,7 @@ export const musicsVarietyFrVarious: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Foule sentimentale',
@@ -99,6 +109,7 @@ export const musicsVarietyFrVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'La groupie du pianiste - Remasterisé en 2002',
@@ -108,6 +119,7 @@ export const musicsVarietyFrVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'La vie en rose',
@@ -117,6 +129,7 @@ export const musicsVarietyFrVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Sans contrefaçon',
@@ -126,6 +139,7 @@ export const musicsVarietyFrVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Désenchantée',
@@ -135,6 +149,7 @@ export const musicsVarietyFrVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Pourvu qu'elles soient douces",
@@ -144,6 +159,7 @@ export const musicsVarietyFrVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Ma préférence',
@@ -153,6 +169,7 @@ export const musicsVarietyFrVarious: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Un homme heureux',
@@ -168,6 +185,7 @@ export const musicsVarietyFrVarious: UserMusic[] = [
         lastUpdated: '2026-11-20T17:22',
       },
     ],
+    ratingComment: '',
   },
   {
     title: 'Ziggy (Un garçon pas comme les autres)',
@@ -177,6 +195,7 @@ export const musicsVarietyFrVarious: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Belle (with Patrick Fiori & Garou)',
@@ -186,6 +205,7 @@ export const musicsVarietyFrVarious: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Les rois du monde',
@@ -195,6 +215,7 @@ export const musicsVarietyFrVarious: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Cendrillon',
@@ -204,6 +225,7 @@ export const musicsVarietyFrVarious: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "La maladie d'amour",
@@ -213,6 +235,7 @@ export const musicsVarietyFrVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Parce qu'on vient de loin",
@@ -222,6 +245,7 @@ export const musicsVarietyFrVarious: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Il jouait du piano debout - Remasterisé en 2004',
@@ -231,6 +255,7 @@ export const musicsVarietyFrVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Il est libre Max',
@@ -240,6 +265,7 @@ export const musicsVarietyFrVarious: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Elle a les yeux revolver',
@@ -249,6 +275,7 @@ export const musicsVarietyFrVarious: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'beau-papa',
@@ -258,6 +285,7 @@ export const musicsVarietyFrVarious: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Ma philosophie',
@@ -267,6 +295,7 @@ export const musicsVarietyFrVarious: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Emmenez-moi',
@@ -276,6 +305,7 @@ export const musicsVarietyFrVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Femme Like U',
@@ -285,6 +315,7 @@ export const musicsVarietyFrVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Le blues du businessman',
@@ -294,6 +325,7 @@ export const musicsVarietyFrVarious: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Sensualité',
@@ -303,6 +335,7 @@ export const musicsVarietyFrVarious: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Les Champs-Elysées',
@@ -312,6 +345,7 @@ export const musicsVarietyFrVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Le mur du son',
@@ -321,6 +355,7 @@ export const musicsVarietyFrVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Mon amant de Saint-Jean',
@@ -330,6 +365,7 @@ export const musicsVarietyFrVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Respire',
@@ -339,6 +375,7 @@ export const musicsVarietyFrVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Toutes les femmes de ta vie',
@@ -348,6 +385,7 @@ export const musicsVarietyFrVarious: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Macumba',
@@ -357,6 +395,7 @@ export const musicsVarietyFrVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Partenaire Particulier',
@@ -366,6 +405,7 @@ export const musicsVarietyFrVarious: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Une belle personne',
@@ -375,6 +415,7 @@ export const musicsVarietyFrVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Face à la mer',
@@ -384,6 +425,7 @@ export const musicsVarietyFrVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'La vie par procuration',
@@ -393,6 +435,7 @@ export const musicsVarietyFrVarious: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Les sardines',
@@ -402,6 +445,7 @@ export const musicsVarietyFrVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Elle habite ici',
@@ -411,6 +455,7 @@ export const musicsVarietyFrVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'La bohème',
@@ -420,6 +465,7 @@ export const musicsVarietyFrVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Résiste',
@@ -429,6 +475,7 @@ export const musicsVarietyFrVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Le sud',
@@ -438,6 +485,7 @@ export const musicsVarietyFrVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Les Démons De Minuit',
@@ -447,6 +495,7 @@ export const musicsVarietyFrVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Mon père était tellement de gauche',
@@ -456,6 +505,7 @@ export const musicsVarietyFrVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Il avait les mots',
@@ -465,6 +515,7 @@ export const musicsVarietyFrVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Comme avant',
@@ -474,6 +525,7 @@ export const musicsVarietyFrVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "T'en vas pas",
@@ -483,5 +535,6 @@ export const musicsVarietyFrVarious: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 ];

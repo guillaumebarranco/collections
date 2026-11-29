@@ -10,6 +10,7 @@ export const musicsLadyGaga: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Alejandro',
@@ -19,6 +20,7 @@ export const musicsLadyGaga: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Monster',
@@ -28,6 +30,7 @@ export const musicsLadyGaga: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Speechless',
@@ -37,6 +40,7 @@ export const musicsLadyGaga: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Dance In The Dark',
@@ -46,6 +50,7 @@ export const musicsLadyGaga: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Telephone',
@@ -55,6 +60,7 @@ export const musicsLadyGaga: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'So Happy I Could Die',
@@ -64,6 +70,7 @@ export const musicsLadyGaga: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Teeth',
@@ -73,6 +80,7 @@ export const musicsLadyGaga: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   // Album: The Fame (2008)
@@ -84,6 +92,7 @@ export const musicsLadyGaga: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'LoveGame',
@@ -93,6 +102,7 @@ export const musicsLadyGaga: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Paparazzi',
@@ -102,6 +112,7 @@ export const musicsLadyGaga: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Poker Face',
@@ -111,6 +122,7 @@ export const musicsLadyGaga: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'I Like It Rough',
@@ -120,6 +132,7 @@ export const musicsLadyGaga: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Eh Eh (Nothing Else I Can Say)',
@@ -129,6 +142,7 @@ export const musicsLadyGaga: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Starstruck',
@@ -138,6 +152,7 @@ export const musicsLadyGaga: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Beautiful, Dirty, Rich',
@@ -147,6 +162,7 @@ export const musicsLadyGaga: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'The Fame',
@@ -156,6 +172,7 @@ export const musicsLadyGaga: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Money Honey',
@@ -165,6 +182,7 @@ export const musicsLadyGaga: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Boys Boys Boys',
@@ -174,6 +192,7 @@ export const musicsLadyGaga: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Paper Gangsta',
@@ -183,6 +202,7 @@ export const musicsLadyGaga: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Brown Eyes',
@@ -192,6 +212,7 @@ export const musicsLadyGaga: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Summerboy',
@@ -201,6 +222,7 @@ export const musicsLadyGaga: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Disco Heaven',
@@ -210,6 +232,7 @@ export const musicsLadyGaga: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Retro Dance Freak',
@@ -219,6 +242,7 @@ export const musicsLadyGaga: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   // Autres
@@ -230,5 +254,6 @@ export const musicsLadyGaga: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 ];

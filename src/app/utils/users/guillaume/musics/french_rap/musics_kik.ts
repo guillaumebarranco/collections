@@ -10,6 +10,7 @@ export const musicsKik: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Démonté (feat. De La Hoz)',
@@ -19,6 +20,7 @@ export const musicsKik: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Algie',
@@ -28,6 +30,7 @@ export const musicsKik: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: '4 millions',
@@ -37,6 +40,7 @@ export const musicsKik: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Par habitude',
@@ -46,6 +50,7 @@ export const musicsKik: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Ikigai',
@@ -55,6 +60,7 @@ export const musicsKik: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Quand j'étais petit",
@@ -64,6 +70,7 @@ export const musicsKik: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Adieu',
@@ -73,6 +80,7 @@ export const musicsKik: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'SOS',
@@ -82,6 +90,7 @@ export const musicsKik: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "T'es la meilleure",
@@ -91,6 +100,7 @@ export const musicsKik: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Bandana Mauve',
@@ -100,6 +110,7 @@ export const musicsKik: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Dernier texto',
@@ -109,6 +120,7 @@ export const musicsKik: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Megazord (feat. P.Prod)',
@@ -118,6 +130,7 @@ export const musicsKik: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: '1000 façons',
@@ -127,6 +140,7 @@ export const musicsKik: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Très loin',
@@ -136,6 +150,7 @@ export const musicsKik: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Tous les jours',
@@ -145,6 +160,7 @@ export const musicsKik: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'La Paix',
@@ -154,6 +170,7 @@ export const musicsKik: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Oui',
@@ -163,6 +180,7 @@ export const musicsKik: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   // Album : Rubi (2022)
@@ -174,6 +192,7 @@ export const musicsKik: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Rubi (feat. Rubi)',
@@ -183,6 +202,7 @@ export const musicsKik: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Encore une',
@@ -192,6 +212,7 @@ export const musicsKik: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'rap_machinev2.1.exe',
@@ -201,6 +222,7 @@ export const musicsKik: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Ma tess',
@@ -210,6 +232,7 @@ export const musicsKik: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Tout ira bien (feat. Soprano)',
@@ -219,6 +242,7 @@ export const musicsKik: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Nul au foot',
@@ -228,6 +252,7 @@ export const musicsKik: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Interlude : 5 étoiles',
@@ -237,6 +262,7 @@ export const musicsKik: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Poudre dodo (feat. Rubi)',
@@ -246,6 +272,7 @@ export const musicsKik: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Interlude : l'enveloppe verte",
@@ -255,6 +282,7 @@ export const musicsKik: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Lettre a mon ex',
@@ -264,6 +292,7 @@ export const musicsKik: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Pachémwa (feat. Bigflo & Oli)',
@@ -273,6 +302,7 @@ export const musicsKik: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Jamais content',
@@ -282,6 +312,7 @@ export const musicsKik: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Ça va ?',
@@ -300,6 +331,7 @@ export const musicsKik: UserMusic[] = [
         lastUpdated: "2026-11-20T17:22",
       },
     ],
+    ratingComment: '',
   },
   {
     title: 'Au fond du miroir',
@@ -309,6 +341,7 @@ export const musicsKik: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "L'anniversaire de Julie (feat. Rubi)",
@@ -318,6 +351,7 @@ export const musicsKik: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Elle sait',
@@ -327,6 +361,7 @@ export const musicsKik: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'BlaBla',
@@ -336,6 +371,7 @@ export const musicsKik: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   // Singles et autres sorties
@@ -347,6 +383,7 @@ export const musicsKik: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Quoi de neuf?',
@@ -356,6 +393,7 @@ export const musicsKik: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Rose',
@@ -365,6 +403,7 @@ export const musicsKik: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'À ma place',
@@ -374,6 +413,7 @@ export const musicsKik: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Plage 80',
@@ -383,6 +423,7 @@ export const musicsKik: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Rayon de soleil',
@@ -392,6 +433,7 @@ export const musicsKik: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'La dernière fois que je parle de toi',
@@ -401,5 +443,6 @@ export const musicsKik: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 ];

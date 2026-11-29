@@ -10,6 +10,7 @@ export const musicsSinguila: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Ghetto compositeur',
@@ -19,6 +20,7 @@ export const musicsSinguila: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Ma nature',
@@ -28,6 +30,7 @@ export const musicsSinguila: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Le misérable',
@@ -37,6 +40,7 @@ export const musicsSinguila: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Reste Telle Que Tu Es',
@@ -46,6 +50,7 @@ export const musicsSinguila: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Le Temps Passe Trop Vite',
@@ -55,6 +60,7 @@ export const musicsSinguila: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Interlude Outsider',
@@ -64,6 +70,7 @@ export const musicsSinguila: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Outsider',
@@ -73,6 +80,7 @@ export const musicsSinguila: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Femme pressée',
@@ -82,6 +90,7 @@ export const musicsSinguila: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "L'Enfant Du Pays",
@@ -91,6 +100,7 @@ export const musicsSinguila: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Apprendre à pardonner',
@@ -100,6 +110,7 @@ export const musicsSinguila: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Interlude l'imposteur",
@@ -109,6 +120,7 @@ export const musicsSinguila: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "L'imposteur",
@@ -118,6 +130,7 @@ export const musicsSinguila: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Les amoureux du hip-hop',
@@ -127,6 +140,7 @@ export const musicsSinguila: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   // Album : On ne vit qu'une fois (2004)
@@ -138,6 +152,7 @@ export const musicsSinguila: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Ma conscience',
@@ -147,6 +162,7 @@ export const musicsSinguila: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "J'avance en chantant",
@@ -156,6 +172,7 @@ export const musicsSinguila: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Préparatifs',
@@ -165,6 +182,7 @@ export const musicsSinguila: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Aïcha',
@@ -174,6 +192,7 @@ export const musicsSinguila: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Moi et mes gars',
@@ -183,6 +202,7 @@ export const musicsSinguila: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Comme personne',
@@ -192,6 +212,7 @@ export const musicsSinguila: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Elle me saoule',
@@ -201,6 +222,7 @@ export const musicsSinguila: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Je doute',
@@ -210,6 +232,7 @@ export const musicsSinguila: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Tournons la page',
@@ -219,6 +242,7 @@ export const musicsSinguila: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "C'est trop",
@@ -228,6 +252,7 @@ export const musicsSinguila: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Malédiction',
@@ -237,6 +262,7 @@ export const musicsSinguila: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Le roi des connards',
@@ -246,6 +272,7 @@ export const musicsSinguila: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'En bas de ma fenêtre',
@@ -255,6 +282,7 @@ export const musicsSinguila: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Evité',
@@ -264,6 +292,7 @@ export const musicsSinguila: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Trop tard',
@@ -273,5 +302,6 @@ export const musicsSinguila: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 ];

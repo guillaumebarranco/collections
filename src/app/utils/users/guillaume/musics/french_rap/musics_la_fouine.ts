@@ -10,6 +10,7 @@ export const musicsLaFouine: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Qui peut me stopper ?',
@@ -19,6 +20,7 @@ export const musicsLaFouine: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Reste en chien (featuring Booba)',
@@ -28,6 +30,7 @@ export const musicsLaFouine: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Drôle de parcours',
@@ -37,6 +40,7 @@ export const musicsLaFouine: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Tombé pour elle (featuring Amel Bent)',
@@ -46,6 +50,7 @@ export const musicsLaFouine: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'La Danse du ghetto',
@@ -55,6 +60,7 @@ export const musicsLaFouine: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "C'est pas la peine",
@@ -64,6 +70,7 @@ export const musicsLaFouine: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Ma tabatière (chronique d'un dealeur)",
@@ -73,6 +80,7 @@ export const musicsLaFouine: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Contrôle abusif',
@@ -82,6 +90,7 @@ export const musicsLaFouine: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Laissez-moi dénoncer',
@@ -91,6 +100,7 @@ export const musicsLaFouine: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "On s'en bat les couilles",
@@ -100,6 +110,7 @@ export const musicsLaFouine: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Banlieue sale (featuring Gued'1 et Kennedy)",
@@ -109,6 +120,7 @@ export const musicsLaFouine: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Le cœur du problème',
@@ -118,6 +130,7 @@ export const musicsLaFouine: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Je regarde là-haut',
@@ -127,6 +140,7 @@ export const musicsLaFouine: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Ma life',
@@ -136,6 +150,7 @@ export const musicsLaFouine: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Partout pareil',
@@ -145,6 +160,7 @@ export const musicsLaFouine: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Quel est mon rôle ? (Outro)',
@@ -154,6 +170,7 @@ export const musicsLaFouine: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   // Album: Mes repères
   {
@@ -164,6 +181,7 @@ export const musicsLaFouine: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Immortelles',
@@ -173,6 +191,7 @@ export const musicsLaFouine: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Tous les mêmes',
@@ -182,6 +201,7 @@ export const musicsLaFouine: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Rap français',
@@ -191,6 +211,7 @@ export const musicsLaFouine: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Ça fait mal',
@@ -200,6 +221,7 @@ export const musicsLaFouine: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "On fait l'taf",
@@ -209,6 +231,7 @@ export const musicsLaFouine: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Interlude en studio',
@@ -218,6 +241,7 @@ export const musicsLaFouine: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "De l'or",
@@ -227,6 +251,7 @@ export const musicsLaFouine: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Repartir à zero (feat. Soprano)',
@@ -236,6 +261,7 @@ export const musicsLaFouine: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Interlude salam',
@@ -245,6 +271,7 @@ export const musicsLaFouine: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Afrika',
@@ -254,6 +281,7 @@ export const musicsLaFouine: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Hamdoulah moi ça va (feat. Canardo)',
@@ -263,6 +291,7 @@ export const musicsLaFouine: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Rap inconscient',
@@ -272,6 +301,7 @@ export const musicsLaFouine: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Chips',
@@ -281,6 +311,7 @@ export const musicsLaFouine: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Mes repères',
@@ -290,6 +321,7 @@ export const musicsLaFouine: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Je sais ou ça ramène',
@@ -299,6 +331,7 @@ export const musicsLaFouine: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'La Mémoire dans la peau',
@@ -308,6 +341,7 @@ export const musicsLaFouine: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Feu rouge',
@@ -317,6 +351,7 @@ export const musicsLaFouine: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Ça fait mal - Remix (feat. Soprano & Sefyu)',
@@ -326,5 +361,6 @@ export const musicsLaFouine: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 ];

@@ -8,6 +8,7 @@ export const musicsMaxBoublil: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Une larme qui coule',
@@ -17,6 +18,7 @@ export const musicsMaxBoublil: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Montrez les nous',
@@ -26,6 +28,7 @@ export const musicsMaxBoublil: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Susan Boyle',
@@ -35,6 +38,7 @@ export const musicsMaxBoublil: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Chatroulette',
@@ -44,6 +48,7 @@ export const musicsMaxBoublil: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "L'Inconnue du boulevard Bessières",
@@ -53,6 +58,7 @@ export const musicsMaxBoublil: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Depuis que tu n'es plus là",
@@ -62,6 +68,7 @@ export const musicsMaxBoublil: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Chanson raciste',
@@ -71,6 +78,7 @@ export const musicsMaxBoublil: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Clash gentil',
@@ -80,6 +88,7 @@ export const musicsMaxBoublil: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Joyeux Noël',
@@ -89,6 +98,7 @@ export const musicsMaxBoublil: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "J'aime les moches",
@@ -98,6 +108,7 @@ export const musicsMaxBoublil: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Mon coloc'",
@@ -107,6 +118,7 @@ export const musicsMaxBoublil: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "J'kiffe ton tugudu",
@@ -116,6 +128,7 @@ export const musicsMaxBoublil: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Tous des mythos',
@@ -125,6 +138,7 @@ export const musicsMaxBoublil: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Moyen Moyenne',
@@ -134,6 +148,7 @@ export const musicsMaxBoublil: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Bois !',
@@ -143,6 +158,7 @@ export const musicsMaxBoublil: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'En couple',
@@ -152,6 +168,7 @@ export const musicsMaxBoublil: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Boom Boom Boom',
@@ -161,6 +178,7 @@ export const musicsMaxBoublil: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Exhibitiodance',
@@ -170,6 +188,7 @@ export const musicsMaxBoublil: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "T'es bonne…",
@@ -179,6 +198,7 @@ export const musicsMaxBoublil: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "J'entends rien !",
@@ -188,6 +208,7 @@ export const musicsMaxBoublil: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Prête-moi ta meuf',
@@ -197,6 +218,7 @@ export const musicsMaxBoublil: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Put Your Sex in the Air',
@@ -206,6 +228,7 @@ export const musicsMaxBoublil: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Addict',
@@ -215,6 +238,7 @@ export const musicsMaxBoublil: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "FREDDY (C'est trop gros)",
@@ -224,6 +248,7 @@ export const musicsMaxBoublil: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'En boîte',
@@ -233,6 +258,7 @@ export const musicsMaxBoublil: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Pâte à crêpe',
@@ -242,5 +268,6 @@ export const musicsMaxBoublil: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 ];

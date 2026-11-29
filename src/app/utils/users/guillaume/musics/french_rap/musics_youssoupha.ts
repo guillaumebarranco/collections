@@ -9,6 +9,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   // Album : À chaque frère (2007) - Youssoupha
   {
@@ -19,6 +20,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Ma destinée',
@@ -28,6 +30,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Les apparences nous mentent',
@@ -37,6 +40,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Macadam',
@@ -46,6 +50,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Dangereux',
@@ -55,6 +60,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Les meilleurs ennemis',
@@ -64,6 +70,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Nouveau désordre',
@@ -73,6 +80,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Ma sueur et mes larmes',
@@ -82,6 +90,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'One love',
@@ -91,6 +100,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Scénario',
@@ -100,6 +110,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'En marge',
@@ -109,6 +120,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Dans une autre vie',
@@ -118,6 +130,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Le monde est à vendre',
@@ -127,6 +140,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Rendons à Césaire...',
@@ -136,6 +150,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Classique (plus rien ne m'étonne)",
@@ -145,6 +160,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Éternel recommencement',
@@ -154,6 +170,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   // Album : Sur les chemins du retour (2009) - Youssoupha
@@ -165,6 +182,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Apprentissage',
@@ -174,6 +192,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Itinéraire d'un blédard devenu banlieusard",
@@ -183,6 +202,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'A force de le dire',
@@ -192,6 +212,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Le ghetto n'est pas un abri",
@@ -201,6 +222,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Calmement',
@@ -210,6 +232,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Escale (interlude)',
@@ -219,6 +242,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'La même adresse',
@@ -228,6 +252,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Le message',
@@ -237,6 +262,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "L'effet papillon",
@@ -246,6 +272,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Check de l'épaule",
@@ -255,6 +282,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Dans la légende',
@@ -264,6 +292,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Quinze ans en arrière',
@@ -273,6 +302,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   // Album : Noir Désir (2012) - Youssoupha
@@ -284,6 +314,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Viens',
@@ -293,6 +324,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "J'ai changé",
@@ -302,6 +334,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Menace de mort',
@@ -311,6 +344,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Histoires vraies',
@@ -320,6 +354,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Irréversible',
@@ -329,6 +364,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Les Disques de mon père',
@@ -338,6 +374,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "L'enfer c'est les autres",
@@ -347,6 +384,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'B.A.O.',
@@ -356,6 +394,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Gestelude, Pt. 1',
@@ -365,6 +404,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Noir désir',
@@ -374,6 +414,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Tout l'amour du monde",
@@ -383,6 +424,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Dreamin'",
@@ -392,6 +434,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Gestelude, Pt. 2',
@@ -401,6 +444,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'La vie est belle',
@@ -410,6 +454,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Espérance de vie',
@@ -419,6 +464,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: '4h37 (Outro)',
@@ -428,6 +474,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Poids plume Remix (Bonus Itunes Version)',
@@ -437,6 +484,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'On se connaît (Bonus Version Deluxe)',
@@ -446,6 +494,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   // Album : NGRTD (2015) - Youssoupha
@@ -457,6 +506,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Salaam',
@@ -466,6 +516,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Points communs',
@@ -475,6 +526,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Maman m'a dit",
@@ -484,6 +536,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Memento',
@@ -493,6 +546,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Love Musik',
@@ -502,6 +556,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'À cause de moi',
@@ -511,6 +566,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Chanson française',
@@ -520,6 +576,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Entourage',
@@ -529,6 +586,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Le score',
@@ -538,6 +596,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Niquer ma vie',
@@ -547,6 +606,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Mannschaft',
@@ -556,6 +616,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Black Out',
@@ -565,6 +626,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Smile',
@@ -574,6 +636,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Négritude',
@@ -583,6 +646,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Mourir mille fois',
@@ -592,6 +656,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   // Album : Polaroïd Experience (2018) - Youssoupha
@@ -603,6 +668,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'La cassette',
@@ -612,6 +678,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Devenir vieux',
@@ -621,6 +688,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "M'en aller",
@@ -630,6 +698,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Avoir de l'argent",
@@ -639,6 +708,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Les sentiments à l'envers",
@@ -648,6 +718,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Alléluia / 1989',
@@ -657,6 +728,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Par amour',
@@ -666,6 +738,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Niama na yo',
@@ -675,6 +748,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Devant',
@@ -684,6 +758,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Mourir ensemble',
@@ -693,6 +768,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Le jour où j'ai arrêté le rap",
@@ -702,6 +778,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   // Album : Neptune Terminus (2021) - Youssoupha
@@ -713,6 +790,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'ASTRONAUTE',
@@ -722,6 +800,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'SOLAAR PLEURE',
@@ -731,6 +810,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'GOSPEL',
@@ -740,6 +820,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'KASH',
@@ -749,6 +830,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'BAGARRER',
@@ -758,6 +840,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'MARYAM',
@@ -767,6 +850,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'NEPTUNE TERMINUS',
@@ -776,6 +860,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'INTERSTELLAR',
@@ -785,6 +870,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'MON ROI',
@@ -794,6 +880,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'AMBITION - GUINÉE CONAKRY',
@@ -803,6 +890,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'COLLISION',
@@ -812,6 +900,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'APRÈS-SOIRÉE',
@@ -821,6 +910,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'À CHAQUE JOUR...',
@@ -830,6 +920,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'BOOMERANG',
@@ -839,6 +930,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'LA FIN DU MONDE',
@@ -848,6 +940,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   // Album : Amour Suprême (2025) - Youssoupha
@@ -859,6 +952,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Zequin theory',
@@ -868,6 +962,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Nouveau karaté',
@@ -877,6 +972,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Les Almadies (interlude)',
@@ -886,6 +982,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Dieu est grande',
@@ -895,6 +992,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Faire mieux',
@@ -904,6 +1002,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Gospel Molotov',
@@ -913,6 +1012,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Grand boubou des ancêtres',
@@ -922,6 +1022,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Prose Combat',
@@ -931,6 +1032,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Amour Suprême',
@@ -940,6 +1042,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'God Bless',
@@ -949,6 +1052,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Gigi',
@@ -958,6 +1062,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Prier sans crainte',
@@ -967,6 +1072,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   // Autres sorties
@@ -978,6 +1084,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'I Know - Street Remix',
@@ -987,6 +1094,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'AMAPIANO',
@@ -996,6 +1104,7 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Youssoupha est mort',
@@ -1005,5 +1114,6 @@ export const musicsYoussoupha: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 ];

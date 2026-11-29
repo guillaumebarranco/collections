@@ -10,6 +10,7 @@ export const musicsTryo: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Pour un flirt avec la crise',
@@ -19,6 +20,7 @@ export const musicsTryo: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "C'est du roots",
@@ -28,6 +30,7 @@ export const musicsTryo: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Salut ô',
@@ -37,6 +40,7 @@ export const musicsTryo: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'La révolution',
@@ -46,6 +50,7 @@ export const musicsTryo: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Regardez-les',
@@ -55,6 +60,7 @@ export const musicsTryo: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "La misère d'en face",
@@ -64,6 +70,7 @@ export const musicsTryo: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Un homme qui aime les femmes',
@@ -73,6 +80,7 @@ export const musicsTryo: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'La main verte',
@@ -82,6 +90,7 @@ export const musicsTryo: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'France Télécom',
@@ -91,6 +100,7 @@ export const musicsTryo: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Yakamonéyé',
@@ -100,6 +110,7 @@ export const musicsTryo: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Les soldats de plomb',
@@ -109,6 +120,7 @@ export const musicsTryo: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Suprématie',
@@ -118,6 +130,7 @@ export const musicsTryo: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Babylone',
@@ -127,6 +140,7 @@ export const musicsTryo: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "J'ai rien prévu pour demain (+ Bonus)",
@@ -136,6 +150,7 @@ export const musicsTryo: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   // Album : Grain de sable (2003)
@@ -147,6 +162,7 @@ export const musicsTryo: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Sortez-les',
@@ -156,6 +172,7 @@ export const musicsTryo: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Comme les journées',
@@ -165,6 +182,7 @@ export const musicsTryo: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Pompafric',
@@ -174,6 +192,7 @@ export const musicsTryo: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Si la vie m'a mis là",
@@ -183,6 +202,7 @@ export const musicsTryo: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Dans les nuages',
@@ -192,6 +212,7 @@ export const musicsTryo: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Monsieur Bibendum',
@@ -201,6 +222,7 @@ export const musicsTryo: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Serre-moi',
@@ -210,6 +232,7 @@ export const musicsTryo: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Ta réalité',
@@ -219,6 +242,7 @@ export const musicsTryo: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Récréaction',
@@ -228,6 +252,7 @@ export const musicsTryo: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Ballade en forêt',
@@ -237,6 +262,7 @@ export const musicsTryo: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Désolé pour hier soir',
@@ -246,6 +272,7 @@ export const musicsTryo: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Pas pareil',
@@ -255,6 +282,7 @@ export const musicsTryo: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Apocalypticodramatic',
@@ -264,6 +292,7 @@ export const musicsTryo: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "J'ai un but",
@@ -273,6 +302,7 @@ export const musicsTryo: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   // Album : Ce que l'on sème (2008)
@@ -284,6 +314,7 @@ export const musicsTryo: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Tombé Mal',
@@ -293,6 +324,7 @@ export const musicsTryo: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Jocelyne',
@@ -302,6 +334,7 @@ export const musicsTryo: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'El dulce de leche',
@@ -311,6 +344,7 @@ export const musicsTryo: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Toi et moi',
@@ -320,6 +354,7 @@ export const musicsTryo: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "L'air du plastique",
@@ -329,6 +364,7 @@ export const musicsTryo: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Quand les hommes s'ennuient",
@@ -338,6 +374,7 @@ export const musicsTryo: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Bye bye',
@@ -347,6 +384,7 @@ export const musicsTryo: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Marcher droit',
@@ -356,6 +394,7 @@ export const musicsTryo: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Mrs Roy',
@@ -365,6 +404,7 @@ export const musicsTryo: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Le Temps',
@@ -374,6 +414,7 @@ export const musicsTryo: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Abdallâh',
@@ -383,6 +424,7 @@ export const musicsTryo: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Une saison de trop',
@@ -392,6 +434,7 @@ export const musicsTryo: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Travailler plus',
@@ -401,6 +444,7 @@ export const musicsTryo: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Poussière d'étoile",
@@ -410,5 +454,6 @@ export const musicsTryo: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 ];

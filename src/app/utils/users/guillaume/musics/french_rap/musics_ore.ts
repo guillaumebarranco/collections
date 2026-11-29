@@ -10,6 +10,7 @@ export const musicsOre: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Imagination',
@@ -19,6 +20,7 @@ export const musicsOre: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: '1000g',
@@ -28,6 +30,7 @@ export const musicsOre: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Vacances',
@@ -37,6 +40,7 @@ export const musicsOre: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Orétrip',
@@ -46,6 +50,7 @@ export const musicsOre: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Paris bastonne',
@@ -55,5 +60,6 @@ export const musicsOre: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 ];

@@ -24,8 +24,8 @@ export interface UserMusic extends MandatoryMusicData {
   favorite: boolean;
   /** Citations extraites du morceau. */
   quotes: EntityQuote[];
-  /** Commentaire personnel. Absent des fichiers tant qu'il n'a pas été saisi. */
-  ratingComment?: string;
+  /** Commentaire personnel. */
+  ratingComment: string;
 }
 
 export type UserMusics = UserMusic[];

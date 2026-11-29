@@ -10,6 +10,7 @@ export const musicsSniper: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Sniper processus',
@@ -19,6 +20,7 @@ export const musicsSniper: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Pris pour cible',
@@ -28,6 +30,7 @@ export const musicsSniper: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Faut de tout pour faire un monde',
@@ -37,6 +40,7 @@ export const musicsSniper: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Intro "Le crew est de sortie"',
@@ -46,6 +50,7 @@ export const musicsSniper: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Le crew est de sortie',
@@ -55,6 +60,7 @@ export const musicsSniper: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Intro "Tribal poursuite"',
@@ -64,6 +70,7 @@ export const musicsSniper: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Tribal poursuite',
@@ -73,6 +80,7 @@ export const musicsSniper: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'La France (solo Tunisiano)',
@@ -82,6 +90,7 @@ export const musicsSniper: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Intro "Du rire aux larmes"',
@@ -91,6 +100,7 @@ export const musicsSniper: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Du rire aux larmes',
@@ -100,6 +110,7 @@ export const musicsSniper: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Aketo vs. Tunisiano',
@@ -109,6 +120,7 @@ export const musicsSniper: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'La sentence',
@@ -118,6 +130,7 @@ export const musicsSniper: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Quand on te dit',
@@ -127,6 +140,7 @@ export const musicsSniper: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Aketo solo (solo Aketo)',
@@ -136,6 +150,7 @@ export const musicsSniper: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Fait divers',
@@ -145,6 +160,7 @@ export const musicsSniper: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'La rumba',
@@ -154,6 +170,7 @@ export const musicsSniper: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "On s'en sort bien",
@@ -163,6 +180,7 @@ export const musicsSniper: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   // Album : Gravé dans la roche (2003) - Sniper
@@ -174,6 +192,7 @@ export const musicsSniper: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Processus 2003',
@@ -183,6 +202,7 @@ export const musicsSniper: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Visions chaotiques',
@@ -192,6 +212,7 @@ export const musicsSniper: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Gravé dans la roche',
@@ -201,6 +222,7 @@ export const musicsSniper: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Pourquoi',
@@ -210,6 +232,7 @@ export const musicsSniper: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Recette maison',
@@ -219,6 +242,7 @@ export const musicsSniper: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Y'a pas de mérite",
@@ -228,6 +252,7 @@ export const musicsSniper: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Sans (re)pères',
@@ -237,6 +262,7 @@ export const musicsSniper: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Ce que j'ai sur le cœur",
@@ -246,6 +272,7 @@ export const musicsSniper: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: '35 heures',
@@ -255,6 +282,7 @@ export const musicsSniper: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Hall Story',
@@ -264,6 +292,7 @@ export const musicsSniper: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Entre deux',
@@ -273,6 +302,7 @@ export const musicsSniper: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Trop vite (solo Blacko)',
@@ -282,6 +312,7 @@ export const musicsSniper: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Jeteur de pierres',
@@ -291,6 +322,7 @@ export const musicsSniper: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Interlude micro ouvert',
@@ -300,6 +332,7 @@ export const musicsSniper: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Panam All Starz',
@@ -309,6 +342,7 @@ export const musicsSniper: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   // Album : Trait pour trait (2006) - Sniper
@@ -320,6 +354,7 @@ export const musicsSniper: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Dans mon monde',
@@ -329,6 +364,7 @@ export const musicsSniper: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Trait pour trait',
@@ -338,6 +374,7 @@ export const musicsSniper: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Eldorado',
@@ -347,6 +384,7 @@ export const musicsSniper: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Zamalia (solo Blacko)',
@@ -356,6 +394,7 @@ export const musicsSniper: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Génération Tanguy',
@@ -365,6 +404,7 @@ export const musicsSniper: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Donne tout',
@@ -374,6 +414,7 @@ export const musicsSniper: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "La France (itinéraire d'une polémique) (solo Tunisiano)",
@@ -383,6 +424,7 @@ export const musicsSniper: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Hommes de loi',
@@ -392,6 +434,7 @@ export const musicsSniper: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Il était une foi',
@@ -401,6 +444,7 @@ export const musicsSniper: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Radio',
@@ -410,6 +454,7 @@ export const musicsSniper: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Retour aux sources (solo Aketo)',
@@ -419,6 +464,7 @@ export const musicsSniper: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Elle',
@@ -428,6 +474,7 @@ export const musicsSniper: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Brûle',
@@ -437,6 +484,7 @@ export const musicsSniper: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Fallait que je te dise',
@@ -446,6 +494,7 @@ export const musicsSniper: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   // Album : Le Regard des gens (2008) - Tunisiano
@@ -457,6 +506,7 @@ export const musicsSniper: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Equivoque',
@@ -466,6 +516,7 @@ export const musicsSniper: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Le regard des gens',
@@ -475,6 +526,7 @@ export const musicsSniper: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Dégouté',
@@ -484,6 +536,7 @@ export const musicsSniper: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Toucher mes rêves (feat. Lyricson)',
@@ -493,6 +546,7 @@ export const musicsSniper: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Nos rues',
@@ -502,6 +556,7 @@ export const musicsSniper: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Marlich',
@@ -511,6 +566,7 @@ export const musicsSniper: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Citoyen du monde (feat. Zaho)',
@@ -520,6 +576,7 @@ export const musicsSniper: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Je porte plainte',
@@ -529,6 +586,7 @@ export const musicsSniper: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Biographie',
@@ -538,6 +596,7 @@ export const musicsSniper: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "On s'en fiche (feat. Akil)",
@@ -547,6 +606,7 @@ export const musicsSniper: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Qui es tu ?',
@@ -556,6 +616,7 @@ export const musicsSniper: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Solitude (feat. Amel Bent)',
@@ -565,6 +626,7 @@ export const musicsSniper: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Carte Postale',
@@ -574,6 +636,7 @@ export const musicsSniper: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Ensemble',
@@ -583,6 +646,7 @@ export const musicsSniper: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Répondez-moi',
@@ -592,6 +656,7 @@ export const musicsSniper: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   // Album : Marqué à vie (2014) - Tunisiano
@@ -603,6 +668,7 @@ export const musicsSniper: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Marque A Vie (feat. Dokou)',
@@ -612,6 +678,7 @@ export const musicsSniper: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Jeune De Tess',
@@ -621,6 +688,7 @@ export const musicsSniper: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Etat Sauvage',
@@ -630,6 +698,7 @@ export const musicsSniper: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Paris (feat. Charles Pasi)',
@@ -639,6 +708,7 @@ export const musicsSniper: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Elle Donne (feat. Klem)',
@@ -648,6 +718,7 @@ export const musicsSniper: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Val 2 Zoive (feat. Lino)',
@@ -657,6 +728,7 @@ export const musicsSniper: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Je Voulais Un Monde',
@@ -666,6 +738,7 @@ export const musicsSniper: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Ils Nous Condamnent (feat. Youssoupha)',
@@ -675,6 +748,7 @@ export const musicsSniper: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'JCVD',
@@ -684,6 +758,7 @@ export const musicsSniper: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Fer De Lance',
@@ -693,6 +768,7 @@ export const musicsSniper: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Amour Poison (feat. Thomas Mignot)',
@@ -702,6 +778,7 @@ export const musicsSniper: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Mout',
@@ -711,6 +788,7 @@ export const musicsSniper: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Mariage Force (feat. Nassi)',
@@ -720,6 +798,7 @@ export const musicsSniper: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Les Oreilles Qui Sifflent',
@@ -729,6 +808,7 @@ export const musicsSniper: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Carre (feat. Sofiane, Ol Kainry & Vald)',
@@ -738,6 +818,7 @@ export const musicsSniper: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Si On Se Disait Tout',
@@ -747,5 +828,6 @@ export const musicsSniper: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 ];

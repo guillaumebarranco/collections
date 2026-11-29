@@ -9,6 +9,7 @@ export const musicsGwenStefani: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'The Sweet Escape',
@@ -18,6 +19,7 @@ export const musicsGwenStefani: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Hollaback Girl',
@@ -27,6 +29,7 @@ export const musicsGwenStefani: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'What You Waiting For?',
@@ -36,6 +39,7 @@ export const musicsGwenStefani: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Luxurious',
@@ -45,5 +49,6 @@ export const musicsGwenStefani: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 ];

@@ -10,6 +10,7 @@ export const musicsDrDre: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'The Watcher',
@@ -19,6 +20,7 @@ export const musicsDrDre: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Fuck You',
@@ -28,6 +30,7 @@ export const musicsDrDre: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Still D.R.E.',
@@ -37,6 +40,7 @@ export const musicsDrDre: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Big Ego's",
@@ -46,6 +50,7 @@ export const musicsDrDre: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Xxplosive',
@@ -55,6 +60,7 @@ export const musicsDrDre: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "What's the Difference",
@@ -64,6 +70,7 @@ export const musicsDrDre: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Bar One',
@@ -73,6 +80,7 @@ export const musicsDrDre: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Light Speed',
@@ -82,6 +90,7 @@ export const musicsDrDre: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Forgot About Dre',
@@ -91,6 +100,7 @@ export const musicsDrDre: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'The Next Episode',
@@ -100,6 +110,7 @@ export const musicsDrDre: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Let's Get High",
@@ -109,6 +120,7 @@ export const musicsDrDre: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Bitch Niggaz',
@@ -118,6 +130,7 @@ export const musicsDrDre: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'The Car Bomb',
@@ -127,6 +140,7 @@ export const musicsDrDre: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Murder Ink',
@@ -136,6 +150,7 @@ export const musicsDrDre: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Ed-Ucation',
@@ -145,6 +160,7 @@ export const musicsDrDre: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Some L.A. Niggaz',
@@ -154,6 +170,7 @@ export const musicsDrDre: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Pause 4 Porno',
@@ -163,6 +180,7 @@ export const musicsDrDre: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Housewife',
@@ -172,6 +190,7 @@ export const musicsDrDre: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Ackrite',
@@ -181,6 +200,7 @@ export const musicsDrDre: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Bang Bang',
@@ -190,6 +210,7 @@ export const musicsDrDre: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'The Message',
@@ -199,5 +220,6 @@ export const musicsDrDre: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 ];

@@ -10,6 +10,7 @@ export const musicsNekfeu: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Mon âme',
@@ -19,6 +20,7 @@ export const musicsNekfeu: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Le horla',
@@ -28,6 +30,7 @@ export const musicsNekfeu: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Nique les clones, Pt. II',
@@ -37,6 +40,7 @@ export const musicsNekfeu: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Rêve d'avoir des rêves",
@@ -46,6 +50,7 @@ export const musicsNekfeu: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Tempête',
@@ -55,6 +60,7 @@ export const musicsNekfeu: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Égérie',
@@ -64,6 +70,7 @@ export const musicsNekfeu: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Reuf',
@@ -73,6 +80,7 @@ export const musicsNekfeu: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'La moue des morts',
@@ -82,6 +90,7 @@ export const musicsNekfeu: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Laisse aller',
@@ -96,6 +105,7 @@ export const musicsNekfeu: UserMusic[] = [
         lastUpdated: '2026-11-24T18:08',
       },
     ],
+    ratingComment: '',
   },
   {
     title: 'On verra',
@@ -105,6 +115,7 @@ export const musicsNekfeu: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Ma dope',
@@ -114,6 +125,7 @@ export const musicsNekfeu: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Jeux d'ombres",
@@ -123,6 +135,7 @@ export const musicsNekfeu: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Elle en avait envie',
@@ -132,6 +145,7 @@ export const musicsNekfeu: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Princesse',
@@ -141,6 +155,7 @@ export const musicsNekfeu: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Risibles amours/Des astres',
@@ -150,6 +165,7 @@ export const musicsNekfeu: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Point d'interrogation",
@@ -159,6 +175,7 @@ export const musicsNekfeu: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Être humain',
@@ -168,6 +185,7 @@ export const musicsNekfeu: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   // Album : Cyborg (2016) - Nekfeu
@@ -179,6 +197,7 @@ export const musicsNekfeu: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Mauvaise graine',
@@ -188,6 +207,7 @@ export const musicsNekfeu: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Squa',
@@ -197,6 +217,7 @@ export const musicsNekfeu: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Réalité augmentée',
@@ -206,6 +227,7 @@ export const musicsNekfeu: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Avant tu riais',
@@ -215,6 +237,7 @@ export const musicsNekfeu: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Esquimaux',
@@ -224,6 +247,7 @@ export const musicsNekfeu: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'O.D',
@@ -233,6 +257,7 @@ export const musicsNekfeu: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Vinyle',
@@ -242,6 +267,7 @@ export const musicsNekfeu: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Saturne',
@@ -251,6 +277,7 @@ export const musicsNekfeu: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Galatée',
@@ -266,6 +293,7 @@ export const musicsNekfeu: UserMusic[] = [
         lastUpdated: '2026-11-20T17:22',
       },
     ],
+    ratingComment: '',
   },
   {
     title: 'Le regard des gens',
@@ -275,6 +303,7 @@ export const musicsNekfeu: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Programmé',
@@ -284,6 +313,7 @@ export const musicsNekfeu: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Besoin de sens',
@@ -293,6 +323,7 @@ export const musicsNekfeu: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Nekketsu',
@@ -302,6 +333,7 @@ export const musicsNekfeu: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   // Album : Les étoiles vagabondes (2019) - Nekfeu
@@ -313,6 +345,7 @@ export const musicsNekfeu: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Alunissons',
@@ -322,6 +355,7 @@ export const musicsNekfeu: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Cheum',
@@ -331,6 +365,7 @@ export const musicsNekfeu: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Natsukashii',
@@ -340,6 +375,7 @@ export const musicsNekfeu: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Takotsubo',
@@ -349,6 +385,7 @@ export const musicsNekfeu: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Menteur menteur',
@@ -358,6 +395,7 @@ export const musicsNekfeu: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Écrire',
@@ -367,6 +405,7 @@ export const musicsNekfeu: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Ciel noir',
@@ -376,6 +415,7 @@ export const musicsNekfeu: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "L'Air du temps",
@@ -385,6 +425,7 @@ export const musicsNekfeu: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'De mon mieux',
@@ -394,6 +435,7 @@ export const musicsNekfeu: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Le Bruit qui court',
@@ -403,6 +445,7 @@ export const musicsNekfeu: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Elle pleut',
@@ -412,6 +455,7 @@ export const musicsNekfeu: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Dans l'univers",
@@ -421,6 +465,7 @@ export const musicsNekfeu: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Premier Pas',
@@ -430,6 +475,7 @@ export const musicsNekfeu: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Dernier Soupir',
@@ -439,6 +485,7 @@ export const musicsNekfeu: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Tricheur',
@@ -448,6 +495,7 @@ export const musicsNekfeu: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Voyage léger',
@@ -457,6 +505,7 @@ export const musicsNekfeu: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Interlude Fifty',
@@ -466,6 +515,7 @@ export const musicsNekfeu: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Compte les hommes',
@@ -475,6 +525,7 @@ export const musicsNekfeu: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Oui et non',
@@ -484,6 +535,7 @@ export const musicsNekfeu: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Koala mouillé',
@@ -493,6 +545,7 @@ export const musicsNekfeu: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Jeux vidéo et débats',
@@ -502,6 +555,7 @@ export const musicsNekfeu: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Ken Kaneki',
@@ -511,6 +565,7 @@ export const musicsNekfeu: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Cdglaxjfkhndath',
@@ -520,6 +575,7 @@ export const musicsNekfeu: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Rouge à lèvres',
@@ -529,6 +585,7 @@ export const musicsNekfeu: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Sous les nuages',
@@ -538,6 +595,7 @@ export const musicsNekfeu: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Énergie sombre',
@@ -547,6 +605,7 @@ export const musicsNekfeu: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Ολά Καλά',
@@ -556,6 +615,7 @@ export const musicsNekfeu: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Pixels',
@@ -565,6 +625,7 @@ export const musicsNekfeu: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'De mes cendres',
@@ -574,6 +635,7 @@ export const musicsNekfeu: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Nouvel Homme',
@@ -583,6 +645,7 @@ export const musicsNekfeu: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Chanson d'amour",
@@ -592,6 +655,7 @@ export const musicsNekfeu: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Premier rôle',
@@ -601,6 +665,7 @@ export const musicsNekfeu: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'À la base',
@@ -610,5 +675,6 @@ export const musicsNekfeu: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 ];

@@ -10,6 +10,7 @@ export const musicsFrancisCabrel: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Assis sur le rebord du monde',
@@ -19,6 +20,7 @@ export const musicsFrancisCabrel: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'La cabane du pêcheur',
@@ -28,6 +30,7 @@ export const musicsFrancisCabrel: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Samedi soir sur la Terre',
@@ -37,6 +40,7 @@ export const musicsFrancisCabrel: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Je t'aimais, je t'aime, je t'aimerai",
@@ -46,6 +50,7 @@ export const musicsFrancisCabrel: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Les Vidanges du diable',
@@ -55,6 +60,7 @@ export const musicsFrancisCabrel: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "L'arbre va tomber",
@@ -64,6 +70,7 @@ export const musicsFrancisCabrel: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Octobre',
@@ -73,6 +80,7 @@ export const musicsFrancisCabrel: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Le Noceur',
@@ -82,6 +90,7 @@ export const musicsFrancisCabrel: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Tôt ou tard s'en aller",
@@ -91,6 +100,7 @@ export const musicsFrancisCabrel: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   // Autres sorties
@@ -102,6 +112,7 @@ export const musicsFrancisCabrel: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Sarbacane',
@@ -111,6 +122,7 @@ export const musicsFrancisCabrel: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "L'encre de tes yeux",
@@ -120,6 +132,7 @@ export const musicsFrancisCabrel: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Je l'aime à mourir",
@@ -129,6 +142,7 @@ export const musicsFrancisCabrel: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Encore et encore',
@@ -138,6 +152,7 @@ export const musicsFrancisCabrel: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Gardien de nuit',
@@ -147,5 +162,6 @@ export const musicsFrancisCabrel: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 ];

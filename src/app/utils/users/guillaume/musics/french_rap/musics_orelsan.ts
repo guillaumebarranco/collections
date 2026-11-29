@@ -10,6 +10,7 @@ export const musicsOrelsan: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Changement',
@@ -19,6 +20,7 @@ export const musicsOrelsan: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Soirée ratée',
@@ -28,6 +30,7 @@ export const musicsOrelsan: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Différent',
@@ -37,6 +40,7 @@ export const musicsOrelsan: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'No Life',
@@ -46,6 +50,7 @@ export const musicsOrelsan: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Pour le pire',
@@ -55,6 +60,7 @@ export const musicsOrelsan: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Perdu d'avance",
@@ -64,6 +70,7 @@ export const musicsOrelsan: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Gros poisson dans une petite mare',
@@ -73,6 +80,7 @@ export const musicsOrelsan: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Logo dans le ciel',
@@ -82,6 +90,7 @@ export const musicsOrelsan: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: '50 pour cent',
@@ -91,6 +100,7 @@ export const musicsOrelsan: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Jimmy Punchline',
@@ -100,6 +110,7 @@ export const musicsOrelsan: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Entre bien et mal (feat. Gringe)',
@@ -109,6 +120,7 @@ export const musicsOrelsan: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Courez courez',
@@ -118,6 +130,7 @@ export const musicsOrelsan: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "La peur de l'échec (feat. Ron Thal)",
@@ -127,6 +140,7 @@ export const musicsOrelsan: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   // Album : Le Chant des sirènes (2011)
@@ -138,6 +152,7 @@ export const musicsOrelsan: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Le Chant des sirènes',
@@ -147,6 +162,7 @@ export const musicsOrelsan: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Plus rien ne m'étonne",
@@ -156,6 +172,7 @@ export const musicsOrelsan: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Mauvaise idée',
@@ -165,6 +182,7 @@ export const musicsOrelsan: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Double vie',
@@ -174,6 +192,7 @@ export const musicsOrelsan: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Finir mal',
@@ -183,6 +202,7 @@ export const musicsOrelsan: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Si seul',
@@ -192,6 +212,7 @@ export const musicsOrelsan: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Des trous dans la tête',
@@ -201,6 +222,7 @@ export const musicsOrelsan: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'La Petite Marchande de porte-clefs',
@@ -210,6 +232,7 @@ export const musicsOrelsan: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: '1990',
@@ -219,6 +242,7 @@ export const musicsOrelsan: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: '2010',
@@ -228,6 +252,7 @@ export const musicsOrelsan: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'La Morale',
@@ -237,6 +262,7 @@ export const musicsOrelsan: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Elle viendra quand même',
@@ -246,6 +272,7 @@ export const musicsOrelsan: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Suicide social',
@@ -255,6 +282,7 @@ export const musicsOrelsan: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'La Terre est ronde',
@@ -264,6 +292,7 @@ export const musicsOrelsan: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Ils sont cools',
@@ -273,6 +302,7 @@ export const musicsOrelsan: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   // Album : La fête est finie (2017)
@@ -284,6 +314,7 @@ export const musicsOrelsan: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'La fête est finie',
@@ -293,6 +324,7 @@ export const musicsOrelsan: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Basique',
@@ -302,6 +334,7 @@ export const musicsOrelsan: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Tout va bien',
@@ -311,6 +344,7 @@ export const musicsOrelsan: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Défaite de famille',
@@ -320,6 +354,7 @@ export const musicsOrelsan: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'La lumière',
@@ -329,6 +364,7 @@ export const musicsOrelsan: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Bonne meuf',
@@ -338,6 +374,7 @@ export const musicsOrelsan: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Zone',
@@ -347,6 +384,7 @@ export const musicsOrelsan: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Dans ma ville, on traîne',
@@ -356,6 +394,7 @@ export const musicsOrelsan: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'La pluie',
@@ -365,6 +404,7 @@ export const musicsOrelsan: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Paradis',
@@ -374,6 +414,7 @@ export const musicsOrelsan: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Quand est-ce que ça s'arrête",
@@ -383,6 +424,7 @@ export const musicsOrelsan: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Christophe',
@@ -392,6 +434,7 @@ export const musicsOrelsan: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Notes pour trop tard',
@@ -407,6 +450,7 @@ export const musicsOrelsan: UserMusic[] = [
         lastUpdated: '2026-11-20T17:22',
       },
     ],
+    ratingComment: '',
   },
 
   // Album : La fête est finie - Épilogue (2018)
@@ -418,6 +462,7 @@ export const musicsOrelsan: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Fantômes',
@@ -427,6 +472,7 @@ export const musicsOrelsan: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Discipline',
@@ -447,6 +493,7 @@ export const musicsOrelsan: UserMusic[] = [
         lastUpdated: '2026-11-20T17:22',
       },
     ],
+    ratingComment: '',
   },
   {
     title: 'Adieu les filles',
@@ -456,6 +503,7 @@ export const musicsOrelsan: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Tout ce que je sais',
@@ -465,6 +513,7 @@ export const musicsOrelsan: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Épilogue',
@@ -474,6 +523,7 @@ export const musicsOrelsan: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Mes grands-parents',
@@ -483,6 +533,7 @@ export const musicsOrelsan: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Excuses ou mensonges',
@@ -492,6 +543,7 @@ export const musicsOrelsan: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'La famille, la famille',
@@ -501,6 +553,7 @@ export const musicsOrelsan: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Dis-moi',
@@ -510,6 +563,7 @@ export const musicsOrelsan: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Shonen',
@@ -519,6 +573,7 @@ export const musicsOrelsan: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'La Quête',
@@ -528,6 +583,7 @@ export const musicsOrelsan: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "L'odeur de l'essence",
@@ -537,6 +593,7 @@ export const musicsOrelsan: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Du propre',
@@ -546,6 +603,7 @@ export const musicsOrelsan: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Rêve mieux',
@@ -555,6 +613,7 @@ export const musicsOrelsan: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Bébéboa',
@@ -564,6 +623,7 @@ export const musicsOrelsan: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Manifeste',
@@ -573,6 +633,7 @@ export const musicsOrelsan: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Dernier verre',
@@ -582,6 +643,7 @@ export const musicsOrelsan: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Ensemble',
@@ -597,6 +659,7 @@ export const musicsOrelsan: UserMusic[] = [
         lastUpdated: '2026-11-20T17:22',
       },
     ],
+    ratingComment: '',
   },
   {
     title: 'Casseurs Flowters Infinity',
@@ -606,6 +669,7 @@ export const musicsOrelsan: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Athéna',
@@ -615,6 +679,7 @@ export const musicsOrelsan: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Baise le monde',
@@ -624,6 +689,7 @@ export const musicsOrelsan: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Jour meilleur',
@@ -633,6 +699,7 @@ export const musicsOrelsan: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Seul avec du monde autour',
@@ -642,6 +709,7 @@ export const musicsOrelsan: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Civilisation',
@@ -651,6 +719,7 @@ export const musicsOrelsan: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   // Album : Civilisation Perdue (Réédition 2022)
@@ -662,6 +731,7 @@ export const musicsOrelsan: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Les aventures de Minisan',
@@ -677,6 +747,7 @@ export const musicsOrelsan: UserMusic[] = [
         lastUpdated: '2026-11-20T17:22',
       },
     ],
+    ratingComment: '',
   },
   {
     title: 'Toujours perdu quand même',
@@ -686,6 +757,7 @@ export const musicsOrelsan: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Juste un dernier',
@@ -695,6 +767,7 @@ export const musicsOrelsan: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Ok... Super...',
@@ -704,6 +777,7 @@ export const musicsOrelsan: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Ah la France',
@@ -713,6 +787,7 @@ export const musicsOrelsan: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Point de rupture',
@@ -722,6 +797,7 @@ export const musicsOrelsan: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Nous contre le monde',
@@ -731,6 +807,7 @@ export const musicsOrelsan: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Évidemment',
@@ -740,6 +817,7 @@ export const musicsOrelsan: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'On a gagné',
@@ -749,6 +827,7 @@ export const musicsOrelsan: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   // Album : La fuite en avant (2025)
@@ -760,6 +839,7 @@ export const musicsOrelsan: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Plus rien (feat. Lilas)',
@@ -769,6 +849,7 @@ export const musicsOrelsan: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Ailleurs',
@@ -778,6 +859,7 @@ export const musicsOrelsan: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Boss',
@@ -787,6 +869,7 @@ export const musicsOrelsan: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Deux et demi',
@@ -796,6 +879,7 @@ export const musicsOrelsan: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Osaka',
@@ -811,6 +895,7 @@ export const musicsOrelsan: UserMusic[] = [
         lastUpdated: '2026-11-20T17:22',
       },
     ],
+    ratingComment: '',
   },
   {
     title: 'Encore une fois (feat. Yamê)',
@@ -820,6 +905,7 @@ export const musicsOrelsan: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Internet',
@@ -829,6 +915,7 @@ export const musicsOrelsan: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Dans quelques mois',
@@ -838,6 +925,7 @@ export const musicsOrelsan: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Oulalalala (feat. Fifty Fifty)',
@@ -847,6 +935,7 @@ export const musicsOrelsan: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Tellement d'amis",
@@ -856,6 +945,7 @@ export const musicsOrelsan: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'La petite voix',
@@ -865,6 +955,7 @@ export const musicsOrelsan: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Sama',
@@ -874,6 +965,7 @@ export const musicsOrelsan: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Soleil levant (feat. SDM)',
@@ -883,6 +975,7 @@ export const musicsOrelsan: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Les monstres',
@@ -892,6 +985,7 @@ export const musicsOrelsan: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Épiphanie',
@@ -901,6 +995,7 @@ export const musicsOrelsan: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Yoroï (feat. Thomas Bangalter)',
@@ -910,6 +1005,7 @@ export const musicsOrelsan: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Qui dit mieux (feat. Orelsan, Vald & Suikon Blaz AD)',
@@ -919,5 +1015,6 @@ export const musicsOrelsan: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 ];

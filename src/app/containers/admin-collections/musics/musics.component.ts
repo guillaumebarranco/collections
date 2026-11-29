@@ -55,6 +55,7 @@ export class AdminMusicsComponent implements OnInit {
       byHeart: false,
       favorite: false,
       quotes: [],
+      ratingComment: '',
     }));
     this.allMusics.set(musics);
   }

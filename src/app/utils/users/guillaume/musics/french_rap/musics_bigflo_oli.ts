@@ -10,6 +10,7 @@ export const musicsBigfloOli: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Gangsta',
@@ -19,6 +20,7 @@ export const musicsBigfloOli: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Quand même',
@@ -28,6 +30,7 @@ export const musicsBigfloOli: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Jeunesse influençable',
@@ -37,6 +40,7 @@ export const musicsBigfloOli: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Monsieur tout le monde',
@@ -46,6 +50,7 @@ export const musicsBigfloOli: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   // Album : La Cour des grands (2015) - Bigflo & Oli
@@ -57,6 +62,7 @@ export const musicsBigfloOli: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "C'est qui ces deux-là ?",
@@ -66,6 +72,7 @@ export const musicsBigfloOli: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Comme d'hab",
@@ -75,6 +82,7 @@ export const musicsBigfloOli: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Le bouchon',
@@ -84,6 +92,7 @@ export const musicsBigfloOli: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Marco',
@@ -93,6 +102,7 @@ export const musicsBigfloOli: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "J'attends la vague (solo Bigflo)",
@@ -102,6 +112,7 @@ export const musicsBigfloOli: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Raccroche',
@@ -111,6 +122,7 @@ export const musicsBigfloOli: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Le cordon',
@@ -120,6 +132,7 @@ export const musicsBigfloOli: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Aujourd'hui",
@@ -129,6 +142,7 @@ export const musicsBigfloOli: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Ça coûte rien',
@@ -138,6 +152,7 @@ export const musicsBigfloOli: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Le bijoutier',
@@ -147,6 +162,7 @@ export const musicsBigfloOli: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Nous aussi',
@@ -156,6 +172,7 @@ export const musicsBigfloOli: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Nik ta mère',
@@ -165,6 +182,7 @@ export const musicsBigfloOli: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Le philosophe sans la barbe (solo Oli)',
@@ -174,6 +192,7 @@ export const musicsBigfloOli: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Miroir',
@@ -183,6 +202,7 @@ export const musicsBigfloOli: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "C'est pas du rap…",
@@ -192,6 +212,7 @@ export const musicsBigfloOli: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Mytho',
@@ -201,6 +222,7 @@ export const musicsBigfloOli: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'À mon retour',
@@ -210,6 +232,7 @@ export const musicsBigfloOli: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Début d'empire",
@@ -219,6 +242,7 @@ export const musicsBigfloOli: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Demain c'est nous",
@@ -228,6 +252,7 @@ export const musicsBigfloOli: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'La tempête',
@@ -237,6 +262,7 @@ export const musicsBigfloOli: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Du disque dur au disque d'or",
@@ -246,6 +272,7 @@ export const musicsBigfloOli: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "C'est que le début",
@@ -255,6 +282,7 @@ export const musicsBigfloOli: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Pourquoi pas nous ?',
@@ -264,6 +292,7 @@ export const musicsBigfloOli: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Héritage',
@@ -273,6 +302,7 @@ export const musicsBigfloOli: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   // Album : La Vraie Vie (2017) - Bigflo & Oli
@@ -284,6 +314,7 @@ export const musicsBigfloOli: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Alors alors',
@@ -293,6 +324,7 @@ export const musicsBigfloOli: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Personne',
@@ -302,6 +334,7 @@ export const musicsBigfloOli: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Sal*pe !',
@@ -311,6 +344,7 @@ export const musicsBigfloOli: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Trop tard',
@@ -320,6 +354,7 @@ export const musicsBigfloOli: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Papa',
@@ -329,6 +364,7 @@ export const musicsBigfloOli: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Répondez-moi',
@@ -338,6 +374,7 @@ export const musicsBigfloOli: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Olivio (solo Oli)',
@@ -347,6 +384,7 @@ export const musicsBigfloOli: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'La vie normale',
@@ -356,6 +394,7 @@ export const musicsBigfloOli: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Autre part',
@@ -365,6 +404,7 @@ export const musicsBigfloOli: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Dommage',
@@ -374,6 +414,7 @@ export const musicsBigfloOli: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Ça va trop vite',
@@ -383,6 +424,7 @@ export const musicsBigfloOli: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Sac à dos',
@@ -392,6 +434,7 @@ export const musicsBigfloOli: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Dans mon lit',
@@ -401,6 +444,7 @@ export const musicsBigfloOli: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Je suis',
@@ -410,6 +454,7 @@ export const musicsBigfloOli: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Toulouse',
@@ -419,6 +464,7 @@ export const musicsBigfloOli: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Cigarette',
@@ -428,6 +474,7 @@ export const musicsBigfloOli: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Dites rien à ma mère',
@@ -437,6 +484,7 @@ export const musicsBigfloOli: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Pour un pote',
@@ -446,6 +494,7 @@ export const musicsBigfloOli: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   // Album : La Vie de rêve (2020) - Bigflo & Oli
@@ -457,6 +506,7 @@ export const musicsBigfloOli: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Plus tard',
@@ -466,6 +516,7 @@ export const musicsBigfloOli: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Demain',
@@ -475,6 +526,7 @@ export const musicsBigfloOli: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Rentrez chez vous',
@@ -484,6 +536,7 @@ export const musicsBigfloOli: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Bienvenue chez moi',
@@ -493,6 +546,7 @@ export const musicsBigfloOli: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Maman',
@@ -502,6 +556,7 @@ export const musicsBigfloOli: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'La seule',
@@ -511,6 +566,7 @@ export const musicsBigfloOli: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Florian',
@@ -520,6 +576,7 @@ export const musicsBigfloOli: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Ferme les yeux',
@@ -529,6 +586,7 @@ export const musicsBigfloOli: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Rendez-vous là-haut',
@@ -538,6 +596,7 @@ export const musicsBigfloOli: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Sur la lune',
@@ -547,6 +606,7 @@ export const musicsBigfloOli: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "C'est que du rap",
@@ -556,6 +616,7 @@ export const musicsBigfloOli: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Château de sable',
@@ -565,6 +626,7 @@ export const musicsBigfloOli: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Il est où ton frère ?',
@@ -574,6 +636,7 @@ export const musicsBigfloOli: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'La vie de rêve',
@@ -583,6 +646,7 @@ export const musicsBigfloOli: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   // Album : Les autres c'est nous (2022) - Bigflo & Oli
@@ -594,6 +658,7 @@ export const musicsBigfloOli: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "J'étais pas là",
@@ -603,6 +668,7 @@ export const musicsBigfloOli: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Bons élèves',
@@ -612,6 +678,7 @@ export const musicsBigfloOli: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Booba',
@@ -621,6 +688,7 @@ export const musicsBigfloOli: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Tant pis ou tant mieux',
@@ -630,6 +698,7 @@ export const musicsBigfloOli: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Trust Myself',
@@ -639,6 +708,7 @@ export const musicsBigfloOli: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Super-héros',
@@ -648,6 +718,7 @@ export const musicsBigfloOli: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Fan',
@@ -657,6 +728,7 @@ export const musicsBigfloOli: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Coup de vieux',
@@ -666,6 +738,7 @@ export const musicsBigfloOli: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Lili',
@@ -675,6 +748,7 @@ export const musicsBigfloOli: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Une belle chanson',
@@ -684,6 +758,7 @@ export const musicsBigfloOli: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Ça va beaucoup trop vite',
@@ -693,6 +768,7 @@ export const musicsBigfloOli: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'José et Amar',
@@ -702,6 +778,7 @@ export const musicsBigfloOli: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Le son préféré de mes potes',
@@ -711,6 +788,7 @@ export const musicsBigfloOli: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Sacré bordel',
@@ -720,6 +798,7 @@ export const musicsBigfloOli: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Trèfle',
@@ -729,6 +808,7 @@ export const musicsBigfloOli: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'La familia',
@@ -738,6 +818,7 @@ export const musicsBigfloOli: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Copier / Coller',
@@ -747,6 +828,7 @@ export const musicsBigfloOli: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Les gens tristes',
@@ -756,6 +838,7 @@ export const musicsBigfloOli: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Dernière',
@@ -765,6 +848,7 @@ export const musicsBigfloOli: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Sans transition',
@@ -779,6 +863,7 @@ export const musicsBigfloOli: UserMusic[] = [
         lastUpdated: '2026-11-20T17:22',
       },
     ],
+    ratingComment: '',
   },
   {
     title: 'Stade',
@@ -788,6 +873,7 @@ export const musicsBigfloOli: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Promesses',
@@ -797,6 +883,7 @@ export const musicsBigfloOli: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   // Autres sorties
@@ -809,6 +896,7 @@ export const musicsBigfloOli: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Londres en Mars_freestyle 2025',
@@ -818,6 +906,7 @@ export const musicsBigfloOli: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'New York en Décembre_freestyle 2025',
@@ -827,6 +916,7 @@ export const musicsBigfloOli: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Insolent 1',
@@ -836,6 +926,7 @@ export const musicsBigfloOli: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Insolent 2',
@@ -845,6 +936,7 @@ export const musicsBigfloOli: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Insolent 3',
@@ -854,6 +946,7 @@ export const musicsBigfloOli: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Insolent 4',
@@ -863,6 +956,7 @@ export const musicsBigfloOli: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Insolent 5',
@@ -872,6 +966,7 @@ export const musicsBigfloOli: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Tandem',
@@ -881,6 +976,7 @@ export const musicsBigfloOli: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: '30 ans',
@@ -890,6 +986,7 @@ export const musicsBigfloOli: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Coup de Blues / Soleil',
@@ -899,5 +996,6 @@ export const musicsBigfloOli: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 ];

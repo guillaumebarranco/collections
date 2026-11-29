@@ -9,6 +9,7 @@ export const musicsBritneySpears: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Toxic',
@@ -18,6 +19,7 @@ export const musicsBritneySpears: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Womanizer',
@@ -27,6 +29,7 @@ export const musicsBritneySpears: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Circus',
@@ -36,6 +39,7 @@ export const musicsBritneySpears: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Oops!...I Did It Again',
@@ -45,6 +49,7 @@ export const musicsBritneySpears: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: '...Baby One More Time',
@@ -54,5 +59,6 @@ export const musicsBritneySpears: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 ];

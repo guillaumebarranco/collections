@@ -10,6 +10,7 @@ export const musicsAngele: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Balance ton quoi',
@@ -19,6 +20,7 @@ export const musicsAngele: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Jalousie',
@@ -28,6 +30,7 @@ export const musicsAngele: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Tout oublier',
@@ -37,6 +40,7 @@ export const musicsAngele: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'La Loi de Murphy',
@@ -46,6 +50,7 @@ export const musicsAngele: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Nombreux',
@@ -55,6 +60,7 @@ export const musicsAngele: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Victime des réseaux',
@@ -64,6 +70,7 @@ export const musicsAngele: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Les matins',
@@ -73,6 +80,7 @@ export const musicsAngele: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Je veux tes yeux',
@@ -82,6 +90,7 @@ export const musicsAngele: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Ta reine',
@@ -91,6 +100,7 @@ export const musicsAngele: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Flemme',
@@ -100,6 +110,7 @@ export const musicsAngele: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Flou',
@@ -109,6 +120,7 @@ export const musicsAngele: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Perdus',
@@ -118,6 +130,7 @@ export const musicsAngele: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Oui ou non',
@@ -127,6 +140,7 @@ export const musicsAngele: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Insomnies',
@@ -136,6 +150,7 @@ export const musicsAngele: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Tu me regardes',
@@ -145,6 +160,7 @@ export const musicsAngele: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "J'entends",
@@ -154,6 +170,7 @@ export const musicsAngele: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Que du love',
@@ -163,6 +180,7 @@ export const musicsAngele: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Ta reine (Version orchestrale)',
@@ -172,6 +190,7 @@ export const musicsAngele: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   // Album : Nonante-cinq (2021)
@@ -183,6 +202,7 @@ export const musicsAngele: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Libre',
@@ -192,6 +212,7 @@ export const musicsAngele: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "On s'habitue",
@@ -201,6 +222,7 @@ export const musicsAngele: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Solo',
@@ -210,6 +232,7 @@ export const musicsAngele: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Pensées positives',
@@ -219,6 +242,7 @@ export const musicsAngele: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Taxi',
@@ -228,6 +252,7 @@ export const musicsAngele: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Démons',
@@ -237,6 +262,7 @@ export const musicsAngele: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Plus de sens',
@@ -246,6 +272,7 @@ export const musicsAngele: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Tempête',
@@ -255,6 +282,7 @@ export const musicsAngele: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Profite',
@@ -264,6 +292,7 @@ export const musicsAngele: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Mots justes',
@@ -273,6 +302,7 @@ export const musicsAngele: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Mauvais rêves',
@@ -282,5 +312,6 @@ export const musicsAngele: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 ];

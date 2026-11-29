@@ -10,6 +10,7 @@ export const musicsDisiz3: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Comme un rappeur (Wa ever)',
@@ -19,6 +20,7 @@ export const musicsDisiz3: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Oto Moto',
@@ -28,6 +30,7 @@ export const musicsDisiz3: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Abuzeur',
@@ -37,6 +40,7 @@ export const musicsDisiz3: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'En réunion',
@@ -46,6 +50,7 @@ export const musicsDisiz3: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Arrête la voiture / Elle attend son fils',
@@ -55,6 +60,7 @@ export const musicsDisiz3: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Un jour j'ai fait un tag",
@@ -64,6 +70,7 @@ export const musicsDisiz3: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Bitchiz',
@@ -73,6 +80,7 @@ export const musicsDisiz3: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Bonnie sans Clyde',
@@ -82,6 +90,7 @@ export const musicsDisiz3: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Souveraine',
@@ -91,6 +100,7 @@ export const musicsDisiz3: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'La promesse',
@@ -100,6 +110,7 @@ export const musicsDisiz3: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Chaque week-end',
@@ -109,6 +120,7 @@ export const musicsDisiz3: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Les 10 Commandements du MC',
@@ -118,6 +130,7 @@ export const musicsDisiz3: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Bête de bombe 6',
@@ -127,6 +140,7 @@ export const musicsDisiz3: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Heureusement',
@@ -136,6 +150,7 @@ export const musicsDisiz3: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "On s'comprend pas",
@@ -145,6 +160,7 @@ export const musicsDisiz3: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Year of the Dragon (Bonus Track)',
@@ -154,6 +170,7 @@ export const musicsDisiz3: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Malcolm (Bonus Track)',
@@ -163,6 +180,7 @@ export const musicsDisiz3: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   // Album : Pacifique (2017) - Disiz
@@ -174,6 +192,7 @@ export const musicsDisiz3: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Passage secret (Soma)',
@@ -183,6 +202,7 @@ export const musicsDisiz3: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'La fille de la piscine',
@@ -192,6 +212,7 @@ export const musicsDisiz3: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Carré bleu',
@@ -201,6 +222,7 @@ export const musicsDisiz3: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'À petit feu',
@@ -210,6 +232,7 @@ export const musicsDisiz3: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Menteur menteuse',
@@ -219,6 +242,7 @@ export const musicsDisiz3: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Marquises',
@@ -228,6 +252,7 @@ export const musicsDisiz3: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Compliqué',
@@ -237,6 +262,7 @@ export const musicsDisiz3: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Meulé meulé / Aighttt',
@@ -246,6 +272,7 @@ export const musicsDisiz3: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Watcha',
@@ -255,6 +282,7 @@ export const musicsDisiz3: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'L.U.T.T.E',
@@ -264,6 +292,7 @@ export const musicsDisiz3: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Quand je serai chaos',
@@ -273,6 +302,7 @@ export const musicsDisiz3: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Vibe',
@@ -282,6 +312,7 @@ export const musicsDisiz3: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'ADN',
@@ -291,6 +322,7 @@ export const musicsDisiz3: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Poisson étrange',
@@ -300,6 +332,7 @@ export const musicsDisiz3: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Qu'ils ont de la chance",
@@ -309,6 +342,7 @@ export const musicsDisiz3: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Autre espèce',
@@ -318,6 +352,7 @@ export const musicsDisiz3: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Ça va aller (secret RMX)',
@@ -327,6 +362,7 @@ export const musicsDisiz3: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Auto-Dance',
@@ -336,6 +372,7 @@ export const musicsDisiz3: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   // Album : Disizilla (2018) - Disiz
@@ -347,6 +384,7 @@ export const musicsDisiz3: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Disizilla',
@@ -356,6 +394,7 @@ export const musicsDisiz3: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Hendek',
@@ -365,6 +404,7 @@ export const musicsDisiz3: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Mahboul',
@@ -374,6 +414,7 @@ export const musicsDisiz3: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Terre promise',
@@ -383,6 +424,7 @@ export const musicsDisiz3: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Hiroshima',
@@ -392,6 +434,7 @@ export const musicsDisiz3: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Enfant des rues',
@@ -401,6 +444,7 @@ export const musicsDisiz3: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'N*Q**R la fac',
@@ -410,6 +454,7 @@ export const musicsDisiz3: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Fuck l'époque",
@@ -419,6 +464,7 @@ export const musicsDisiz3: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Dialogue entre monstres',
@@ -428,6 +474,7 @@ export const musicsDisiz3: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Monstrueuse',
@@ -437,6 +484,7 @@ export const musicsDisiz3: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Owi',
@@ -446,6 +494,7 @@ export const musicsDisiz3: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Cercle rouge',
@@ -455,6 +504,7 @@ export const musicsDisiz3: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Mastodonte',
@@ -464,6 +514,7 @@ export const musicsDisiz3: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Tout partira',
@@ -473,6 +524,7 @@ export const musicsDisiz3: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Ulysse',
@@ -482,6 +534,7 @@ export const musicsDisiz3: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   // Autres sorties
@@ -493,6 +546,7 @@ export const musicsDisiz3: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Transe-lucide',
@@ -502,6 +556,7 @@ export const musicsDisiz3: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Splash',
@@ -511,6 +566,7 @@ export const musicsDisiz3: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'CASINO',
@@ -520,6 +576,7 @@ export const musicsDisiz3: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'RENCONTRE',
@@ -529,5 +586,6 @@ export const musicsDisiz3: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 ];

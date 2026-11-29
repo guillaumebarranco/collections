@@ -9,6 +9,7 @@ export const musicsRenaud: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Mistral gagnant',
@@ -18,6 +19,7 @@ export const musicsRenaud: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'En cloque',
@@ -27,6 +29,7 @@ export const musicsRenaud: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Dès que le vent soufflera',
@@ -36,6 +39,7 @@ export const musicsRenaud: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Laisse béton',
@@ -45,6 +49,7 @@ export const musicsRenaud: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Morgane de toi',
@@ -54,6 +59,7 @@ export const musicsRenaud: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Docteur Renaud, Mister Renard',
@@ -63,6 +69,7 @@ export const musicsRenaud: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Dans mon H.L.M.',
@@ -72,6 +79,7 @@ export const musicsRenaud: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Hexagone',
@@ -81,6 +89,7 @@ export const musicsRenaud: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Chanson pour Pierrot',
@@ -90,6 +99,7 @@ export const musicsRenaud: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Marche à l'ombre",
@@ -99,5 +109,6 @@ export const musicsRenaud: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 ];

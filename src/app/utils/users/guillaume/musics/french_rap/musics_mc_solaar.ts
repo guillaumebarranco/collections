@@ -10,6 +10,7 @@ export const musicsMcSolaar: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Sonotone',
@@ -19,6 +20,7 @@ export const musicsMcSolaar: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "L'attrape-nigaud",
@@ -28,6 +30,7 @@ export const musicsMcSolaar: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Frozen Fire - Осторожно',
@@ -37,6 +40,7 @@ export const musicsMcSolaar: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Jane et Tarzan',
@@ -46,6 +50,7 @@ export const musicsMcSolaar: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'EKSASSAUTE',
@@ -55,6 +60,7 @@ export const musicsMcSolaar: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'La clé',
@@ -64,6 +70,7 @@ export const musicsMcSolaar: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Les mirabelles',
@@ -73,6 +80,7 @@ export const musicsMcSolaar: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Mephisto Iblis',
@@ -82,6 +90,7 @@ export const musicsMcSolaar: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "J.A.Z.Z - Kiffez l'âme",
@@ -91,6 +100,7 @@ export const musicsMcSolaar: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Super Gainsbarre',
@@ -100,6 +110,7 @@ export const musicsMcSolaar: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'I Need Gloves',
@@ -109,6 +120,7 @@ export const musicsMcSolaar: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Adam et Ève',
@@ -118,6 +130,7 @@ export const musicsMcSolaar: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'On se lève',
@@ -127,6 +140,7 @@ export const musicsMcSolaar: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Zonmé des zombies',
@@ -136,6 +150,7 @@ export const musicsMcSolaar: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Aiwa',
@@ -145,6 +160,7 @@ export const musicsMcSolaar: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Géopoétique',
@@ -154,6 +170,7 @@ export const musicsMcSolaar: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Pili-pili',
@@ -163,6 +180,7 @@ export const musicsMcSolaar: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'La venue du MC',
@@ -172,6 +190,7 @@ export const musicsMcSolaar: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   // Autres sorties
@@ -183,6 +202,7 @@ export const musicsMcSolaar: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Da Vinci Claude',
@@ -192,5 +212,6 @@ export const musicsMcSolaar: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 ];

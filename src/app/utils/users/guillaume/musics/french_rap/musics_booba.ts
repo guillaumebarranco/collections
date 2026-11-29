@@ -10,6 +10,7 @@ export const musicsBooba: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Pas l'temps pour les regrets",
@@ -19,6 +20,7 @@ export const musicsBooba: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Groupe sanguin',
@@ -28,6 +30,7 @@ export const musicsBooba: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "L'effort de paix",
@@ -37,6 +40,7 @@ export const musicsBooba: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'La lettre',
@@ -46,6 +50,7 @@ export const musicsBooba: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Si tu kiffes pas...',
@@ -55,6 +60,7 @@ export const musicsBooba: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Têtes brûlées',
@@ -64,6 +70,7 @@ export const musicsBooba: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: '92 I',
@@ -73,6 +80,7 @@ export const musicsBooba: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'HLM 3',
@@ -82,6 +90,7 @@ export const musicsBooba: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Le son qui met la pression',
@@ -91,6 +100,7 @@ export const musicsBooba: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Avertisseurs',
@@ -100,6 +110,7 @@ export const musicsBooba: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Le silence n'est pas un oubli",
@@ -109,6 +120,7 @@ export const musicsBooba: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Mauvais Œil',
@@ -118,6 +130,7 @@ export const musicsBooba: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Civilisé',
@@ -127,6 +140,7 @@ export const musicsBooba: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   // Album : Temps mort (2002)
@@ -138,6 +152,7 @@ export const musicsBooba: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Indépendants',
@@ -147,6 +162,7 @@ export const musicsBooba: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Écoute bien',
@@ -156,6 +172,7 @@ export const musicsBooba: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Ma définition',
@@ -165,6 +182,7 @@ export const musicsBooba: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Jusqu'ici tout va bien",
@@ -174,6 +192,7 @@ export const musicsBooba: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Repose en paix',
@@ -183,6 +202,7 @@ export const musicsBooba: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Le bitume avec une plume',
@@ -192,6 +212,7 @@ export const musicsBooba: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Animals',
@@ -201,6 +222,7 @@ export const musicsBooba: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Sans ratures',
@@ -210,6 +232,7 @@ export const musicsBooba: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: '100-8 Zoo',
@@ -219,6 +242,7 @@ export const musicsBooba: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "On m'a dit",
@@ -228,6 +252,7 @@ export const musicsBooba: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Nouvelle école',
@@ -237,6 +262,7 @@ export const musicsBooba: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'De mauvais augure',
@@ -246,6 +272,7 @@ export const musicsBooba: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Strass et paillettes',
@@ -255,6 +282,7 @@ export const musicsBooba: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   // Album : Panthéon (2004)
@@ -266,6 +294,7 @@ export const musicsBooba: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Le mal par le mal',
@@ -275,6 +304,7 @@ export const musicsBooba: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Commis d'office",
@@ -284,6 +314,7 @@ export const musicsBooba: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'N°10',
@@ -293,6 +324,7 @@ export const musicsBooba: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Hors-saison',
@@ -302,6 +334,7 @@ export const musicsBooba: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'R.A.P.',
@@ -311,6 +344,7 @@ export const musicsBooba: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Baby',
@@ -320,6 +354,7 @@ export const musicsBooba: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'La Faucheuse',
@@ -329,6 +364,7 @@ export const musicsBooba: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Mon son',
@@ -338,6 +374,7 @@ export const musicsBooba: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Alter égo',
@@ -347,6 +384,7 @@ export const musicsBooba: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Pazalaza pour sazamuser',
@@ -356,6 +394,7 @@ export const musicsBooba: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Bâtiment C',
@@ -365,6 +404,7 @@ export const musicsBooba: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Avant de partir',
@@ -374,6 +414,7 @@ export const musicsBooba: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   // Album : Ouest side (2006)
@@ -385,6 +426,7 @@ export const musicsBooba: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Garde la pêche',
@@ -394,6 +436,7 @@ export const musicsBooba: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Le Duc de Boulogne',
@@ -403,6 +446,7 @@ export const musicsBooba: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Boîte vocale',
@@ -412,6 +456,7 @@ export const musicsBooba: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Boulbi',
@@ -421,6 +466,7 @@ export const musicsBooba: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Ouest Side',
@@ -430,6 +476,7 @@ export const musicsBooba: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: '92izi',
@@ -439,6 +486,7 @@ export const musicsBooba: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Ouais ouais',
@@ -448,6 +496,7 @@ export const musicsBooba: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Pitbull',
@@ -457,6 +506,7 @@ export const musicsBooba: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Je me souviens',
@@ -466,6 +516,7 @@ export const musicsBooba: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Le météore',
@@ -475,6 +526,7 @@ export const musicsBooba: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Au bout des rêves',
@@ -484,6 +536,7 @@ export const musicsBooba: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Gun in Hand',
@@ -493,6 +546,7 @@ export const musicsBooba: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Au fond de la classe',
@@ -502,6 +556,7 @@ export const musicsBooba: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Couleur ébène',
@@ -511,6 +566,7 @@ export const musicsBooba: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Outro',
@@ -520,6 +576,7 @@ export const musicsBooba: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   // Album : Autopsie Vol. 2 (2007)
@@ -531,6 +588,7 @@ export const musicsBooba: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Garcimore',
@@ -540,6 +598,7 @@ export const musicsBooba: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Le D.U.C.',
@@ -549,6 +608,7 @@ export const musicsBooba: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Boulbi (Freestyle Cut Killer Show)',
@@ -558,6 +618,7 @@ export const musicsBooba: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Intro (Mixtape Evolution)',
@@ -567,6 +628,7 @@ export const musicsBooba: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Tu m'connais pas",
@@ -576,6 +638,7 @@ export const musicsBooba: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Ouais ouais (Freestyle Planète Rap)',
@@ -585,6 +648,7 @@ export const musicsBooba: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Me And You (Remix)',
@@ -594,6 +658,7 @@ export const musicsBooba: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'All I Have',
@@ -603,6 +668,7 @@ export const musicsBooba: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Du biff',
@@ -612,6 +678,7 @@ export const musicsBooba: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Freestyle',
@@ -621,6 +688,7 @@ export const musicsBooba: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Nique sa mère',
@@ -630,6 +698,7 @@ export const musicsBooba: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Mauvais garçon (Remix)',
@@ -639,6 +708,7 @@ export const musicsBooba: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Je me souviens (Freestyle)',
@@ -648,6 +718,7 @@ export const musicsBooba: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Quoi qu'il arrive",
@@ -657,6 +728,7 @@ export const musicsBooba: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Hustlin' (Remix)",
@@ -666,6 +738,7 @@ export const musicsBooba: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Ouest Side (Freestyle)',
@@ -675,6 +748,7 @@ export const musicsBooba: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Momma',
@@ -684,6 +758,7 @@ export const musicsBooba: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Intro (Patrimoine du Ghetto)',
@@ -693,6 +768,7 @@ export const musicsBooba: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "On sait l'faire",
@@ -702,6 +778,7 @@ export const musicsBooba: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Boîte vocale (Freestyle)',
@@ -711,6 +788,7 @@ export const musicsBooba: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Monnaie dans l'crâne",
@@ -720,6 +798,7 @@ export const musicsBooba: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: "Tout et tout d'suite",
@@ -729,6 +808,7 @@ export const musicsBooba: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Au bout des rêves (Freestyle)',
@@ -738,6 +818,7 @@ export const musicsBooba: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Outro',
@@ -747,6 +828,7 @@ export const musicsBooba: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 
   // Album : Autopsie Vol. 3 (2008)
@@ -758,6 +840,7 @@ export const musicsBooba: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'A3',
@@ -767,6 +850,7 @@ export const musicsBooba: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Double Poney',
@@ -776,6 +860,7 @@ export const musicsBooba: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Non Stop',
@@ -785,6 +870,7 @@ export const musicsBooba: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Bienvenue dans le Texas',
@@ -794,6 +880,7 @@ export const musicsBooba: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Ne me parle pas de rue',
@@ -803,6 +890,7 @@ export const musicsBooba: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Trashhh',
@@ -812,6 +900,7 @@ export const musicsBooba: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'La vie en rouge',
@@ -821,6 +910,7 @@ export const musicsBooba: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Murderer',
@@ -830,6 +920,7 @@ export const musicsBooba: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Liberation Time (Remix)',
@@ -839,6 +930,7 @@ export const musicsBooba: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Millionnaire',
@@ -848,6 +940,7 @@ export const musicsBooba: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Diamond Girl',
@@ -857,6 +950,7 @@ export const musicsBooba: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Rats des villes',
@@ -866,6 +960,7 @@ export const musicsBooba: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Reste en chien',
@@ -875,6 +970,7 @@ export const musicsBooba: UserMusic[] = [
     byHeart: true,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Salade, tomates, oignons (Yuksek Remix)',
@@ -884,6 +980,7 @@ export const musicsBooba: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Ride',
@@ -893,6 +990,7 @@ export const musicsBooba: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Un grand de demain',
@@ -902,6 +1000,7 @@ export const musicsBooba: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'On contrôle la zone',
@@ -911,6 +1010,7 @@ export const musicsBooba: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Démarrer',
@@ -920,6 +1020,7 @@ export const musicsBooba: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'El Dorado',
@@ -929,6 +1030,7 @@ export const musicsBooba: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Maman dort',
@@ -938,6 +1040,7 @@ export const musicsBooba: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
   {
     title: 'Fœtus',
@@ -947,5 +1050,6 @@ export const musicsBooba: UserMusic[] = [
     byHeart: false,
     favorite: false,
     quotes: [],
+    ratingComment: '',
   },
 ];
