@@ -873,14 +873,7 @@ export class EditGameComponent {
   }
 
   private resolveSessionEndDateForPayload(f: EditGameSessionForm): string {
-    const trimmed = (f.sessionEndDate ?? '').trim();
-    if (trimmed) {
-      return trimmed;
-    }
-    if (f.completion === 'none') {
-      return '';
-    }
-    return new Date().toISOString().slice(0, 10);
+    return (f.sessionEndDate ?? '').trim();
   }
 
   private toEntityForm(game: Game): EditGameEntityForm {

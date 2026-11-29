@@ -23,12 +23,21 @@ router.post('/album-note', (req: any, res: any) => {
             ? false
             : null;
     const markListened = input.markListened === true;
+    const ratingComment =
+      input.ratingComment === undefined
+        ? undefined
+        : normalizeString(input.ratingComment, 'ratingComment');
     if (!userId || !artist || !album) {
       res.status(400).json({ error: 'Missing userId, artist or album' });
       return;
     }
-    if (rating === undefined && favorite === undefined && !markListened) {
-      res.status(400).json({ error: 'Missing rating or favorite' });
+    if (
+      rating === undefined &&
+      favorite === undefined &&
+      !markListened &&
+      ratingComment === undefined
+    ) {
+      res.status(400).json({ error: 'Missing rating, favorite or comment' });
       return;
     }
     if (favorite === null) {
@@ -47,8 +56,17 @@ router.post('/album-note', (req: any, res: any) => {
       ...(rating !== undefined ? { rating } : {}),
       ...(favorite !== undefined ? { favorite } : {}),
       ...(markListened ? { markListened: true } : {}),
+      ...(ratingComment !== undefined ? { ratingComment } : {}),
     });
-    res.json({ ok: true, artist, album, rating, favorite, markListened });
+    res.json({
+      ok: true,
+      artist,
+      album,
+      rating,
+      favorite,
+      markListened,
+      ratingComment,
+    });
   } catch (error: any) {
     res.status(500).json({ error: error.message || 'Unknown error' });
   }

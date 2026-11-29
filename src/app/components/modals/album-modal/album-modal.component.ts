@@ -15,6 +15,10 @@ import {
   MusicQuotesModalComponent,
   MusicQuotesModalResult,
 } from '../music-quotes-modal/music-quotes-modal.component';
+import {
+  EntityCommentModalComponent,
+  EntityCommentModalResult,
+} from '../entity-comment-modal/entity-comment-modal.component';
 
 export interface Album {
   name: string;
@@ -27,6 +31,7 @@ export interface Album {
   favorite: boolean;
   /** Dernier « J'ai écouté cet album », au format YYYY-MM-DD. */
   lastListenedDate: string | null;
+  ratingComment: string;
 }
 
 export interface MusicDetailsUpdate {
@@ -36,6 +41,7 @@ export interface MusicDetailsUpdate {
   byHeart?: boolean;
   rating?: number;
   favorite?: boolean;
+  ratingComment?: string;
 }
 
 export interface AlbumRatingUpdate {
@@ -43,6 +49,7 @@ export interface AlbumRatingUpdate {
   album: string;
   rating?: number;
   favorite?: boolean;
+  ratingComment?: string;
 }
 
 /** Morceau de la modale : `music` est renseigné seulement s'il est déjà dans la collection. */
@@ -162,6 +169,59 @@ export class AlbumModalComponent {
     void this.persistAlbumNote(album, { rating }, () => undefined);
   }
 
+  openAlbumComment(): void {
+    const album = this.album();
+    if (!album || !this.canEditQuotes() || this.albumSaving()) {
+      return;
+    }
+    const dialogRef = this.dialog.open<
+      EntityCommentModalComponent,
+      { title: string; subtitle?: string; comment: string },
+      EntityCommentModalResult | undefined
+    >(EntityCommentModalComponent, {
+      data: {
+        title: album.name,
+        subtitle: album.artist,
+        comment: album.ratingComment ?? '',
+      },
+      width: 'min(560px, 95vw)',
+    });
+    dialogRef.afterClosed().subscribe((result) => {
+      if (!result || result.comment === (album.ratingComment ?? '')) {
+        return;
+      }
+      void this.persistAlbumNote(
+        album,
+        { ratingComment: result.comment },
+        () => undefined
+      );
+    });
+  }
+
+  openTrackComment(music: Music): void {
+    if (!this.canEditQuotes() || this.savingKey() === this.musicKey(music)) {
+      return;
+    }
+    const dialogRef = this.dialog.open<
+      EntityCommentModalComponent,
+      { title: string; subtitle?: string; comment: string },
+      EntityCommentModalResult | undefined
+    >(EntityCommentModalComponent, {
+      data: {
+        title: music.title,
+        subtitle: music.artist,
+        comment: music.ratingComment ?? '',
+      },
+      width: 'min(560px, 95vw)',
+    });
+    dialogRef.afterClosed().subscribe((result) => {
+      if (!result || result.comment === (music.ratingComment ?? '')) {
+        return;
+      }
+      void this.persistMusic(music, { ratingComment: result.comment }, () => undefined);
+    });
+  }
+
   onFavoriteToggle(): void {
     const album = this.album();
     if (!album || !this.canEditQuotes() || this.albumSaving()) {
@@ -261,7 +321,10 @@ export class AlbumModalComponent {
 
   private persistMusic(
     music: Music,
-    patch: Pick<MusicDetailsUpdate, 'timesListened' | 'byHeart' | 'rating' | 'favorite'>,
+    patch: Pick<
+      MusicDetailsUpdate,
+      'timesListened' | 'byHeart' | 'rating' | 'favorite' | 'ratingComment'
+    >,
     revert: () => void
   ): Promise<void> {
     const userId = this.userId();
@@ -307,7 +370,7 @@ export class AlbumModalComponent {
 
   private persistAlbumNote(
     album: Album,
-    patch: { rating?: number; favorite?: boolean },
+    patch: { rating?: number; favorite?: boolean; ratingComment?: string },
     revert: () => void
   ): Promise<void> {
     const userId = this.userId();

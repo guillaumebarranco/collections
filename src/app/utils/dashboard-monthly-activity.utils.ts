@@ -8,6 +8,7 @@ import type { Serie } from '../models/serie-model';
 import type { Anime } from '../models/anime-model';
 import type { Game, UserGameSession } from '../models/game-model';
 import type { UserAlbum } from '../models/music-model';
+import type { EntityQuote } from '../models/entity-quote.model';
 import { getGamePlayedHoursFromSessions } from './games.utils';
 import {
   isBdApproximateReadDate,
@@ -30,7 +31,13 @@ export type ActivityCounts = {
 
 export type ActivityMovieViewBadge = 'first' | 'rewatch';
 
-export type ActivityMovieSample = {
+type ActivityReview = {
+  rating: number;
+  ratingComment: string;
+  quotes: EntityQuote[];
+};
+
+export type ActivityMovieSample = ActivityReview & {
   line: string;
   viewBadge: ActivityMovieViewBadge;
   showCinemaBadge: boolean;
@@ -39,7 +46,7 @@ export type ActivityMovieSample = {
 
 export type ActivityBookReadBadge = 'first' | 'reread';
 
-export type ActivityBookSample = {
+export type ActivityBookSample = ActivityReview & {
   line: string;
   readBadge: ActivityBookReadBadge;
   showApproximateDateBadge: boolean;
@@ -47,43 +54,49 @@ export type ActivityBookSample = {
 
 export type ActivityScanEndBadge = 'finished' | 'stopped';
 
-export type ActivityMangaSample = {
+export type ActivityMangaSample = ActivityReview & {
   line: string;
   showScanBadge: boolean;
   scanEndBadge: ActivityScanEndBadge | null;
 };
 
-export type ActivityManwhaSample = {
+export type ActivityManwhaSample = ActivityReview & {
   line: string;
   showScanBadge: boolean;
   scanEndBadge: ActivityScanEndBadge | null;
 };
 
-export type ActivityBdSample = {
+export type ActivityBdSample = ActivityReview & {
   line: string;
   showApproximateDateBadge: boolean;
 };
 
+export type ActivityComicSample = ActivityReview & {
+  line: string;
+};
+
 export type ActivitySerieViewBadge = 'first' | 'rewatch';
 
-export type ActivitySerieSample = {
+export type ActivitySerieSample = ActivityReview & {
   line: string;
   viewBadge: ActivitySerieViewBadge;
 };
 
-export type ActivityGameSample = {
+export type ActivityGameSample = ActivityReview & {
   line: string;
   showGameSessionBadge: boolean;
+  /** Session active sur plus de 6 mois (début → fin, ou jusqu’à aujourd’hui si elle est ouverte). */
+  longTermGameSession: boolean;
 };
 
-export type ActivityAlbumSample = {
+export type ActivityAlbumSample = ActivityReview & {
   line: string;
 };
 
 export type ActivitySamples = {
   books: ActivityBookSample[];
   mangas: ActivityMangaSample[];
-  comics: string[];
+  comics: ActivityComicSample[];
   bds: ActivityBdSample[];
   manwhas: ActivityManwhaSample[];
   movies: ActivityMovieSample[];
@@ -257,8 +270,33 @@ export function getYearTabYears(
   return years;
 }
 
-function takeSampleTitles(titles: string[]): string[] {
-  return titles.slice(0, MAX_SAMPLES);
+function activityReview(item: {
+  rating?: number;
+  ratingComment?: string;
+  quotes?: EntityQuote[];
+}): ActivityReview {
+  return {
+    rating: typeof item.rating === 'number' ? item.rating : 0,
+    ratingComment: item.ratingComment ?? '',
+    quotes: item.quotes ?? [],
+  };
+}
+
+function serieActivityRating(
+  serie: { rating?: number; seasons?: { seasonRating?: number }[] },
+  activeSeasons: { seasonRating?: number }[]
+): number {
+  if ((serie.rating ?? 0) > 0) {
+    return serie.rating ?? 0;
+  }
+  let best = 0;
+  for (const season of activeSeasons) {
+    const value = season.seasonRating ?? 0;
+    if (value > best) {
+      best = value;
+    }
+  }
+  return best;
 }
 
 function takeMovieSamples(
@@ -303,10 +341,17 @@ function takeAlbumSamples(
   return samples.slice(0, MAX_SAMPLES);
 }
 
+function takeComicSamples(
+  samples: ActivityComicSample[]
+): ActivityComicSample[] {
+  return samples.slice(0, MAX_SAMPLES);
+}
+
 function formatBdSample(bd: Bd): ActivityBdSample {
   return {
     line: `${bd.title} — ${bd.writer}`,
     showApproximateDateBadge: isBdApproximateReadDate(bd),
+    ...activityReview(bd),
   };
 }
 
@@ -323,6 +368,7 @@ function formatBookSample(
     line: `${book.title} — ${book.author}`,
     readBadge: firstInRange ? 'first' : 'reread',
     showApproximateDateBadge: isBookApproximateReadDate(book),
+    ...activityReview(book),
   };
 }
 
@@ -340,6 +386,7 @@ function formatMovieSample(
     viewBadge: firstInRange ? 'first' : 'rewatch',
     showCinemaBadge: Boolean(movie.seenAtCinema && firstInRange),
     showApproximateDateBadge: isMovieApproximateViewDate(movie),
+    ...activityReview(movie),
   };
 }
 
@@ -963,6 +1010,7 @@ function formatMangaActivitySample(
     line: `${manga.title} — ${manga.author}`,
     showScanBadge,
     scanEndBadge: getMangaScanEndBadge(manga, rangeStart, rangeEnd, reference),
+    ...activityReview(manga),
   };
 }
 
@@ -1124,6 +1172,7 @@ function formatManwhaActivitySample(
       rangeEnd,
       reference
     ),
+    ...activityReview(manwha),
   };
 }
 
@@ -1239,6 +1288,8 @@ function formatSerieSample(
   return {
     line: formatSerieSampleLine(serie, rangeStart, rangeEnd),
     viewBadge: firstInRange ? 'first' : 'rewatch',
+    ...activityReview(serie),
+    rating: serieActivityRating(serie, activeSeasons),
   };
 }
 
@@ -1278,6 +1329,23 @@ function getGameSessionActivityEnd(
     return todayEnd;
   }
   return null;
+}
+
+function gameSessionSpansMoreThanSixMonths(
+  session: UserGameSession,
+  reference = new Date()
+): boolean {
+  const start = getGameSessionActivityStart(session);
+  const end = getGameSessionActivityEnd(session, reference);
+  if (!start || !end) {
+    return false;
+  }
+  const sixMonthsAfterStart = new Date(start);
+  sixMonthsAfterStart.setHours(0, 0, 0, 0);
+  sixMonthsAfterStart.setMonth(sixMonthsAfterStart.getMonth() + 6);
+  const endDay = new Date(end);
+  endDay.setHours(0, 0, 0, 0);
+  return endDay.getTime() > sixMonthsAfterStart.getTime();
 }
 
 export function gameSessionHasActivityInRange(
@@ -1337,7 +1405,10 @@ function albumHasActivityInRange(
 }
 
 function formatAlbumSample(album: UserAlbum): ActivityAlbumSample {
-  return { line: `${album.album} — ${album.artist}` };
+  return {
+    line: `${album.album} — ${album.artist}`,
+    ...activityReview(album),
+  };
 }
 
 function formatGameSample(
@@ -1346,12 +1417,18 @@ function formatGameSample(
   rangeEnd: Date,
   reference = new Date()
 ): ActivityGameSample {
-  const hasActiveSession = (game.sessions ?? []).some((session) =>
+  const activeSessions = (game.sessions ?? []).filter((session) =>
     gameSessionHasActivityInRange(session, rangeStart, rangeEnd, reference)
   );
   return {
     line: formatGameSampleLine(game, rangeStart, rangeEnd, reference),
-    showGameSessionBadge: hasActiveSession,
+    showGameSessionBadge: activeSessions.length > 0,
+    longTermGameSession:
+      activeSessions.length > 0 &&
+      activeSessions.every((session) =>
+        gameSessionSpansMoreThanSixMonths(session, reference)
+      ),
+    ...activityReview(game),
   };
 }
 
@@ -1437,7 +1514,12 @@ export function computeActivityInRange(
       mangas: takeMangaSamples(
         mg.map((x) => formatMangaActivitySample(x, rangeStart, rangeEnd))
       ),
-      comics: takeSampleTitles(c.map((x) => `${x.title} — ${x.writer}`)),
+      comics: takeComicSamples(
+        c.map((x) => ({
+          line: `${x.title} — ${x.writer}`,
+          ...activityReview(x),
+        }))
+      ),
       bds: takeBdSamples(bd.map((x) => formatBdSample(x))),
       manwhas: takeManwhaSamples(
         mw.map((x) => formatManwhaActivitySample(x, rangeStart, rangeEnd))

@@ -1,0 +1,19 @@
+:host {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-left: 6px;
+  vertical-align: middle;
+}
+
+.work-review__open {
+  padding: 2px 8px;
+  border: 1px solid #d7c4ee;
+  border-radius: 999px;
+  background: #f6f0fb;
+  color: #764ba2;
+  font-size: 0.75rem;
+  font-weight: 700;
+  cursor: pointer;
+}

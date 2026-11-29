@@ -46,16 +46,22 @@ router.post('/', (req: any, res: any) => {
       input.favorite === undefined
         ? undefined
         : normalizeBoolean(input.favorite, 'favorite');
+    const ratingComment =
+      input.ratingComment === undefined
+        ? undefined
+        : normalizeString(input.ratingComment, 'ratingComment');
 
     if (
       !hasQuotes &&
       timesListened === undefined &&
       byHeart === undefined &&
       rating === undefined &&
-      favorite === undefined
+      favorite === undefined &&
+      ratingComment === undefined
     ) {
       res.status(400).json({
-        error: 'Missing quotes, timesListened, byHeart, rating or favorite',
+        error:
+          'Missing quotes, timesListened, byHeart, rating, favorite or ratingComment',
       });
       return;
     }
@@ -89,6 +95,7 @@ router.post('/', (req: any, res: any) => {
           byHeart,
           rating,
           favorite,
+          ratingComment,
         });
         fs.writeFileSync(musicFile, updatedContent, 'utf8');
         updatedFile = musicFile;
@@ -114,6 +121,7 @@ router.post('/', (req: any, res: any) => {
       ...(byHeart !== undefined ? { byHeart } : {}),
       ...(rating !== undefined ? { rating } : {}),
       ...(favorite !== undefined ? { favorite } : {}),
+      ...(ratingComment !== undefined ? { ratingComment } : {}),
     });
   } catch (error: any) {
     res.status(500).json({ error: error.message || 'Unknown error' });

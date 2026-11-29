@@ -66,6 +66,38 @@ import { musicsMileyCyrus } from './musics_miley_cyrus';
 import { musicsAvrilLavigne } from './musics_avril_lavigne';
 import { musics50Cent } from './musics_50_cent';
 import { musicsUsher } from './musics_usher';
+import { musicsTerenceTrentDarby } from './musics_terence_trent_darby';
+import { musicsCardiB } from './musics_cardi_b';
+import { musicsNickiMinaj } from './musics_nicki_minaj';
+import { musicsDrake } from './musics_drake';
+import { musicsTaylorSwift } from './musics_taylor_swift';
+import { musicsAdele } from './musics_adele';
+import { musicsTheWeeknd } from './musics_the_weeknd';
+import { musicsBillieEilish } from './musics_billie_eilish';
+import { musicsBrunoMars } from './musics_bruno_mars';
+import { musicsColdplay } from './musics_coldplay';
+import { musicsAbba } from './musics_abba';
+import { musicsWhitneyHouston } from './musics_whitney_houston';
+import { musicsArianaGrande } from './musics_ariana_grande';
+import { musicsDuaLipa } from './musics_dua_lipa';
+import { musicsKatyPerry } from './musics_katy_perry';
+import { musicsHarryStyles } from './musics_harry_styles';
+import { musicsLinkinPark } from './musics_linkin_park';
+import { musicsKanyeWest } from './musics_kanye_west';
+import { musicsJustinBieber } from './musics_justin_bieber';
+import { musicsTravisScott } from './musics_travis_scott';
+import { musicsSia } from './musics_sia';
+import { musicsLanaDelRey } from './musics_lana_del_rey';
+import { musicsOliviaRodrigo } from './musics_olivia_rodrigo';
+import { musicsPostMalone } from './musics_post_malone';
+import { musicsDojaCat } from './musics_doja_cat';
+import { musicsOasis } from './musics_oasis';
+import { musicsGunsNRoses } from './musics_guns_n_roses';
+import { musicsImagineDragons } from './musics_imagine_dragons';
+import { musicsPnk } from './musics_pnk';
+import { musicsMaroon5 } from './musics_maroon_5';
+import { musicsThePolice } from './musics_the_police';
+import { musicsGeorgeMichael } from './musics_george_michael';
 
 export const musicsUsa = [
   ...musicsRapUsVarious,
@@ -136,4 +168,36 @@ export const musicsUsa = [
   ...musicsAvrilLavigne,
   ...musics50Cent,
   ...musicsUsher,
+  ...musicsTerenceTrentDarby,
+  ...musicsCardiB,
+  ...musicsNickiMinaj,
+  ...musicsDrake,
+  ...musicsTaylorSwift,
+  ...musicsAdele,
+  ...musicsTheWeeknd,
+  ...musicsBillieEilish,
+  ...musicsBrunoMars,
+  ...musicsColdplay,
+  ...musicsAbba,
+  ...musicsWhitneyHouston,
+  ...musicsArianaGrande,
+  ...musicsDuaLipa,
+  ...musicsKatyPerry,
+  ...musicsHarryStyles,
+  ...musicsLinkinPark,
+  ...musicsKanyeWest,
+  ...musicsJustinBieber,
+  ...musicsTravisScott,
+  ...musicsSia,
+  ...musicsLanaDelRey,
+  ...musicsOliviaRodrigo,
+  ...musicsPostMalone,
+  ...musicsDojaCat,
+  ...musicsOasis,
+  ...musicsGunsNRoses,
+  ...musicsImagineDragons,
+  ...musicsPnk,
+  ...musicsMaroon5,
+  ...musicsThePolice,
+  ...musicsGeorgeMichael,
 ];

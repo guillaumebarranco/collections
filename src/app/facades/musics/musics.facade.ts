@@ -38,6 +38,7 @@ async function getAllMusicsData(musics: UserMusic[]): Promise<Music[]> {
       duration: definitiveMatchingMusic?.duration || 0,
       genre: definitiveMatchingMusic?.genre || '',
       quotes: music.quotes ?? [],
+      ratingComment: music.ratingComment ?? '',
     };
   });
 }

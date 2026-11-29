@@ -1,0 +1,27 @@
+.work-remarks {
+  min-width: min(480px, 70vw);
+
+  h3 {
+    margin: 0 0 8px;
+    font-size: 0.95rem;
+  }
+
+  p {
+    margin: 0;
+    white-space: pre-wrap;
+  }
+
+  section + section {
+    margin-top: 16px;
+  }
+}
+
+.work-remarks-close {
+  border: 0;
+  border-radius: 8px;
+  padding: 8px 14px;
+  background: #764ba2;
+  color: #fff;
+  font-weight: 700;
+  cursor: pointer;
+}

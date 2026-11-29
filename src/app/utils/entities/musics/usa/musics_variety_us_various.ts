@@ -305,16 +305,6 @@ export const musicsVarietyUsVarious: BaseMusic[] = [
     genre: 'Unknown',
   },
 
-{
-    title: 'Every Breath You Take',
-    artist: 'The Police',
-    album: 'Unknown',
-    albumTrackId: 0,
-    coverUrl: '/musics_pictures/default.jpg',
-    releaseDate: '2000-01-01',
-    duration: 180,
-    genre: 'Unknown',
-  },
   {
     title: "If I Ain't Got You",
     artist: 'Alicia Keys',
@@ -375,17 +365,7 @@ export const musicsVarietyUsVarious: BaseMusic[] = [
     duration: 180,
     genre: 'Unknown',
   },
-  {
-    title: 'thank u, next',
-    artist: 'Ariana Grande',
-    album: 'Unknown',
-    albumTrackId: 0,
-    coverUrl: '/musics_pictures/default.jpg',
-    releaseDate: '2000-01-01',
-    duration: 180,
-    genre: 'Unknown',
-  },
-  {
+    {
     title: 'Beautiful Girls',
     artist: 'Sean Kingston',
     album: 'Unknown',
@@ -415,17 +395,6 @@ export const musicsVarietyUsVarious: BaseMusic[] = [
     duration: 180,
     genre: 'Unknown',
   },
-  {
-    title: 'Starships',
-    artist: 'Nicki Minaj',
-    album: 'Unknown',
-    albumTrackId: 0,
-    coverUrl: '/musics_pictures/default.jpg',
-    releaseDate: '2000-01-01',
-    duration: 180,
-    genre: 'Unknown',
-  },
-
 {
     title: 'SexyBack (feat. Timbaland)',
     artist: 'Justin Timberlake',
@@ -436,17 +405,7 @@ export const musicsVarietyUsVarious: BaseMusic[] = [
     duration: 180,
     genre: 'Unknown',
   },
-  {
-    title: 'What About Us',
-    artist: 'P!nk',
-    album: 'Unknown',
-    albumTrackId: 0,
-    coverUrl: '/musics_pictures/default.jpg',
-    releaseDate: '2000-01-01',
-    duration: 180,
-    genre: 'Unknown',
-  },
-  {
+    {
     title: 'Kiss Kiss (feat. T-Pain)',
     artist: 'Chris Brown',
     album: 'Unknown',
@@ -507,27 +466,7 @@ export const musicsVarietyUsVarious: BaseMusic[] = [
     duration: 180,
     genre: 'Unknown',
   },
-  {
-    title: 'Numb',
-    artist: 'Linkin Park',
-    album: 'Unknown',
-    albumTrackId: 0,
-    coverUrl: '/musics_pictures/default.jpg',
-    releaseDate: '2000-01-01',
-    duration: 180,
-    genre: 'Unknown',
-  },
-  {
-    title: '7 rings',
-    artist: 'Ariana Grande',
-    album: 'Unknown',
-    albumTrackId: 0,
-    coverUrl: '/musics_pictures/default.jpg',
-    releaseDate: '2000-01-01',
-    duration: 180,
-    genre: 'Unknown',
-  },
-  {
+      {
     title: 'Macarena',
     artist: 'Los Del Mar',
     album: 'Unknown',
@@ -547,17 +486,7 @@ export const musicsVarietyUsVarious: BaseMusic[] = [
     duration: 180,
     genre: 'Unknown',
   },
-  {
-    title: 'Swish Swish',
-    artist: 'Katy Perry',
-    album: 'Unknown',
-    albumTrackId: 0,
-    coverUrl: '/musics_pictures/default.jpg',
-    releaseDate: '2000-01-01',
-    duration: 180,
-    genre: 'Unknown',
-  },
-  {
+    {
     title: 'Take on Me',
     artist: 'a-ha',
     album: 'Unknown',
@@ -589,17 +518,7 @@ export const musicsVarietyUsVarious: BaseMusic[] = [
     duration: 180,
     genre: 'Unknown',
   },
-  {
-    title: 'So What',
-    artist: 'P!nk',
-    album: 'Unknown',
-    albumTrackId: 0,
-    coverUrl: '/musics_pictures/default.jpg',
-    releaseDate: '2000-01-01',
-    duration: 180,
-    genre: 'Unknown',
-  },
-  {
+    {
     title: 'Girls Just Want to Have Fun',
     artist: 'Cyndi Lauper',
     album: 'Unknown',
@@ -619,27 +538,7 @@ export const musicsVarietyUsVarious: BaseMusic[] = [
     duration: 180,
     genre: 'Unknown',
   },
-  {
-    title: 'I Kissed A Girl',
-    artist: 'Katy Perry',
-    album: 'Unknown',
-    albumTrackId: 0,
-    coverUrl: '/musics_pictures/default.jpg',
-    releaseDate: '2000-01-01',
-    duration: 180,
-    genre: 'Unknown',
-  },
-  {
-    title: 'Get Lucky (Radio Edit) [feat. Pharrell Williams and Nile Rodgers]',
-    artist: 'Daft Punk',
-    album: 'Unknown',
-    albumTrackId: 0,
-    coverUrl: '/musics_pictures/default.jpg',
-    releaseDate: '2000-01-01',
-    duration: 180,
-    genre: 'Unknown',
-  },
-  {
+      {
     title: 'Twist And Shout - Remastered 2009',
     artist: 'The Beatles',
     album: 'Unknown',
@@ -649,17 +548,7 @@ export const musicsVarietyUsVarious: BaseMusic[] = [
     duration: 180,
     genre: 'Unknown',
   },
-  {
-    title: 'This Love',
-    artist: 'Maroon 5',
-    album: 'Unknown',
-    albumTrackId: 0,
-    coverUrl: '/musics_pictures/default.jpg',
-    releaseDate: '2000-01-01',
-    duration: 180,
-    genre: 'Unknown',
-  },
-  
+    
   {
     title: 'Boléro (Ravel)',
     artist: 'London Symphony Orchestra',

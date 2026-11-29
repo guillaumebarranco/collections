@@ -33,7 +33,7 @@
               Écouté le {{ album()!.lastListenedDate | date : "dd/MM/yyyy" }}
             </p>
             }
-            @if (canEditQuotes() || album()!.rating > 0 || album()!.favorite) {
+            @if (canEditQuotes() || album()!.rating > 0 || album()!.favorite || album()!.ratingComment) {
             <div class="album-note">
               @if (canEditQuotes() || album()!.favorite) {
               <button
@@ -67,6 +67,23 @@
                 <span class="track-save-error">Enregistrement impossible</span>
                 }
               </div>
+              }
+              @if (album()!.ratingComment) {
+              <p class="album-comment">{{ album()!.ratingComment }}</p>
+              }
+              @if (canEditQuotes()) {
+              <button
+                type="button"
+                class="album-comment-edit"
+                [disabled]="albumSaving()"
+                (click)="openAlbumComment()"
+              >
+                {{
+                  album()!.ratingComment
+                    ? "Modifier le commentaire"
+                    : "Ajouter un commentaire"
+                }}
+              </button>
               }
             </div>
             }
@@ -110,6 +127,23 @@
                 </div>
                 @if (music.quotes.length > 0) {
                 <app-entity-quotes [quotes]="music.quotes" />
+                }
+                @if (music.ratingComment) {
+                <p class="track-comment">{{ music.ratingComment }}</p>
+                }
+                @if (canEditQuotes()) {
+                <button
+                  type="button"
+                  class="track-quotes-edit"
+                  [disabled]="savingKey() === musicKey(music)"
+                  (click)="openTrackComment(music)"
+                >
+                  {{
+                    music.ratingComment
+                      ? "Modifier le commentaire"
+                      : "Ajouter un commentaire"
+                  }}
+                </button>
                 }
                 @if (canEditQuotes()) {
                 <button

@@ -24,6 +24,8 @@ export interface UserMusic extends MandatoryMusicData {
   favorite: boolean;
   /** Citations extraites du morceau. */
   quotes: EntityQuote[];
+  /** Commentaire personnel. Absent des fichiers tant qu'il n'a pas été saisi. */
+  ratingComment?: string;
 }
 
 export type UserMusics = UserMusic[];
@@ -41,6 +43,8 @@ export interface UserAlbum {
   toListen: boolean;
   /** Dernier « J'ai écouté cet album », au format YYYY-MM-DD. */
   lastListenedDate: string | null;
+  /** Commentaire personnel. Absent des fichiers tant qu'il n'a pas été saisi. */
+  ratingComment?: string;
 }
 
 export type UserAlbums = UserAlbum[];

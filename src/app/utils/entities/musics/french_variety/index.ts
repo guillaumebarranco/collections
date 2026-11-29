@@ -42,6 +42,17 @@ import { musicsPierreBachelet } from './musics_pierre_bachelet';
 import { musicsRachelAuPiano } from './musics_rachel_au_piano';
 import { musicsChristopheMae } from './musics_christophe_mae';
 import { musicsKyo } from './musics_kyo';
+import { musicsStromae } from './musics_stromae';
+import { musicsMichelBerger } from './musics_michel_berger';
+import { musicsFranceGall } from './musics_france_gall';
+import { musicsDaftPunk } from './musics_daft_punk';
+import { musicsAyaNakamura } from './musics_aya_nakamura';
+import { musicsVanessaParadis } from './musics_vanessa_paradis';
+import { musicsAlainBashung } from './musics_alain_bashung';
+import { musicsTelephone } from './musics_telephone';
+import { musicsPhoenix } from './musics_phoenix';
+import { musicsZazie } from './musics_zazie';
+import { musicsCalogero } from './musics_calogero';
 
 export const frenchVarietyMusics = [
   ...musicsBalavoine,
@@ -88,4 +99,15 @@ export const frenchVarietyMusics = [
   ...musicsRachelAuPiano,
   ...musicsChristopheMae,
   ...musicsKyo,
+  ...musicsStromae,
+  ...musicsMichelBerger,
+  ...musicsFranceGall,
+  ...musicsDaftPunk,
+  ...musicsAyaNakamura,
+  ...musicsVanessaParadis,
+  ...musicsAlainBashung,
+  ...musicsTelephone,
+  ...musicsPhoenix,
+  ...musicsZazie,
+  ...musicsCalogero,
 ];

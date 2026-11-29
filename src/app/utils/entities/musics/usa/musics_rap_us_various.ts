@@ -73,15 +73,7 @@ export const musicsRapUsVarious: BaseMusic[] = [
     coverUrl: '/musics_pictures/default.jpg',
     releaseDate: '2000-01-01',    duration: 180,
     genre: 'Unknown',  },
-  {
-    title: 'Stronger',
-    artist: 'Kanye West',
-    album: 'Unknown',
-    albumTrackId: 0,
-    coverUrl: '/musics_pictures/default.jpg',
-    releaseDate: '2000-01-01',    duration: 180,
-    genre: 'Unknown',  },
-  {
+    {
     title: 'Crank That (Soulja Boy)',
     artist: 'Soulja Boy',
     album: 'Unknown',
@@ -130,15 +122,7 @@ export const musicsRapUsVarious: BaseMusic[] = [
     coverUrl: '/musics_pictures/default.jpg',
     releaseDate: '2000-01-01',    duration: 180,
     genre: 'Unknown',  },
-  {
-    title: 'Super Bass',
-    artist: 'Nicki Minaj',
-    album: 'Pink Friday',
-    albumTrackId: 14,
-    coverUrl: '/musics_pictures/Nicki-Minaj-Pink-Friday.jpg',
-    releaseDate: '2000-01-01',    duration: 180,
-    genre: 'Rap/Hip-Hop',  },
-  {
+    {
     title: 'Barbie World (with Aqua) [From Barbie The Album]',
     artist: 'Nicki Minaj',
     album: 'Unknown',
@@ -146,12 +130,4 @@ export const musicsRapUsVarious: BaseMusic[] = [
     coverUrl: '/musics_pictures/default.jpg',
     releaseDate: '2000-01-01',    duration: 180,
     genre: 'Unknown',  },
-  {
-    title: 'Moment 4 Life',
-    artist: 'Nicki Minaj',
-    album: 'Unknown',
-    albumTrackId: 0,
-    coverUrl: '/musics_pictures/default.jpg',
-    releaseDate: '2000-01-01',    duration: 180,
-    genre: 'Unknown',  },
-];
+  ];

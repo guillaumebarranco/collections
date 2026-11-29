@@ -88,9 +88,15 @@
           type="button"
           class="makya-btn-small album-listened"
           [disabled]="listeningAlbumKey() === albumKey(album)"
+          [attr.aria-busy]="listeningAlbumKey() === albumKey(album)"
           (click)="onAlbumListened(album, $event)"
         >
+          @if (listeningAlbumKey() === albumKey(album)) {
+          <span class="album-listened__spinner" aria-hidden="true"></span>
+          Enregistrement…
+          } @else {
           J'ai écouté cet album
+          }
         </button>
         @if (listenAlbumErrorKey() === albumKey(album)) {
         <span class="album-rating-error">Enregistrement impossible</span>

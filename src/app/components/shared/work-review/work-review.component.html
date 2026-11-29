@@ -1,0 +1,8 @@
+@if (showRating() && rating() > 0) {
+<app-rating-stars [rating]="rating()" [label]="'Note de ' + title()" />
+}
+@if (hasRemarks()) {
+<button type="button" class="work-review__open" (click)="openRemarks()">
+  {{ remarksLabel() }}
+</button>
+}

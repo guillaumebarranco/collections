@@ -45,6 +45,16 @@
     @if (music().quotes.length > 0 && !isBaseEntityView) {
     <app-entity-quotes [quotes]="music().quotes" />
     }
+    @if (music().ratingComment && !isBaseEntityView) {
+    <p class="music-comment">{{ music().ratingComment }}</p>
+    }
+    @if (canEditQuotes()) {
+    <button type="button" class="music-quotes-edit" (click)="openCommentEditor()">
+      {{
+        music().ratingComment ? "Modifier le commentaire" : "Ajouter un commentaire"
+      }}
+    </button>
+    }
     @if (canEditQuotes()) {
     <button type="button" class="music-quotes-edit" (click)="openQuotesEditor()">
       {{

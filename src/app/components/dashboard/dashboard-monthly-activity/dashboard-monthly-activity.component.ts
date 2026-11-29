@@ -14,6 +14,7 @@ import {
   ViewToggleComponent,
   type ViewToggleOption,
 } from '../../shared/view-toggle/view-toggle.component';
+import { WorkReviewComponent } from '../../shared/work-review/work-review.component';
 import {
   computeActivityInRange,
   computeActivityDurationInRange,
@@ -48,7 +49,7 @@ export const ACTIVITY_ENTITY_TAGS = {
 @Component({
   selector: 'app-dashboard-monthly-activity',
   standalone: true,
-  imports: [CommonModule, ViewToggleComponent],
+  imports: [CommonModule, ViewToggleComponent, WorkReviewComponent],
   templateUrl: './dashboard-monthly-activity.component.html',
   styleUrls: ['./dashboard-monthly-activity.component.scss'],
 })

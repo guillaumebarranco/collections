@@ -1,0 +1,21 @@
+<h2 mat-dialog-title>Commentaire — {{ data.title }}</h2>
+<div mat-dialog-content>
+  @if (data.subtitle) {
+  <p class="entity-comment-subtitle">{{ data.subtitle }}</p>
+  }
+  <textarea
+    rows="6"
+    [value]="comment()"
+    (input)="onInput($event)"
+    placeholder="Votre commentaire (optionnel)"
+    aria-label="Commentaire"
+  ></textarea>
+</div>
+<div mat-dialog-actions>
+  <button type="button" class="entity-comment-cancel" (click)="close()">
+    Annuler
+  </button>
+  <button type="button" class="entity-comment-save" (click)="save()">
+    Enregistrer
+  </button>
+</div>

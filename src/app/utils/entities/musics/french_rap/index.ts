@@ -33,6 +33,12 @@ import { musicsMedine } from './musics_medine';
 import { musicsGaelFaye } from './musics_gael_faye';
 import { musics1995 } from './musics_1995';
 import { musicsLomepal } from './musics_lomepal';
+import { musics113 } from './musics_113';
+import { musicsOxmoPuccino } from './musics_oxmo_puccino';
+import { musicsGims } from './musics_gims';
+import { musicsPnl } from './musics_pnl';
+import { musicsDamso } from './musics_damso';
+import { musicsNinho } from './musics_ninho';
 
 export const frenchRapMusics = [
   ...musicsOrelsan,
@@ -70,4 +76,10 @@ export const frenchRapMusics = [
   ...musicsGaelFaye,
   ...musics1995,
   ...musicsLomepal,
+  ...musics113,
+  ...musicsOxmoPuccino,
+  ...musicsGims,
+  ...musicsPnl,
+  ...musicsDamso,
+  ...musicsNinho,
 ];

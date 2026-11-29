@@ -38,10 +38,14 @@ type AlbumRecord = {
   favorite: boolean;
   toListen: boolean;
   lastListenedDate: string | null;
+  ratingComment: string;
 };
 
 type MusicUpdatePayload = Partial<
-  Pick<UserMusic, 'rating' | 'timesListened' | 'byHeart' | 'favorite' | 'quotes'>
+  Pick<
+    UserMusic,
+    'rating' | 'timesListened' | 'byHeart' | 'favorite' | 'quotes' | 'ratingComment'
+  >
 > &
   Pick<UserMusic, 'title' | 'artist'>;
 
@@ -218,6 +222,19 @@ function replaceField(
   return next;
 }
 
+function upsertStringField(objectText: string, key: string, value: string) {
+  const regex = new RegExp(
+    `(${key}\\s*:\\s*)(['"])((?:\\\\.|(?!\\2).)*)\\2`
+  );
+  if (!regex.test(objectText)) {
+    return objectText.replace(
+      /\n(\s*)\}\s*$/,
+      `\n$1  ${key}: "${escapeString(value)}",\n$1}`
+    );
+  }
+  return replaceField(objectText, key, value);
+}
+
 function parseUserMusicsFromFile(content: string): UserMusic[] {
   const exportIndex = content.indexOf('export const');
   if (exportIndex === -1) {
@@ -258,6 +275,7 @@ function parseUserMusicsFromFile(content: string): UserMusic[] {
             byHeart: parseBooleanField(objectText, 'byHeart') ?? false,
             favorite: parseBooleanField(objectText, 'favorite') ?? false,
             quotes: parseQuotesField(objectText),
+            ratingComment: parseStringField(objectText, 'ratingComment') ?? '',
           } as UserMusic);
         }
       }
@@ -419,6 +437,7 @@ function parseAlbumNotesFromFile(content: string) {
               objectText,
               'lastListenedDate'
             ),
+            ratingComment: parseStringField(objectText, 'ratingComment') ?? '',
           });
         }
       }
@@ -441,7 +460,9 @@ function formatAlbumObject(album: AlbumRecord): string {
     album.album
   )}",\n    rating: ${album.rating},\n    favorite: ${
     album.favorite
-  },\n    toListen: ${album.toListen},\n    lastListenedDate: ${date},\n  },`;
+  },\n    toListen: ${album.toListen},\n    lastListenedDate: ${date},\n    ratingComment: "${escapeString(
+    album.ratingComment || ''
+  )}",\n  },`;
 }
 
 function writeAlbums(userId: string, albums: AlbumRecord[]) {
@@ -490,6 +511,7 @@ function migrateUserAlbums(userId: string) {
         favorite: false,
         toListen: true,
         lastListenedDate: null,
+        ratingComment: '',
       });
     }
   }
@@ -552,6 +574,7 @@ function addAlbumsToListen(
       favorite: false,
       toListen: true,
       lastListenedDate: null,
+      ratingComment: '',
     };
     existing.push(created);
     byKey.set(key, created);
@@ -572,7 +595,8 @@ function removeAlbumToListen(userId: string, artist: string, album: string) {
   if (
     current.rating === 0 &&
     !current.favorite &&
-    !current.lastListenedDate
+    !current.lastListenedDate &&
+    !current.ratingComment
   ) {
     existing.splice(index, 1);
   } else {
@@ -589,6 +613,7 @@ function saveAlbumNote(
     rating?: number;
     favorite?: boolean;
     markListened?: boolean;
+    ratingComment?: string;
   }
 ) {
   const existing: AlbumRecord[] = readAlbums(userId);
@@ -604,12 +629,16 @@ function saveAlbumNote(
           favorite: false,
           toListen: false,
           lastListenedDate: null as string | null,
+          ratingComment: '',
         }
       : existing[index];
   const next = {
     ...current,
     ...(patch.rating !== undefined ? { rating: patch.rating } : {}),
     ...(patch.favorite !== undefined ? { favorite: patch.favorite } : {}),
+    ...(patch.ratingComment !== undefined
+      ? { ratingComment: patch.ratingComment }
+      : {}),
   };
   if (patch.markListened) {
     next.toListen = false;
@@ -687,6 +716,13 @@ function updateMusicInFile(content: string, payload: MusicUpdatePayload) {
           updated = replaceField(updated, 'timesListened', payload.timesListened);
           updated = replaceField(updated, 'byHeart', payload.byHeart);
           updated = replaceField(updated, 'favorite', payload.favorite);
+          if (payload.ratingComment !== undefined) {
+            updated = upsertStringField(
+              updated,
+              'ratingComment',
+              payload.ratingComment
+            );
+          }
           if (Array.isArray(payload.quotes)) {
             updated = upsertQuotesField(updated, normalizeQuotes(payload.quotes));
           }

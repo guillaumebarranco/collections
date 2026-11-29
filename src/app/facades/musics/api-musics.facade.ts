@@ -102,6 +102,7 @@ export async function saveAlbumNote(payload: {
   favorite?: boolean;
   /** Passe l'album en écouté et enregistre la date du jour. */
   markListened?: boolean;
+  ratingComment?: string;
 }): Promise<boolean> {
   try {
     const response = await fetch(`${getApiBaseUrl()}/musics/album-note`, {
@@ -123,6 +124,7 @@ export async function saveMusicDetails(payload: {
   byHeart?: boolean;
   rating?: number;
   favorite?: boolean;
+  ratingComment?: string;
 }): Promise<boolean> {
   try {
     const response = await fetch(`${getApiBaseUrl()}/musics`, {

@@ -250,6 +250,8 @@ router.get('/:userId/feed', (req: any, res: any) => {
           director: m.director,
           date: m.lastViewedDate,
           rating: m.rating,
+          ratingComment: m.ratingComment || '',
+          quotes: m.quotes || [],
         }));
 
       const books: FeedItemBook[] = loadUserBooks(followedUserId)
@@ -265,6 +267,8 @@ router.get('/:userId/feed', (req: any, res: any) => {
           author: b.author,
           date: b.lastReadDate || b.firstReadDate,
           rating: b.rating,
+          ratingComment: b.ratingComment || '',
+          quotes: b.quotes || [],
         }));
 
       const allSeries = loadUserSeries(followedUserId);
@@ -288,6 +292,8 @@ router.get('/:userId/feed', (req: any, res: any) => {
             date: row._maxViewedDate,
             rating,
             seasonNumber,
+            ratingComment: row.ratingComment || '',
+            quotes: row.quotes || [],
           };
         });
 
@@ -304,6 +310,8 @@ router.get('/:userId/feed', (req: any, res: any) => {
           editor: item.game.editor,
           date: item.date,
           rating: item.game.rating,
+          ratingComment: item.game.ratingComment || '',
+          quotes: [],
         }));
 
       const albums: FeedItemAlbum[] = loadUserAlbums(followedUserId)
@@ -319,6 +327,8 @@ router.get('/:userId/feed', (req: any, res: any) => {
           artist: album.artist,
           date: album.lastListenedDate || '',
           rating: album.rating,
+          ratingComment: album.ratingComment || '',
+          quotes: [],
         }));
 
       return {

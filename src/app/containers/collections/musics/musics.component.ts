@@ -259,6 +259,7 @@ export class MusicsComponent implements OnInit {
         rating: note?.rating ?? 0,
         favorite: note?.favorite === true,
         lastListenedDate: note?.lastListenedDate ?? null,
+        ratingComment: note?.ratingComment ?? '',
       });
     });
 
@@ -625,26 +626,31 @@ export class MusicsComponent implements OnInit {
     );
     const dialogRef = this.dialog.open<
       MoveEntityReviewModalComponent,
-      { entityTitle: string; hideComment: boolean; initialRating?: number },
+      {
+        entityTitle: string;
+        initialRating?: number;
+        initialRatingComment?: string;
+      },
       MoveEntityReviewModalResult | undefined
     >(MoveEntityReviewModalComponent, {
       data: {
         entityTitle: `${album.artist} — ${album.name}`,
-        hideComment: true,
         initialRating: note?.rating ?? 0,
+        initialRatingComment: note?.ratingComment ?? '',
       },
       width: 'auto',
       maxWidth: '95vw',
     });
     dialogRef.afterClosed().subscribe((result) => {
       if (result === undefined) return;
-      void this.markAlbumAsListened(album, result.rating);
+      void this.markAlbumAsListened(album, result.rating, result.ratingComment);
     });
   }
 
   private async markAlbumAsListened(
     album: { name: string; artist: string },
-    rating: number
+    rating: number,
+    ratingComment: string
   ): Promise<void> {
     const key = this.albumKey(album);
     this.listeningAlbumKey.set(key);
@@ -700,6 +706,7 @@ export class MusicsComponent implements OnInit {
       artist: album.artist,
       album: album.name,
       ...(rating > 0 ? { rating } : {}),
+      ratingComment,
       markListened: true,
     });
     this.listeningAlbumKey.set(null);
@@ -814,6 +821,7 @@ export class MusicsComponent implements OnInit {
       rating: note?.rating ?? 0,
       favorite: note?.favorite === true,
       lastListenedDate: note?.lastListenedDate ?? null,
+      ratingComment: note?.ratingComment ?? '',
     });
   }
 
@@ -902,6 +910,7 @@ export class MusicsComponent implements OnInit {
       rating: note?.rating ?? 0,
       favorite: note?.favorite === true,
       lastListenedDate: note?.lastListenedDate ?? null,
+      ratingComment: note?.ratingComment ?? '',
     });
   }
 
@@ -972,6 +981,9 @@ export class MusicsComponent implements OnInit {
             ...(update.rating !== undefined ? { rating: update.rating } : {}),
             ...(update.favorite !== undefined
               ? { favorite: update.favorite }
+              : {}),
+            ...(update.ratingComment !== undefined
+              ? { ratingComment: update.ratingComment }
               : {}),
           }
         : music;
@@ -1105,6 +1117,7 @@ export class MusicsComponent implements OnInit {
               favorite: update.favorite ?? false,
               toListen: false,
               lastListenedDate: null,
+              ratingComment: update.ratingComment ?? '',
             }
           : {
               ...notes[index],
@@ -1113,6 +1126,9 @@ export class MusicsComponent implements OnInit {
                 : {}),
               ...(update.favorite !== undefined
                 ? { favorite: update.favorite }
+                : {}),
+              ...(update.ratingComment !== undefined
+                ? { ratingComment: update.ratingComment }
                 : {}),
             };
       if (index === -1) {
@@ -1133,6 +1149,9 @@ export class MusicsComponent implements OnInit {
         ...(update.rating !== undefined ? { rating: update.rating } : {}),
         ...(update.favorite !== undefined
           ? { favorite: update.favorite }
+          : {}),
+        ...(update.ratingComment !== undefined
+          ? { ratingComment: update.ratingComment }
           : {}),
       });
     }

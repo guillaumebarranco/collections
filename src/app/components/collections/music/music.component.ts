@@ -16,6 +16,10 @@ import {
   MusicQuotesModalComponent,
   MusicQuotesModalResult,
 } from '../../modals/music-quotes-modal/music-quotes-modal.component';
+import {
+  EntityCommentModalComponent,
+  EntityCommentModalResult,
+} from '../../modals/entity-comment-modal/entity-comment-modal.component';
 
 @Component({
   selector: 'app-music',
@@ -97,7 +101,10 @@ export class MusicComponent {
   }
 
   private persistMusic(
-    patch: Pick<MusicDetailsUpdate, 'timesListened' | 'byHeart' | 'rating' | 'favorite'>,
+    patch: Pick<
+      MusicDetailsUpdate,
+      'timesListened' | 'byHeart' | 'rating' | 'favorite' | 'ratingComment'
+    >,
     revert: () => void
   ): Promise<void> {
     const music = this.music();
@@ -139,6 +146,31 @@ export class MusicComponent {
       () => undefined
     );
     return run;
+  }
+
+  openCommentEditor(): void {
+    const music = this.music();
+    if (!this.canEditQuotes() || this.isSaving()) {
+      return;
+    }
+    const dialogRef = this.dialog.open<
+      EntityCommentModalComponent,
+      { title: string; subtitle?: string; comment: string },
+      EntityCommentModalResult | undefined
+    >(EntityCommentModalComponent, {
+      data: {
+        title: music.title,
+        subtitle: music.artist,
+        comment: music.ratingComment ?? '',
+      },
+      width: 'min(560px, 95vw)',
+    });
+    dialogRef.afterClosed().subscribe((result) => {
+      if (!result || result.comment === (music.ratingComment ?? '')) {
+        return;
+      }
+      void this.persistMusic({ ratingComment: result.comment }, () => undefined);
+    });
   }
 
   openQuotesEditor(): void {

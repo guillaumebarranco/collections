@@ -1,18 +1,25 @@
-export interface FeedItemMovie {
+import type { EntityQuote } from './entity-quote.model';
+
+export interface FeedItemRemarks {
+  ratingComment?: string;
+  quotes?: EntityQuote[];
+}
+
+export interface FeedItemMovie extends FeedItemRemarks {
   title: string;
   director: string;
   date: string;
   rating?: number;
 }
 
-export interface FeedItemBook {
+export interface FeedItemBook extends FeedItemRemarks {
   title: string;
   author: string;
   date: string;
   rating?: number;
 }
 
-export interface FeedItemSerie {
+export interface FeedItemSerie extends FeedItemRemarks {
   title: string;
   director: string;
   date: string;
@@ -21,14 +28,14 @@ export interface FeedItemSerie {
   seasonNumber?: number;
 }
 
-export interface FeedItemAlbum {
+export interface FeedItemAlbum extends FeedItemRemarks {
   title: string;
   artist: string;
   date: string;
   rating?: number;
 }
 
-export interface FeedItemGame {
+export interface FeedItemGame extends FeedItemRemarks {
   title: string;
   editor: string;
   date: string;

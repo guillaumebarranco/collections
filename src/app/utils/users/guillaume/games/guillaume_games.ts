@@ -85,7 +85,7 @@ export const guillaumeGames: UserGames = [
         platinedGame: false,
         additionnalEstimatedTime: 0,
         sessionStartDate: '',
-        sessionEndDate: '2026-11-16',
+        sessionEndDate: '',
         currentlyPlaying: false,
       },
       {
@@ -94,7 +94,7 @@ export const guillaumeGames: UserGames = [
         platinedGame: false,
         additionnalEstimatedTime: 0,
         sessionStartDate: '',
-        sessionEndDate: '2026-11-16',
+        sessionEndDate: '',
         currentlyPlaying: false,
       },
       {
@@ -103,7 +103,7 @@ export const guillaumeGames: UserGames = [
         platinedGame: false,
         additionnalEstimatedTime: 0,
         sessionStartDate: '',
-        sessionEndDate: '2026-11-16',
+        sessionEndDate: '',
         currentlyPlaying: false,
       },
       {
@@ -112,7 +112,7 @@ export const guillaumeGames: UserGames = [
         platinedGame: false,
         additionnalEstimatedTime: 0,
         sessionStartDate: '',
-        sessionEndDate: '2026-11-16',
+        sessionEndDate: '',
         currentlyPlaying: false,
       },
       {

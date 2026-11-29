@@ -25,6 +25,7 @@
           ><span class="tag__icon" aria-hidden="true">{{ entityTag.book.icon }}</span
           >{{ entityTag.book.label }}</span
         > {{ book.line }}
+        <app-work-review [rating]="book.rating" [ratingComment]="book.ratingComment" [quotes]="book.quotes" [title]="book.line" />
         @if (book.readBadge === 'first') {
         <span class="tag tag--first-read">Première lecture</span>
         } @else {
@@ -40,6 +41,7 @@
           ><span class="tag__icon" aria-hidden="true">{{ entityTag.manga.icon }}</span
           >{{ entityTag.manga.label }}</span
         > {{ manga.line }}
+        <app-work-review [rating]="manga.rating" [ratingComment]="manga.ratingComment" [quotes]="manga.quotes" [title]="manga.line" />
         @if (manga.showScanBadge) {
         <span class="tag tag--manga-scan">Suivi scans mangas</span>
         }
@@ -49,13 +51,14 @@
         <span class="tag tag--manga-stopped">Manga stoppé</span>
         }
       </li>
-      } @for (line of s.comics; track line) {
+      } @for (comic of s.comics; track comic.line) {
       <li>
         <span class="tag"
           ><span class="tag__icon" aria-hidden="true">{{ entityTag.comic.icon }}</span
           >{{ entityTag.comic.label }}</span
         >
-        {{ line }}
+        {{ comic.line }}
+        <app-work-review [rating]="comic.rating" [ratingComment]="comic.ratingComment" [quotes]="comic.quotes" [title]="comic.line" />
       </li>
       } @for (bd of s.bds; track bd.line) {
       <li>
@@ -63,6 +66,7 @@
           ><span class="tag__icon" aria-hidden="true">{{ entityTag.bd.icon }}</span
           >{{ entityTag.bd.label }}</span
         > {{ bd.line }}
+        <app-work-review [rating]="bd.rating" [ratingComment]="bd.ratingComment" [quotes]="bd.quotes" [title]="bd.line" />
         @if (bd.showApproximateDateBadge) {
         <span class="tag tag--approximate-date">Date approximative</span>
         }
@@ -73,6 +77,7 @@
           ><span class="tag__icon" aria-hidden="true">{{ entityTag.manwha.icon }}</span
           >{{ entityTag.manwha.label }}</span
         > {{ manwha.line }}
+        <app-work-review [rating]="manwha.rating" [ratingComment]="manwha.ratingComment" [quotes]="manwha.quotes" [title]="manwha.line" />
         @if (manwha.showScanBadge) {
         <span class="tag tag--manwha-scan">Suivi scans manwhas</span>
         }
@@ -88,6 +93,7 @@
           ><span class="tag__icon" aria-hidden="true">{{ entityTag.movie.icon }}</span
           >{{ entityTag.movie.label }}</span
         > {{ movie.line }}
+        <app-work-review [rating]="movie.rating" [ratingComment]="movie.ratingComment" [quotes]="movie.quotes" [title]="movie.line" />
         @if (movie.viewBadge === 'first') {
         <span class="tag tag--first-view">Premier visionnage</span>
         } @else {
@@ -106,6 +112,7 @@
           ><span class="tag__icon" aria-hidden="true">{{ entityTag.series.icon }}</span
           >{{ entityTag.series.label }}</span
         > {{ serie.line }}
+        <app-work-review [rating]="serie.rating" [ratingComment]="serie.ratingComment" [quotes]="serie.quotes" [title]="serie.line" />
         @if (serie.viewBadge === 'first') {
         <span class="tag tag--first-view">Premier visionnage</span>
         } @else {
@@ -118,6 +125,7 @@
           ><span class="tag__icon" aria-hidden="true">{{ entityTag.animes.icon }}</span
           >{{ entityTag.animes.label }}</span
         > {{ anime.line }}
+        <app-work-review [rating]="anime.rating" [ratingComment]="anime.ratingComment" [quotes]="anime.quotes" [title]="anime.line" />
         @if (anime.viewBadge === 'first') {
         <span class="tag tag--first-view">Premier visionnage</span>
         } @else {
@@ -130,7 +138,10 @@
           ><span class="tag__icon" aria-hidden="true">{{ entityTag.game.icon }}</span
           >{{ entityTag.game.label }}</span
         > {{ game.line }}
-        @if (game.showGameSessionBadge) {
+        <app-work-review [rating]="game.rating" [ratingComment]="game.ratingComment" [quotes]="game.quotes" [title]="game.line" />
+        @if (game.longTermGameSession) {
+        <span class="tag tag--game-session">Session de jeu vidéo (long terme)</span>
+        } @else if (game.showGameSessionBadge) {
         <span class="tag tag--game-session">Session de jeu vidéo</span>
         }
       </li>
@@ -141,6 +152,7 @@
           >{{ entityTag.album.label }}</span
         >
         {{ album.line }}
+        <app-work-review [rating]="album.rating" [ratingComment]="album.ratingComment" [quotes]="album.quotes" [title]="album.line" />
       </li>
       }
     </ul>
@@ -190,6 +202,7 @@
           ><span class="tag__icon" aria-hidden="true">{{ entityTag.book.icon }}</span
           >{{ entityTag.book.label }}</span
         > {{ book.line }}
+        <app-work-review [rating]="book.rating" [ratingComment]="book.ratingComment" [quotes]="book.quotes" [title]="book.line" />
           @if (book.readBadge === 'first') {
           <span class="tag tag--first-read">Première lecture</span>
           } @else {
@@ -205,6 +218,7 @@
           ><span class="tag__icon" aria-hidden="true">{{ entityTag.manga.icon }}</span
           >{{ entityTag.manga.label }}</span
         > {{ manga.line }}
+        <app-work-review [rating]="manga.rating" [ratingComment]="manga.ratingComment" [quotes]="manga.quotes" [title]="manga.line" />
           @if (manga.showScanBadge) {
           <span class="tag tag--manga-scan">Suivi scans mangas</span>
           }
@@ -214,13 +228,14 @@
           <span class="tag tag--manga-stopped">Manga stoppé</span>
           }
         </li>
-        } @for (line of row.samples.comics; track line) {
+        } @for (comic of row.samples.comics; track comic.line) {
         <li>
         <span class="tag"
           ><span class="tag__icon" aria-hidden="true">{{ entityTag.comic.icon }}</span
           >{{ entityTag.comic.label }}</span
         >
-        {{ line }}
+        {{ comic.line }}
+        <app-work-review [rating]="comic.rating" [ratingComment]="comic.ratingComment" [quotes]="comic.quotes" [title]="comic.line" />
       </li>
         } @for (bd of row.samples.bds; track bd.line) {
         <li>
@@ -228,6 +243,7 @@
           ><span class="tag__icon" aria-hidden="true">{{ entityTag.bd.icon }}</span
           >{{ entityTag.bd.label }}</span
         > {{ bd.line }}
+        <app-work-review [rating]="bd.rating" [ratingComment]="bd.ratingComment" [quotes]="bd.quotes" [title]="bd.line" />
           @if (bd.showApproximateDateBadge) {
           <span class="tag tag--approximate-date">Date approximative</span>
           }
@@ -238,6 +254,7 @@
           ><span class="tag__icon" aria-hidden="true">{{ entityTag.manwha.icon }}</span
           >{{ entityTag.manwha.label }}</span
         > {{ manwha.line }}
+        <app-work-review [rating]="manwha.rating" [ratingComment]="manwha.ratingComment" [quotes]="manwha.quotes" [title]="manwha.line" />
           @if (manwha.showScanBadge) {
           <span class="tag tag--manwha-scan">Suivi scans manwhas</span>
           }
@@ -253,6 +270,7 @@
           ><span class="tag__icon" aria-hidden="true">{{ entityTag.movie.icon }}</span
           >{{ entityTag.movie.label }}</span
         > {{ movie.line }}
+        <app-work-review [rating]="movie.rating" [ratingComment]="movie.ratingComment" [quotes]="movie.quotes" [title]="movie.line" />
           @if (movie.viewBadge === 'first') {
           <span class="tag tag--first-view">Premier visionnage</span>
           } @else {
@@ -271,6 +289,7 @@
           ><span class="tag__icon" aria-hidden="true">{{ entityTag.series.icon }}</span
           >{{ entityTag.series.label }}</span
         > {{ serie.line }}
+        <app-work-review [rating]="serie.rating" [ratingComment]="serie.ratingComment" [quotes]="serie.quotes" [title]="serie.line" />
           @if (serie.viewBadge === 'first') {
           <span class="tag tag--first-view">Premier visionnage</span>
           } @else {
@@ -283,6 +302,7 @@
           ><span class="tag__icon" aria-hidden="true">{{ entityTag.animes.icon }}</span
           >{{ entityTag.animes.label }}</span
         > {{ anime.line }}
+        <app-work-review [rating]="anime.rating" [ratingComment]="anime.ratingComment" [quotes]="anime.quotes" [title]="anime.line" />
           @if (anime.viewBadge === 'first') {
           <span class="tag tag--first-view">Premier visionnage</span>
           } @else {
@@ -295,7 +315,10 @@
           ><span class="tag__icon" aria-hidden="true">{{ entityTag.game.icon }}</span
           >{{ entityTag.game.label }}</span
         > {{ game.line }}
-          @if (game.showGameSessionBadge) {
+        <app-work-review [rating]="game.rating" [ratingComment]="game.ratingComment" [quotes]="game.quotes" [title]="game.line" />
+          @if (game.longTermGameSession) {
+          <span class="tag tag--game-session">Session de jeu vidéo (long terme)</span>
+          } @else if (game.showGameSessionBadge) {
           <span class="tag tag--game-session">Session de jeu vidéo</span>
           }
         </li>
@@ -306,6 +329,7 @@
           >{{ entityTag.album.label }}</span
         >
         {{ album.line }}
+        <app-work-review [rating]="album.rating" [ratingComment]="album.ratingComment" [quotes]="album.quotes" [title]="album.line" />
         </li>
         }
       </ul>

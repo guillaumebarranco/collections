@@ -622,6 +622,7 @@ function mergeMusics(userMusics: any[]): any[] {
       duration: base?.duration || 0,
       genre: base?.genre || '',
       quotes: music.quotes ?? [],
+      ratingComment: music.ratingComment ?? '',
     };
   });
 }
