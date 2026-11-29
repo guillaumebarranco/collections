@@ -2,8 +2,8 @@ import { UserAlbum } from '../../../../models/music-model';
 
 export const guillaumeAlbums: UserAlbum[] = [
   {
-    artist: 'Bigflo & Oli',
-    album: 'Le Trac',
+    artist: "Bigflo & Oli",
+    album: "Le Trac",
     rating: 4,
     favorite: true,
     toListen: false,
@@ -11,8 +11,8 @@ export const guillaumeAlbums: UserAlbum[] = [
   },
 
   {
-    artist: 'Bigflo & Oli',
-    album: 'La Vraie Vie',
+    artist: "Bigflo & Oli",
+    album: "La Vraie Vie",
     rating: 4,
     favorite: true,
     toListen: false,
@@ -20,8 +20,8 @@ export const guillaumeAlbums: UserAlbum[] = [
   },
 
   {
-    artist: 'Bigflo & Oli',
-    album: 'La Vie de rêve',
+    artist: "Bigflo & Oli",
+    album: "La Vie de rêve",
     rating: 4,
     favorite: true,
     toListen: false,
@@ -29,8 +29,8 @@ export const guillaumeAlbums: UserAlbum[] = [
   },
 
   {
-    artist: 'Bigflo & Oli',
-    album: 'La Cour des grands',
+    artist: "Bigflo & Oli",
+    album: "La Cour des grands",
     rating: 4,
     favorite: true,
     toListen: false,
@@ -38,7 +38,7 @@ export const guillaumeAlbums: UserAlbum[] = [
   },
 
   {
-    artist: 'Bigflo & Oli',
+    artist: "Bigflo & Oli",
     album: "Les autres c'est nous",
     rating: 4,
     favorite: true,
@@ -47,8 +47,8 @@ export const guillaumeAlbums: UserAlbum[] = [
   },
 
   {
-    artist: 'Bénabar',
-    album: 'Reprise des négociations',
+    artist: "Bénabar",
+    album: "Reprise des négociations",
     rating: 3.5,
     favorite: true,
     toListen: false,
@@ -56,8 +56,8 @@ export const guillaumeAlbums: UserAlbum[] = [
   },
 
   {
-    artist: 'Casseurs Flowters',
-    album: 'Orelsan et Gringe sont les Casseurs Flowters',
+    artist: "Casseurs Flowters",
+    album: "Orelsan et Gringe sont les Casseurs Flowters",
     rating: 5,
     favorite: true,
     toListen: false,
@@ -65,7 +65,7 @@ export const guillaumeAlbums: UserAlbum[] = [
   },
 
   {
-    artist: 'Casseurs Flowters',
+    artist: "Casseurs Flowters",
     album: "Comment c'est loin",
     rating: 4,
     favorite: true,
@@ -74,8 +74,8 @@ export const guillaumeAlbums: UserAlbum[] = [
   },
 
   {
-    artist: 'Disiz',
-    album: 'Extra-Lucide',
+    artist: "Disiz",
+    album: "Extra-Lucide",
     rating: 5,
     favorite: true,
     toListen: false,
@@ -83,8 +83,8 @@ export const guillaumeAlbums: UserAlbum[] = [
   },
 
   {
-    artist: 'Disiz',
-    album: 'Lucide',
+    artist: "Disiz",
+    album: "Lucide",
     rating: 4.5,
     favorite: true,
     toListen: false,
@@ -92,8 +92,8 @@ export const guillaumeAlbums: UserAlbum[] = [
   },
 
   {
-    artist: 'Disiz',
-    album: 'Transe-Lucide',
+    artist: "Disiz",
+    album: "Transe-Lucide",
     rating: 4,
     favorite: true,
     toListen: false,
@@ -101,8 +101,8 @@ export const guillaumeAlbums: UserAlbum[] = [
   },
 
   {
-    artist: 'Disiz',
-    album: 'Rap Machine',
+    artist: "Disiz",
+    album: "Rap Machine",
     rating: 4.5,
     favorite: true,
     toListen: false,
@@ -110,8 +110,8 @@ export const guillaumeAlbums: UserAlbum[] = [
   },
 
   {
-    artist: 'Disiz La Peste',
-    album: 'Le Poisson Rouge',
+    artist: "Disiz La Peste",
+    album: "Le Poisson Rouge",
     rating: 3.5,
     favorite: false,
     toListen: false,
@@ -119,8 +119,8 @@ export const guillaumeAlbums: UserAlbum[] = [
   },
 
   {
-    artist: 'Disiz La Peste',
-    album: 'Jeu de Société',
+    artist: "Disiz La Peste",
+    album: "Jeu de Société",
     rating: 3.5,
     favorite: false,
     toListen: false,
@@ -128,7 +128,7 @@ export const guillaumeAlbums: UserAlbum[] = [
   },
 
   {
-    artist: 'Disiz La Peste',
+    artist: "Disiz La Peste",
     album: "Les Histoires Extraordinaires d'un Jeune de Banlieue",
     rating: 4.5,
     favorite: true,
@@ -137,8 +137,8 @@ export const guillaumeAlbums: UserAlbum[] = [
   },
 
   {
-    artist: 'Disiz La Peste',
-    album: 'Disiz the End',
+    artist: "Disiz La Peste",
+    album: "Disiz the End",
     rating: 4.5,
     favorite: true,
     toListen: false,
@@ -146,8 +146,8 @@ export const guillaumeAlbums: UserAlbum[] = [
   },
 
   {
-    artist: 'Disiz Peter Punk',
-    album: 'Dans le Ventre du Crocodile',
+    artist: "Disiz Peter Punk",
+    album: "Dans le Ventre du Crocodile",
     rating: 3,
     favorite: false,
     toListen: false,
@@ -155,7 +155,7 @@ export const guillaumeAlbums: UserAlbum[] = [
   },
 
   {
-    artist: 'IAM',
+    artist: "IAM",
     album: "L'École du micro d'argent",
     rating: 4,
     favorite: true,
@@ -164,8 +164,8 @@ export const guillaumeAlbums: UserAlbum[] = [
   },
 
   {
-    artist: 'Hippocampe Fou',
-    album: 'Présent',
+    artist: "Hippocampe Fou",
+    album: "Présent",
     rating: 4.5,
     favorite: true,
     toListen: false,
@@ -173,8 +173,8 @@ export const guillaumeAlbums: UserAlbum[] = [
   },
 
   {
-    artist: 'Eminem',
-    album: 'Revival',
+    artist: "Eminem",
+    album: "Revival",
     rating: 4,
     favorite: true,
     toListen: false,
@@ -182,8 +182,8 @@ export const guillaumeAlbums: UserAlbum[] = [
   },
 
   {
-    artist: 'Kamini',
-    album: 'Psychostar World',
+    artist: "Kamini",
+    album: "Psychostar World",
     rating: 4,
     favorite: true,
     toListen: false,
@@ -191,8 +191,8 @@ export const guillaumeAlbums: UserAlbum[] = [
   },
 
   {
-    artist: 'Kik',
-    album: 'Puzzle',
+    artist: "Kik",
+    album: "Puzzle",
     rating: 3.5,
     favorite: true,
     toListen: false,
@@ -200,8 +200,8 @@ export const guillaumeAlbums: UserAlbum[] = [
   },
 
   {
-    artist: 'Nekfeu',
-    album: 'Feu',
+    artist: "Nekfeu",
+    album: "Feu",
     rating: 4.5,
     favorite: true,
     toListen: false,
@@ -209,8 +209,8 @@ export const guillaumeAlbums: UserAlbum[] = [
   },
 
   {
-    artist: 'Nekfeu',
-    album: 'Cyborg',
+    artist: "Nekfeu",
+    album: "Cyborg",
     rating: 4,
     favorite: true,
     toListen: false,
@@ -218,7 +218,7 @@ export const guillaumeAlbums: UserAlbum[] = [
   },
 
   {
-    artist: 'Oré',
+    artist: "Oré",
     album: "L'EP d'Oré",
     rating: 3.5,
     favorite: true,
@@ -227,7 +227,7 @@ export const guillaumeAlbums: UserAlbum[] = [
   },
 
   {
-    artist: 'Orelsan',
+    artist: "Orelsan",
     album: "Perdu d'avance",
     rating: 4.5,
     favorite: true,
@@ -236,8 +236,8 @@ export const guillaumeAlbums: UserAlbum[] = [
   },
 
   {
-    artist: 'Orelsan',
-    album: 'Le Chant des sirènes',
+    artist: "Orelsan",
+    album: "Le Chant des sirènes",
     rating: 4,
     favorite: true,
     toListen: false,
@@ -245,8 +245,8 @@ export const guillaumeAlbums: UserAlbum[] = [
   },
 
   {
-    artist: 'Orelsan',
-    album: 'La fête est finie',
+    artist: "Orelsan",
+    album: "La fête est finie",
     rating: 4,
     favorite: true,
     toListen: false,
@@ -254,8 +254,8 @@ export const guillaumeAlbums: UserAlbum[] = [
   },
 
   {
-    artist: 'Orelsan',
-    album: 'La fête est finie - Épilogue',
+    artist: "Orelsan",
+    album: "La fête est finie - Épilogue",
     rating: 4.5,
     favorite: true,
     toListen: false,
@@ -263,8 +263,8 @@ export const guillaumeAlbums: UserAlbum[] = [
   },
 
   {
-    artist: 'Orelsan',
-    album: 'Civilisation',
+    artist: "Orelsan",
+    album: "Civilisation",
     rating: 4.5,
     favorite: true,
     toListen: false,
@@ -272,8 +272,8 @@ export const guillaumeAlbums: UserAlbum[] = [
   },
 
   {
-    artist: 'Tryo',
-    album: 'Grain de sable',
+    artist: "Tryo",
+    album: "Grain de sable",
     rating: 3.5,
     favorite: true,
     toListen: false,
@@ -281,8 +281,8 @@ export const guillaumeAlbums: UserAlbum[] = [
   },
 
   {
-    artist: 'Youssoupha',
-    album: 'NGRTD',
+    artist: "Youssoupha",
+    album: "NGRTD",
     rating: 4,
     favorite: true,
     toListen: false,
@@ -290,8 +290,8 @@ export const guillaumeAlbums: UserAlbum[] = [
   },
 
   {
-    artist: 'Youssoupha',
-    album: 'Noir Désir',
+    artist: "Youssoupha",
+    album: "Noir Désir",
     rating: 4,
     favorite: true,
     toListen: false,
@@ -299,8 +299,8 @@ export const guillaumeAlbums: UserAlbum[] = [
   },
 
   {
-    artist: 'Zippo',
-    album: 'Zippo contre les robots',
+    artist: "Zippo",
+    album: "Zippo contre les robots",
     rating: 4.5,
     favorite: true,
     toListen: false,
@@ -308,8 +308,8 @@ export const guillaumeAlbums: UserAlbum[] = [
   },
 
   {
-    artist: 'Laura Laune',
-    album: 'Cordialement',
+    artist: "Laura Laune",
+    album: "Cordialement",
     rating: 4,
     favorite: true,
     toListen: false,
@@ -317,8 +317,8 @@ export const guillaumeAlbums: UserAlbum[] = [
   },
 
   {
-    artist: 'Orelsan',
-    album: 'La fuite en avant',
+    artist: "Orelsan",
+    album: "La fuite en avant",
     rating: 4.5,
     favorite: true,
     toListen: false,
@@ -326,8 +326,8 @@ export const guillaumeAlbums: UserAlbum[] = [
   },
 
   {
-    artist: 'Sniper',
-    album: 'Gravé dans la roche',
+    artist: "Sniper",
+    album: "Gravé dans la roche",
     rating: 3.5,
     favorite: true,
     toListen: false,
@@ -335,8 +335,8 @@ export const guillaumeAlbums: UserAlbum[] = [
   },
 
   {
-    artist: 'Orelsan',
-    album: 'Civilisation Perdue',
+    artist: "Orelsan",
+    album: "Civilisation Perdue",
     rating: 3.5,
     favorite: true,
     toListen: false,
@@ -344,8 +344,8 @@ export const guillaumeAlbums: UserAlbum[] = [
   },
 
   {
-    artist: 'Lady Gaga',
-    album: 'The Fame Monster',
+    artist: "Lady Gaga",
+    album: "The Fame Monster",
     rating: 4,
     favorite: true,
     toListen: false,
@@ -353,8 +353,8 @@ export const guillaumeAlbums: UserAlbum[] = [
   },
 
   {
-    artist: 'Hippocampe Fou',
-    album: 'Terminus',
+    artist: "Hippocampe Fou",
+    album: "Terminus",
     rating: 4,
     favorite: true,
     toListen: false,
@@ -362,8 +362,8 @@ export const guillaumeAlbums: UserAlbum[] = [
   },
 
   {
-    artist: 'Hippocampe Fou',
-    album: 'Pas pour les jeunes',
+    artist: "Hippocampe Fou",
+    album: "Pas pour les jeunes",
     rating: 4,
     favorite: true,
     toListen: false,
@@ -371,8 +371,8 @@ export const guillaumeAlbums: UserAlbum[] = [
   },
 
   {
-    artist: 'Eminem',
-    album: 'The Eminem Show',
+    artist: "Eminem",
+    album: "The Eminem Show",
     rating: 4,
     favorite: true,
     toListen: false,
@@ -380,8 +380,8 @@ export const guillaumeAlbums: UserAlbum[] = [
   },
 
   {
-    artist: 'Sniper',
-    album: 'Du rire aux larmes',
+    artist: "Sniper",
+    album: "Du rire aux larmes",
     rating: 3.5,
     favorite: true,
     toListen: false,
@@ -389,8 +389,8 @@ export const guillaumeAlbums: UserAlbum[] = [
   },
 
   {
-    artist: 'Sniper',
-    album: 'Trait pour trait',
+    artist: "Sniper",
+    album: "Trait pour trait",
     rating: 3.5,
     favorite: true,
     toListen: false,
@@ -398,7 +398,7 @@ export const guillaumeAlbums: UserAlbum[] = [
   },
 
   {
-    artist: 'Tryo',
+    artist: "Tryo",
     album: "Ce que l'on sème",
     rating: 3.5,
     favorite: true,
@@ -407,8 +407,8 @@ export const guillaumeAlbums: UserAlbum[] = [
   },
 
   {
-    artist: 'Booba',
-    album: 'Ouest side',
+    artist: "Booba",
+    album: "Ouest side",
     rating: 3.5,
     favorite: true,
     toListen: false,
@@ -416,8 +416,8 @@ export const guillaumeAlbums: UserAlbum[] = [
   },
 
   {
-    artist: 'Akon',
-    album: 'Trouble',
+    artist: "Akon",
+    album: "Trouble",
     rating: 3.5,
     favorite: true,
     toListen: false,
@@ -425,25 +425,25 @@ export const guillaumeAlbums: UserAlbum[] = [
   },
 
   {
-    artist: 'Clara Luciani',
-    album: 'Sainte-Victoire',
+    artist: "Clara Luciani",
+    album: "Sainte-Victoire",
     rating: 2.5,
     favorite: false,
     toListen: false,
-    lastListenedDate: '2026-11-27',
+    lastListenedDate: "2026-11-27",
   },
 
   {
-    artist: 'Mylène Farmer',
-    album: 'Ainsi soit je...',
+    artist: "Mylène Farmer",
+    album: "Ainsi soit je...",
     rating: 3,
     favorite: false,
     toListen: false,
-    lastListenedDate: '2026-11-27',
+    lastListenedDate: "2026-11-27",
   },
 
   {
-    artist: 'Amel Bent',
+    artist: "Amel Bent",
     album: "Un jour d'été",
     rating: 0,
     favorite: false,
@@ -452,8 +452,8 @@ export const guillaumeAlbums: UserAlbum[] = [
   },
 
   {
-    artist: 'Amel Bent',
-    album: 'Où je vais',
+    artist: "Amel Bent",
+    album: "Où je vais",
     rating: 0,
     favorite: false,
     toListen: true,
@@ -461,8 +461,8 @@ export const guillaumeAlbums: UserAlbum[] = [
   },
 
   {
-    artist: 'Amy Winehouse',
-    album: 'Back to Black',
+    artist: "Amy Winehouse",
+    album: "Back to Black",
     rating: 0,
     favorite: false,
     toListen: true,
@@ -470,8 +470,8 @@ export const guillaumeAlbums: UserAlbum[] = [
   },
 
   {
-    artist: 'Bad Bunny',
-    album: 'Un Verano Sin Ti',
+    artist: "Bad Bunny",
+    album: "Un Verano Sin Ti",
     rating: 0,
     favorite: false,
     toListen: true,
@@ -479,7 +479,7 @@ export const guillaumeAlbums: UserAlbum[] = [
   },
 
   {
-    artist: 'Céline Dion',
+    artist: "Céline Dion",
     album: "D'eux",
     rating: 0,
     favorite: false,
@@ -488,7 +488,7 @@ export const guillaumeAlbums: UserAlbum[] = [
   },
 
   {
-    artist: 'Céline Dion',
+    artist: "Céline Dion",
     album: "S'il suffisait d'aimer",
     rating: 0,
     favorite: false,
@@ -497,8 +497,8 @@ export const guillaumeAlbums: UserAlbum[] = [
   },
 
   {
-    artist: 'Daniel Balavoine',
-    album: 'De vous à elle en passant par moi',
+    artist: "Daniel Balavoine",
+    album: "De vous à elle en passant par moi",
     rating: 0,
     favorite: false,
     toListen: true,
@@ -506,8 +506,8 @@ export const guillaumeAlbums: UserAlbum[] = [
   },
 
   {
-    artist: 'Daniel Balavoine',
-    album: 'Le Chanteur',
+    artist: "Daniel Balavoine",
+    album: "Le Chanteur",
     rating: 0,
     favorite: false,
     toListen: true,
@@ -515,8 +515,8 @@ export const guillaumeAlbums: UserAlbum[] = [
   },
 
   {
-    artist: 'Daniel Balavoine',
-    album: 'Un autre monde',
+    artist: "Daniel Balavoine",
+    album: "Un autre monde",
     rating: 0,
     favorite: false,
     toListen: true,
@@ -524,7 +524,7 @@ export const guillaumeAlbums: UserAlbum[] = [
   },
 
   {
-    artist: 'Daniel Balavoine',
+    artist: "Daniel Balavoine",
     album: "Loin des yeux de l'Occident",
     rating: 0,
     favorite: false,
@@ -533,8 +533,8 @@ export const guillaumeAlbums: UserAlbum[] = [
   },
 
   {
-    artist: 'Eagles',
-    album: 'Hotel California',
+    artist: "Eagles",
+    album: "Hotel California",
     rating: 0,
     favorite: false,
     toListen: true,
@@ -542,8 +542,8 @@ export const guillaumeAlbums: UserAlbum[] = [
   },
 
   {
-    artist: 'Florent Pagny',
-    album: 'Savoir aimer',
+    artist: "Florent Pagny",
+    album: "Savoir aimer",
     rating: 0,
     favorite: false,
     toListen: true,
@@ -551,8 +551,8 @@ export const guillaumeAlbums: UserAlbum[] = [
   },
 
   {
-    artist: 'Florent Pagny',
-    album: 'Châtelet Les Halles',
+    artist: "Florent Pagny",
+    album: "Châtelet Les Halles",
     rating: 0,
     favorite: false,
     toListen: true,
@@ -560,8 +560,8 @@ export const guillaumeAlbums: UserAlbum[] = [
   },
 
   {
-    artist: 'Francis Cabrel',
-    album: 'Les Murs de poussière',
+    artist: "Francis Cabrel",
+    album: "Les Murs de poussière",
     rating: 0,
     favorite: false,
     toListen: true,
@@ -569,8 +569,8 @@ export const guillaumeAlbums: UserAlbum[] = [
   },
 
   {
-    artist: 'Francis Cabrel',
-    album: 'Les Chemins de traverse',
+    artist: "Francis Cabrel",
+    album: "Les Chemins de traverse",
     rating: 0,
     favorite: false,
     toListen: true,
@@ -578,8 +578,8 @@ export const guillaumeAlbums: UserAlbum[] = [
   },
 
   {
-    artist: 'Françoise Hardy',
-    album: 'Tous les garçons et les filles',
+    artist: "Françoise Hardy",
+    album: "Tous les garçons et les filles",
     rating: 0,
     favorite: false,
     toListen: true,
@@ -587,8 +587,8 @@ export const guillaumeAlbums: UserAlbum[] = [
   },
 
   {
-    artist: 'Françoise Hardy',
-    album: 'Comment te dire adieu',
+    artist: "Françoise Hardy",
+    album: "Comment te dire adieu",
     rating: 0,
     favorite: false,
     toListen: true,
@@ -596,8 +596,8 @@ export const guillaumeAlbums: UserAlbum[] = [
   },
 
   {
-    artist: 'Françoise Hardy',
-    album: 'La Question',
+    artist: "Françoise Hardy",
+    album: "La Question",
     rating: 0,
     favorite: false,
     toListen: true,
@@ -605,8 +605,8 @@ export const guillaumeAlbums: UserAlbum[] = [
   },
 
   {
-    artist: 'Garou',
-    album: 'Seul',
+    artist: "Garou",
+    album: "Seul",
     rating: 0,
     favorite: false,
     toListen: true,
@@ -614,8 +614,8 @@ export const guillaumeAlbums: UserAlbum[] = [
   },
 
   {
-    artist: 'Jacques Brel',
-    album: 'Ne me quitte pas',
+    artist: "Jacques Brel",
+    album: "Ne me quitte pas",
     rating: 0,
     favorite: false,
     toListen: true,
@@ -623,8 +623,8 @@ export const guillaumeAlbums: UserAlbum[] = [
   },
 
   {
-    artist: 'Jean-Jacques Goldman',
-    album: 'Non homologué',
+    artist: "Jean-Jacques Goldman",
+    album: "Non homologué",
     rating: 0,
     favorite: false,
     toListen: true,
@@ -632,8 +632,8 @@ export const guillaumeAlbums: UserAlbum[] = [
   },
 
   {
-    artist: 'Kyo',
-    album: 'Le Chemin',
+    artist: "Kyo",
+    album: "Le Chemin",
     rating: 0,
     favorite: false,
     toListen: true,
@@ -641,7 +641,7 @@ export const guillaumeAlbums: UserAlbum[] = [
   },
 
   {
-    artist: 'Marvin Gaye',
+    artist: "Marvin Gaye",
     album: "What's Going On",
     rating: 0,
     favorite: false,
@@ -650,8 +650,8 @@ export const guillaumeAlbums: UserAlbum[] = [
   },
 
   {
-    artist: 'Michael Jackson',
-    album: 'Thriller',
+    artist: "Michael Jackson",
+    album: "Thriller",
     rating: 0,
     favorite: false,
     toListen: true,
@@ -659,8 +659,8 @@ export const guillaumeAlbums: UserAlbum[] = [
   },
 
   {
-    artist: 'Michael Jackson',
-    album: 'Bad',
+    artist: "Michael Jackson",
+    album: "Bad",
     rating: 0,
     favorite: false,
     toListen: true,
@@ -668,8 +668,8 @@ export const guillaumeAlbums: UserAlbum[] = [
   },
 
   {
-    artist: 'Michael Jackson',
-    album: 'Dangerous',
+    artist: "Michael Jackson",
+    album: "Dangerous",
     rating: 0,
     favorite: false,
     toListen: true,
@@ -677,8 +677,8 @@ export const guillaumeAlbums: UserAlbum[] = [
   },
 
   {
-    artist: 'Michel Polnareff',
-    album: 'Love Me, Please Love Me',
+    artist: "Michel Polnareff",
+    album: "Love Me, Please Love Me",
     rating: 0,
     favorite: false,
     toListen: true,
@@ -686,7 +686,7 @@ export const guillaumeAlbums: UserAlbum[] = [
   },
 
   {
-    artist: 'Mylène Farmer',
+    artist: "Mylène Farmer",
     album: "L'Autre...",
     rating: 0,
     favorite: false,
@@ -695,8 +695,8 @@ export const guillaumeAlbums: UserAlbum[] = [
   },
 
   {
-    artist: 'Mylène Farmer',
-    album: 'Désobéissance',
+    artist: "Mylène Farmer",
+    album: "Désobéissance",
     rating: 0,
     favorite: false,
     toListen: true,
@@ -704,8 +704,8 @@ export const guillaumeAlbums: UserAlbum[] = [
   },
 
   {
-    artist: 'Népal',
-    album: '444 Nuits',
+    artist: "Népal",
+    album: "444 Nuits",
     rating: 0,
     favorite: false,
     toListen: true,
@@ -713,8 +713,17 @@ export const guillaumeAlbums: UserAlbum[] = [
   },
 
   {
-    artist: 'Népal',
-    album: 'Adios Bahamas',
+    artist: "Népal",
+    album: "Adios Bahamas",
+    rating: 3.5,
+    favorite: false,
+    toListen: false,
+    lastListenedDate: "2026-11-29",
+  },
+
+  {
+    artist: "Pink Floyd",
+    album: "The Dark Side of the Moon",
     rating: 0,
     favorite: false,
     toListen: true,
@@ -722,8 +731,17 @@ export const guillaumeAlbums: UserAlbum[] = [
   },
 
   {
-    artist: 'Pink Floyd',
-    album: 'The Dark Side of the Moon',
+    artist: "Prince",
+    album: "Purple Rain",
+    rating: 3,
+    favorite: false,
+    toListen: false,
+    lastListenedDate: "2026-11-28",
+  },
+
+  {
+    artist: "Queen",
+    album: "News of the World",
     rating: 0,
     favorite: false,
     toListen: true,
@@ -731,25 +749,7 @@ export const guillaumeAlbums: UserAlbum[] = [
   },
 
   {
-    artist: 'Prince',
-    album: 'Purple Rain',
-    rating: 0,
-    favorite: false,
-    toListen: true,
-    lastListenedDate: null,
-  },
-
-  {
-    artist: 'Queen',
-    album: 'News of the World',
-    rating: 0,
-    favorite: false,
-    toListen: true,
-    lastListenedDate: null,
-  },
-
-  {
-    artist: 'Renaud',
+    artist: "Renaud",
     album: "Marche à l'ombre",
     rating: 0,
     favorite: false,
@@ -758,8 +758,8 @@ export const guillaumeAlbums: UserAlbum[] = [
   },
 
   {
-    artist: 'Renaud',
-    album: 'Morgane de toi',
+    artist: "Renaud",
+    album: "Morgane de toi",
     rating: 0,
     favorite: false,
     toListen: true,
@@ -767,8 +767,8 @@ export const guillaumeAlbums: UserAlbum[] = [
   },
 
   {
-    artist: 'Renaud',
-    album: 'Mistral gagnant',
+    artist: "Renaud",
+    album: "Mistral gagnant",
     rating: 0,
     favorite: false,
     toListen: true,
@@ -776,8 +776,8 @@ export const guillaumeAlbums: UserAlbum[] = [
   },
 
   {
-    artist: 'Stevie Wonder',
-    album: 'Songs in the Key of Life',
+    artist: "Stevie Wonder",
+    album: "Songs in the Key of Life",
     rating: 0,
     favorite: false,
     toListen: true,
@@ -785,8 +785,8 @@ export const guillaumeAlbums: UserAlbum[] = [
   },
 
   {
-    artist: 'The Beach Boys',
-    album: 'Pet Sounds',
+    artist: "The Beach Boys",
+    album: "Pet Sounds",
     rating: 0,
     favorite: false,
     toListen: true,
@@ -794,8 +794,8 @@ export const guillaumeAlbums: UserAlbum[] = [
   },
 
   {
-    artist: 'The Notorious B.I.G.',
-    album: 'Ready to Die',
+    artist: "The Notorious B.I.G.",
+    album: "Ready to Die",
     rating: 0,
     favorite: false,
     toListen: true,
@@ -803,17 +803,17 @@ export const guillaumeAlbums: UserAlbum[] = [
   },
 
   {
-    artist: 'The Notorious B.I.G.',
-    album: 'Life After Death',
-    rating: 0,
+    artist: "The Notorious B.I.G.",
+    album: "Life After Death",
+    rating: 4,
     favorite: false,
-    toListen: true,
-    lastListenedDate: null,
+    toListen: false,
+    lastListenedDate: "2026-11-28",
   },
 
   {
-    artist: 'Wu-Tang Clan',
-    album: 'Wu-Tang Forever',
+    artist: "Wu-Tang Clan",
+    album: "Wu-Tang Forever",
     rating: 0,
     favorite: false,
     toListen: true,

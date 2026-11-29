@@ -3210,4 +3210,62 @@ export const baseMoviesApi: BaseMovie[] = [
     selectDisplayOrder: 0,
     oscars: [],
   },
+
+  {
+    title: "I Play Rocky",
+    director: "Peter Farrelly",
+    actors: [
+      {
+        name: "Anthony Ippolito",
+      },
+      {
+        name: "AnnaSophia Robb",
+      },
+      {
+        name: "Toby Kebbell",
+      },
+      {
+        name: "Jay Duplass",
+      },
+      {
+        name: "P.J Byrne",
+      },
+    ],
+    coverUrl: "/uploaded_pictures/a661c05258d7.jpg",
+    releaseDate: "2026-12-23",
+    length: 128,
+    genre: ['Biographie'],
+    saga: "Rocky",
+    description: "",
+    fromEntity: null,
+    countryOrigin: ['États-Unis'],
+    selectDisplayOrder: 0,
+    oscars: [],
+  },
+
+  {
+    title: "À bicyclette !",
+    director: "Mathias Mlekuz",
+    actors: [
+      {
+        name: "Mathias Mlekuz",
+      },
+      {
+        name: "Philippe Rebbot",
+      },
+      {
+        name: "Josef Mlekuz",
+      },
+    ],
+    coverUrl: "https://fr.web.img4.acsta.net/img/9c/f8/9cf8cf27a2706be4849760190dddd37b.jpg",
+    releaseDate: "2025-02-26",
+    length: 89,
+    genre: ['Comédie', 'Drame'],
+    saga: "",
+    description: "",
+    fromEntity: null,
+    countryOrigin: ['France'],
+    selectDisplayOrder: 0,
+    oscars: [],
+  },
 ];

@@ -2171,4 +2171,444 @@ export const guillaumeMusics: UserMusic[] = [
     favorite: false,
     quotes: [],
   },
+
+  {
+    title: "Life After Death (Intro)",
+    artist: "The Notorious B.I.G.",
+    rating: 0,
+    timesListened: 1,
+    byHeart: false,
+    favorite: false,
+    quotes: [],
+  },
+
+  {
+    title: "Somebody's Gotta Die",
+    artist: "The Notorious B.I.G.",
+    rating: 0,
+    timesListened: 1,
+    byHeart: false,
+    favorite: false,
+    quotes: [],
+  },
+
+  {
+    title: "Hypnotize",
+    artist: "The Notorious B.I.G.",
+    rating: 0,
+    timesListened: 1,
+    byHeart: false,
+    favorite: false,
+    quotes: [],
+  },
+
+  {
+    title: "Kick in the Door",
+    artist: "The Notorious B.I.G.",
+    rating: 0,
+    timesListened: 1,
+    byHeart: false,
+    favorite: false,
+    quotes: [],
+  },
+
+  {
+    title: "Fuck You Tonight (feat. R. Kelly)",
+    artist: "The Notorious B.I.G.",
+    rating: 0,
+    timesListened: 1,
+    byHeart: false,
+    favorite: false,
+    quotes: [],
+  },
+
+  {
+    title: "Last Day (feat. The Lox)",
+    artist: "The Notorious B.I.G.",
+    rating: 0,
+    timesListened: 1,
+    byHeart: false,
+    favorite: false,
+    quotes: [],
+  },
+
+  {
+    title: "I Love The Dough (feat. Jay-Z & Angela Winbush)",
+    artist: "The Notorious B.I.G.",
+    rating: 0,
+    timesListened: 1,
+    byHeart: false,
+    favorite: false,
+    quotes: [],
+  },
+
+  {
+    title: "What's Beef?",
+    artist: "The Notorious B.I.G.",
+    rating: 0,
+    timesListened: 1,
+    byHeart: false,
+    favorite: false,
+    quotes: [],
+  },
+
+  {
+    title: "B.I.G. (Interlude)",
+    artist: "The Notorious B.I.G.",
+    rating: 0,
+    timesListened: 1,
+    byHeart: false,
+    favorite: false,
+    quotes: [],
+  },
+
+  {
+    title: "Mo Money Mo Problems (feat. Puff Daddy & Mase)",
+    artist: "The Notorious B.I.G.",
+    rating: 0,
+    timesListened: 1,
+    byHeart: false,
+    favorite: false,
+    quotes: [],
+  },
+
+  {
+    title: "Niggas Bleed",
+    artist: "The Notorious B.I.G.",
+    rating: 0,
+    timesListened: 1,
+    byHeart: false,
+    favorite: false,
+    quotes: [],
+  },
+
+  {
+    title: "I Got a Story to Tell",
+    artist: "The Notorious B.I.G.",
+    rating: 0,
+    timesListened: 1,
+    byHeart: false,
+    favorite: false,
+    quotes: [],
+  },
+
+  {
+    title: "Notorious Thugs",
+    artist: "The Notorious B.I.G.",
+    rating: 0,
+    timesListened: 1,
+    byHeart: false,
+    favorite: false,
+    quotes: [],
+  },
+
+  {
+    title: "Miss U",
+    artist: "The Notorious B.I.G.",
+    rating: 0,
+    timesListened: 1,
+    byHeart: false,
+    favorite: false,
+    quotes: [],
+  },
+
+  {
+    title: "Another (feat. Lil' Kim)",
+    artist: "The Notorious B.I.G.",
+    rating: 0,
+    timesListened: 1,
+    byHeart: false,
+    favorite: false,
+    quotes: [],
+  },
+
+  {
+    title: "Going Back to Cali",
+    artist: "The Notorious B.I.G.",
+    rating: 0,
+    timesListened: 1,
+    byHeart: false,
+    favorite: false,
+    quotes: [],
+  },
+
+  {
+    title: "Ten Crack Commandments",
+    artist: "The Notorious B.I.G.",
+    rating: 0,
+    timesListened: 1,
+    byHeart: false,
+    favorite: false,
+    quotes: [],
+  },
+
+  {
+    title: "Playa Hater",
+    artist: "The Notorious B.I.G.",
+    rating: 0,
+    timesListened: 1,
+    byHeart: false,
+    favorite: false,
+    quotes: [],
+  },
+
+  {
+    title: "Nasty Boy",
+    artist: "The Notorious B.I.G.",
+    rating: 0,
+    timesListened: 1,
+    byHeart: false,
+    favorite: false,
+    quotes: [],
+  },
+
+  {
+    title: "Sky's the Limit (feat. 112)",
+    artist: "The Notorious B.I.G.",
+    rating: 0,
+    timesListened: 1,
+    byHeart: false,
+    favorite: false,
+    quotes: [],
+  },
+
+  {
+    title: "The World Is Filled... (feat. Too Short & Puff Daddy)",
+    artist: "The Notorious B.I.G.",
+    rating: 0,
+    timesListened: 1,
+    byHeart: false,
+    favorite: false,
+    quotes: [],
+  },
+
+  {
+    title: "My Downfall (feat. DMC)",
+    artist: "The Notorious B.I.G.",
+    rating: 0,
+    timesListened: 1,
+    byHeart: false,
+    favorite: false,
+    quotes: [],
+  },
+
+  {
+    title: "Long Kiss Goodnight",
+    artist: "The Notorious B.I.G.",
+    rating: 0,
+    timesListened: 1,
+    byHeart: false,
+    favorite: false,
+    quotes: [],
+  },
+
+  {
+    title: "You're Nobody (Til Somebody Kills You)",
+    artist: "The Notorious B.I.G.",
+    rating: 0,
+    timesListened: 1,
+    byHeart: false,
+    favorite: false,
+    quotes: [],
+  },
+
+  {
+    title: "Let's Go Crazy",
+    artist: "Prince",
+    rating: 0,
+    timesListened: 1,
+    byHeart: false,
+    favorite: false,
+    quotes: [],
+  },
+
+  {
+    title: "Take Me with U",
+    artist: "Prince",
+    rating: 0,
+    timesListened: 1,
+    byHeart: false,
+    favorite: false,
+    quotes: [],
+  },
+
+  {
+    title: "The Beautiful Ones",
+    artist: "Prince",
+    rating: 0,
+    timesListened: 1,
+    byHeart: false,
+    favorite: false,
+    quotes: [],
+  },
+
+  {
+    title: "Computer Blue",
+    artist: "Prince",
+    rating: 0,
+    timesListened: 1,
+    byHeart: false,
+    favorite: false,
+    quotes: [],
+  },
+
+  {
+    title: "Darling Nikki",
+    artist: "Prince",
+    rating: 0,
+    timesListened: 1,
+    byHeart: false,
+    favorite: false,
+    quotes: [],
+  },
+
+  {
+    title: "When Doves Cry",
+    artist: "Prince",
+    rating: 0,
+    timesListened: 1,
+    byHeart: false,
+    favorite: false,
+    quotes: [],
+  },
+
+  {
+    title: "I Would Die 4 U",
+    artist: "Prince",
+    rating: 0,
+    timesListened: 1,
+    byHeart: false,
+    favorite: false,
+    quotes: [],
+  },
+
+  {
+    title: "Baby I'm a Star",
+    artist: "Prince",
+    rating: 0,
+    timesListened: 1,
+    byHeart: false,
+    favorite: false,
+    quotes: [],
+  },
+
+  {
+    title: "Purple Rain",
+    artist: "Prince",
+    rating: 0,
+    timesListened: 1,
+    byHeart: false,
+    favorite: false,
+    quotes: [],
+  },
+
+  {
+    title: "Opening",
+    artist: "Népal",
+    rating: 0,
+    timesListened: 1,
+    byHeart: false,
+    favorite: false,
+    quotes: [],
+  },
+
+  {
+    title: "Ennemis, Pt.2 (feat. Di-Meh)",
+    artist: "Népal",
+    rating: 0,
+    timesListened: 1,
+    byHeart: false,
+    favorite: false,
+    quotes: [],
+  },
+
+  {
+    title: "En face (feat. Nekfeu)",
+    artist: "Népal",
+    rating: 0,
+    timesListened: 1,
+    byHeart: false,
+    favorite: false,
+    quotes: [],
+  },
+
+  {
+    title: "Trajectoire",
+    artist: "Népal",
+    rating: 0,
+    timesListened: 1,
+    byHeart: false,
+    favorite: false,
+    quotes: [],
+  },
+
+  {
+    title: "Vibe (feat. Sheldon)",
+    artist: "Népal",
+    rating: 0,
+    timesListened: 1,
+    byHeart: false,
+    favorite: false,
+    quotes: [],
+  },
+
+  {
+    title: "Lemonade",
+    artist: "Népal",
+    rating: 0,
+    timesListened: 1,
+    byHeart: false,
+    favorite: false,
+    quotes: [],
+  },
+
+  {
+    title: "Là-bas",
+    artist: "Népal",
+    rating: 0,
+    timesListened: 1,
+    byHeart: false,
+    favorite: false,
+    quotes: [],
+  },
+
+  {
+    title: "Millionaire (feat. Doums)",
+    artist: "Népal",
+    rating: 0,
+    timesListened: 1,
+    byHeart: false,
+    favorite: false,
+    quotes: [],
+  },
+
+  {
+    title: "Sans voir (feat. 3010)",
+    artist: "Népal",
+    rating: 0,
+    timesListened: 1,
+    byHeart: false,
+    favorite: false,
+    quotes: [],
+  },
+
+  {
+    title: "Crossfader",
+    artist: "Népal",
+    rating: 0,
+    timesListened: 1,
+    byHeart: false,
+    favorite: false,
+    quotes: [],
+  },
+
+  {
+    title: "Daruma",
+    artist: "Népal",
+    rating: 0,
+    timesListened: 1,
+    byHeart: false,
+    favorite: false,
+    quotes: [],
+  },
 ];
