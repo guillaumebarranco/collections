@@ -50,7 +50,6 @@ import { musicsAyaNakamura } from './musics_aya_nakamura';
 import { musicsVanessaParadis } from './musics_vanessa_paradis';
 import { musicsAlainBashung } from './musics_alain_bashung';
 import { musicsTelephone } from './musics_telephone';
-import { musicsPhoenix } from './musics_phoenix';
 import { musicsZazie } from './musics_zazie';
 import { musicsCalogero } from './musics_calogero';
 
@@ -107,7 +106,6 @@ export const frenchVarietyMusics = [
   ...musicsVanessaParadis,
   ...musicsAlainBashung,
   ...musicsTelephone,
-  ...musicsPhoenix,
   ...musicsZazie,
   ...musicsCalogero,
 ];
