@@ -606,8 +606,12 @@ function mergeBds(userBds: any[]): any[] {
 
 function mergeMusics(userMusics: any[]): any[] {
   const baseMusics = loadBaseMusics();
-  return userMusics.map((music) => {
-    const base = findMatchingBase(music, baseMusics, 'title', 'artist');
+  const merged = userMusics.map((music) => {
+    const base = earliestMusic(
+      baseMusics.filter(
+        (item: any) => item.title === music.title && item.artist === music.artist
+      )
+    );
     return {
       title: music.title,
       artist: music.artist,
@@ -625,6 +629,42 @@ function mergeMusics(userMusics: any[]): any[] {
       ratingComment: music.ratingComment ?? '',
     };
   });
+  return dedupeMusicsByTitleAndArtist(merged);
+}
+
+function earliestMusic(musics: any[]): any | undefined {
+  return musics.reduce((earliest: any, music: any) => {
+    if (!earliest) return music;
+    const current = music.releaseDate || '9999';
+    const previous = earliest.releaseDate || '9999';
+    return current < previous ? music : earliest;
+  }, undefined);
+}
+
+function dedupeMusicsByTitleAndArtist(musics: any[]): any[] {
+  const byIdentity = new Map<string, any>();
+  for (const music of musics) {
+    const key = `${music.title}|${music.artist}`;
+    const current = byIdentity.get(key);
+    if (!current) {
+      byIdentity.set(key, music);
+      continue;
+    }
+    const currentListens = current.timesListened ?? 0;
+    const nextListens = music.timesListened ?? 0;
+    const primary = nextListens > currentListens ? music : current;
+    const secondary = primary === music ? current : music;
+    byIdentity.set(key, {
+      ...primary,
+      timesListened: Math.max(currentListens, nextListens),
+      byHeart: current.byHeart === true || music.byHeart === true,
+      favorite: current.favorite === true || music.favorite === true,
+      rating: Math.max(current.rating ?? 0, music.rating ?? 0),
+      ratingComment: primary.ratingComment || secondary.ratingComment || '',
+      quotes: primary.quotes?.length ? primary.quotes : (secondary.quotes ?? []),
+    });
+  }
+  return [...byIdentity.values()];
 }
 
 function getMergedUserMovies(userId: string) {

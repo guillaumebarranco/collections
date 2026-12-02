@@ -783,6 +783,16 @@ export const guillaumeAlbums: UserAlbum[] = [
 
   {
     artist: "Népal",
+    album: "2016-2018",
+    rating: 0,
+    favorite: false,
+    toListen: true,
+    lastListenedDate: null,
+    ratingComment: "",
+  },
+
+  {
+    artist: "Népal",
     album: "444 Nuits",
     rating: 0,
     favorite: false,

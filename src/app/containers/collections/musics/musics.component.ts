@@ -51,6 +51,7 @@ import {
   getSortedMusics,
   sortAlbumTracks,
   MIN_SONGS_PER_ALBUM,
+  musicIdentity,
   ownsAlbumMajority,
   TIMES_LISTENED_FOR_POPULAR,
   musicFilterOptions,
@@ -197,46 +198,56 @@ export class MusicsComponent implements OnInit {
   });
 
   completeAlbums = computed<Album[]>(() => {
-    // Grouper TOUTES les musiques par album
-    const allAlbumsMap = new Map<string, Music[]>();
-    this.allMusics().forEach((music) => {
-      const key = `${music.album}|${music.artist}`;
-      if (!allAlbumsMap.has(key)) {
-        allAlbumsMap.set(key, []);
+    const userByIdentity = new Map<string, Music>();
+    for (const music of this.allMusics()) {
+      userByIdentity.set(musicIdentity(music.title, music.artist), music);
+    }
+    const filteredIds = new Set(
+      this.filteredMusics().map((music) =>
+        musicIdentity(music.title, music.artist)
+      )
+    );
+    const catalogByAlbum = new Map<string, BaseMusic[]>();
+    for (const base of this.baseMusics()) {
+      if (!base.album || base.album === 'Unknown') continue;
+      const key = `${base.album}|${base.artist}`;
+      const tracks = catalogByAlbum.get(key);
+      if (tracks) {
+        tracks.push(base);
+      } else {
+        catalogByAlbum.set(key, [base]);
       }
-      allAlbumsMap.get(key)!.push(music);
-    });
-
-    // Grouper les musiques filtrées par album pour déterminer quels albums afficher
-    const filteredAlbumsMap = new Map<string, Music[]>();
-    this.filteredMusics().forEach((music) => {
-      const key = `${music.album}|${music.artist}`;
-      if (!filteredAlbumsMap.has(key)) {
-        filteredAlbumsMap.set(key, []);
-      }
-      filteredAlbumsMap.get(key)!.push(music);
-    });
+    }
 
     const albums: Album[] = [];
-    const catalog = this.catalogAlbumTitles();
 
-    filteredAlbumsMap.forEach((filteredMusics, key) => {
-      const catalogTitles = catalog.get(key);
-      const allAlbumMusics = allAlbumsMap.get(key);
-      if (!catalogTitles?.size || !allAlbumMusics || key.includes('Unknown')) {
-        return;
+    catalogByAlbum.forEach((catalogTracks, key) => {
+      const ownedTracks: Music[] = [];
+      let matchesFilter = false;
+      for (const base of catalogTracks) {
+        const id = musicIdentity(base.title, base.artist);
+        const user = userByIdentity.get(id);
+        if (!user) continue;
+        if (filteredIds.has(id)) matchesFilter = true;
+        ownedTracks.push({
+          ...user,
+          album: base.album,
+          albumTrackId: base.albumTrackId,
+          coverUrl: base.coverUrl || user.coverUrl,
+          releaseDate: base.releaseDate || user.releaseDate,
+          duration: base.duration || user.duration,
+          genre: base.genre || user.genre,
+        });
       }
-      const ownedTitles = new Set(allAlbumMusics.map((music) => music.title));
-      let owned = 0;
-      catalogTitles.forEach((title) => {
-        if (ownedTitles.has(title)) owned++;
-      });
-      if (!ownsAlbumMajority(owned, catalogTitles.size)) {
+      if (
+        !matchesFilter ||
+        !ownsAlbumMajority(ownedTracks.length, catalogTracks.length)
+      ) {
         return;
       }
       const displayedMusics = this.onlyByHeart()
-        ? filteredMusics
-        : allAlbumMusics;
+        ? ownedTracks.filter((music) => music.byHeart)
+        : ownedTracks;
       if (displayedMusics.length < MIN_SONGS_PER_ALBUM) {
         return;
       }
@@ -244,17 +255,20 @@ export class MusicsComponent implements OnInit {
       const note = this.albumNotes().find(
         (item) => item.album === albumName && item.artist === artist
       );
+      const coverUrl =
+        catalogTracks.find((music) => this.hasCatalogCover(music.coverUrl))
+          ?.coverUrl || displayedMusics[0].coverUrl;
       albums.push({
         name: albumName,
         artist: artist,
-        coverUrl: displayedMusics[0].coverUrl,
+        coverUrl,
         musics: sortAlbumTracks(displayedMusics),
         totalDuration: displayedMusics.reduce(
           (sum, music) => sum + music.duration,
           0
         ),
         releaseYear: albumReleaseYear(
-          allAlbumMusics.map((music) => music.releaseDate)
+          catalogTracks.map((music) => music.releaseDate)
         ),
         rating: note?.rating ?? 0,
         favorite: note?.favorite === true,
@@ -350,14 +364,19 @@ export class MusicsComponent implements OnInit {
 
   // Musiques qui ne font pas partie d'un album complet
   standaloneMusics = computed<Music[]>(() => {
-    const completeAlbumNames = new Set(
+    const completeKeys = new Set(
       this.completeAlbums().map((album) => `${album.name}|${album.artist}`)
     );
+    const covered = new Set<string>();
+    for (const base of this.baseMusics()) {
+      const albumKey = `${base.album}|${base.artist}`;
+      if (!completeKeys.has(albumKey)) continue;
+      covered.add(musicIdentity(base.title, base.artist));
+    }
 
-    return this.filteredMusics().filter((music) => {
-      const key = `${music.album}|${music.artist}`;
-      return !completeAlbumNames.has(key);
-    });
+    return this.filteredMusics().filter(
+      (music) => !covered.has(musicIdentity(music.title, music.artist))
+    );
   });
 
   sortedMusics = computed<Music[]>(() =>
@@ -659,15 +678,29 @@ export class MusicsComponent implements OnInit {
     const catalog = this.baseMusics().filter(
       (music) => music.album === album.name && music.artist === album.artist
     );
-    const owned = this.allMusics().filter(
-      (music) => music.album === album.name && music.artist === album.artist
-    );
     const ownedIds = new Set(
-      owned.map((music) => `${music.title}|${music.artist}`)
+      this.allMusics().map((music) => musicIdentity(music.title, music.artist))
     );
     const missing = catalog.filter(
-      (music) => !ownedIds.has(`${music.title}|${music.artist}`)
+      (music) => !ownedIds.has(musicIdentity(music.title, music.artist))
     );
+    const alreadyOwned = [
+      ...new Map(
+        catalog
+          .filter((music) =>
+            ownedIds.has(musicIdentity(music.title, music.artist))
+          )
+          .map((base) => {
+            const user = this.allMusics().find(
+              (music) =>
+                musicIdentity(music.title, music.artist) ===
+                musicIdentity(base.title, base.artist)
+            );
+            return [musicIdentity(base.title, base.artist), user] as const;
+          })
+          .filter((entry): entry is [string, Music] => !!entry[1])
+      ).values(),
+    ];
 
     if (missing.length > 0) {
       const added = await addExistingMusics({
@@ -685,7 +718,7 @@ export class MusicsComponent implements OnInit {
     }
 
     const incremented = await Promise.all(
-      owned.map((music) =>
+      alreadyOwned.map((music) =>
         saveMusicDetails({
           userId,
           title: music.title,
@@ -833,10 +866,7 @@ export class MusicsComponent implements OnInit {
     const key = `${album.name}|${album.artist}`;
     const owned = new Map<string, Music>();
     for (const music of this.allMusics()) {
-      if (`${music.album}|${music.artist}` !== key) {
-        continue;
-      }
-      owned.set(`${music.title}|${music.artist}`, music);
+      owned.set(musicIdentity(music.title, music.artist), music);
     }
     const seen = new Set<string>();
     const rows: Array<{
@@ -850,19 +880,22 @@ export class MusicsComponent implements OnInit {
       if (`${base.album}|${base.artist}` !== key) {
         continue;
       }
-      const id = `${base.title}|${base.artist}`;
+      const id = musicIdentity(base.title, base.artist);
       seen.add(id);
       const music = owned.get(id) ?? null;
       rows.push({
         title: base.title,
         artist: base.artist,
-        duration: music?.duration || base.duration,
-        albumTrackId: music?.albumTrackId || base.albumTrackId,
+        duration: base.duration || music?.duration || 0,
+        albumTrackId: base.albumTrackId || music?.albumTrackId || 0,
         music,
       });
     }
-    for (const music of owned.values()) {
-      const id = `${music.title}|${music.artist}`;
+    for (const music of this.allMusics()) {
+      if (`${music.album}|${music.artist}` !== key) {
+        continue;
+      }
+      const id = musicIdentity(music.title, music.artist);
       if (seen.has(id)) {
         continue;
       }

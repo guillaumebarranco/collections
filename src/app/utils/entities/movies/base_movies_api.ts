@@ -3257,7 +3257,7 @@ export const baseMoviesApi: BaseMovie[] = [
         name: "Josef Mlekuz",
       },
     ],
-    coverUrl: "https://fr.web.img4.acsta.net/img/9c/f8/9cf8cf27a2706be4849760190dddd37b.jpg",
+    coverUrl: "/movies_pictures/5ada583cc7ea.jpg",
     releaseDate: "2025-02-26",
     length: 89,
     genre: ['Comédie', 'Drame'],

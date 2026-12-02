@@ -21,6 +21,51 @@ export function defaultMusicFilter(musics: Music[]): 'popular' | 'all' {
 /** En dessous de ce nombre de morceaux affichés, le groupe reste dans les musiques. */
 export const MIN_SONGS_PER_ALBUM = 4;
 
+export function musicIdentity(title: string, artist: string): string {
+  return `${title}|${artist}`;
+}
+
+/**
+ * Une même chanson (même titre, même artiste) présente sur plusieurs albums
+ * ne compte qu'une fois. Le nombre d'écoutes conservé est le plus élevé.
+ */
+export function dedupeMusicsByTitleAndArtist<
+  T extends {
+    title: string;
+    artist: string;
+    timesListened?: number;
+    byHeart?: boolean;
+    favorite?: boolean;
+    rating?: number;
+    ratingComment?: string;
+    quotes?: Music['quotes'];
+  },
+>(musics: T[]): T[] {
+  const byIdentity = new Map<string, T>();
+  for (const music of musics) {
+    const key = musicIdentity(music.title, music.artist);
+    const current = byIdentity.get(key);
+    if (!current) {
+      byIdentity.set(key, music);
+      continue;
+    }
+    const currentListens = current.timesListened ?? 0;
+    const nextListens = music.timesListened ?? 0;
+    const primary = nextListens > currentListens ? music : current;
+    const secondary = primary === music ? current : music;
+    byIdentity.set(key, {
+      ...primary,
+      timesListened: Math.max(currentListens, nextListens),
+      byHeart: current.byHeart === true || music.byHeart === true,
+      favorite: current.favorite === true || music.favorite === true,
+      rating: Math.max(current.rating ?? 0, music.rating ?? 0),
+      ratingComment: primary.ratingComment || secondary.ratingComment || '',
+      quotes: primary.quotes?.length ? primary.quotes : (secondary.quotes ?? []),
+    });
+  }
+  return [...byIdentity.values()];
+}
+
 /**
  * Un album est regroupé s'il couvre plus de la moitié du catalogue
  * et au moins 4 morceaux possédés. Un single ou un album de 2 ou 3 titres

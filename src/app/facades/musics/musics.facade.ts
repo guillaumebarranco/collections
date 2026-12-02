@@ -1,4 +1,5 @@
 import { Music, BaseMusic, UserMusic } from '../../models/music-model';
+import { dedupeMusicsByTitleAndArtist } from '../../containers/collections/musics/musics.utils';
 import {
   fetchBaseMusicsFromApi,
   fetchMergedUserMusicsFromApi,
@@ -12,17 +13,12 @@ import {
 async function getAllMusicsData(musics: UserMusic[]): Promise<Music[]> {
   const baseMusics = await getAllBaseMusics();
 
-  return musics.map((music: UserMusic) => {
-    const matchingBaseMusics = baseMusics.filter(
-      (baseMusic: BaseMusic) => baseMusic.title === music.title
+  const merged = musics.map((music: UserMusic) => {
+    const sameSong = baseMusics.filter(
+      (baseMusic: BaseMusic) =>
+        baseMusic.title === music.title && baseMusic.artist === music.artist
     );
-
-    const definitiveMatchingMusic =
-      matchingBaseMusics.length === 1
-        ? matchingBaseMusics[0]
-        : matchingBaseMusics.filter((baseMusic: BaseMusic) => {
-            return baseMusic.artist === music.artist;
-          })[0];
+    const definitiveMatchingMusic = earliestMusic(sameSong);
 
     return {
       title: music.title,
@@ -41,11 +37,24 @@ async function getAllMusicsData(musics: UserMusic[]): Promise<Music[]> {
       ratingComment: music.ratingComment ?? '',
     };
   });
+
+  return dedupeMusicsByTitleAndArtist(merged);
+}
+
+function earliestMusic(musics: BaseMusic[]): BaseMusic | undefined {
+  return musics.reduce<BaseMusic | undefined>((earliest, music) => {
+    if (!earliest) return music;
+    const current = music.releaseDate || '9999';
+    const previous = earliest.releaseDate || '9999';
+    return current < previous ? music : earliest;
+  }, undefined);
 }
 
 async function getMergedUserMusics(userId: string): Promise<Music[]> {
   try {
-    return await fetchMergedUserMusicsFromApi(userId);
+    return dedupeMusicsByTitleAndArtist(
+      await fetchMergedUserMusicsFromApi(userId)
+    );
   } catch {
     const userMusics = await fetchUserMusicsFromApi(userId);
     return getAllMusicsData(userMusics);
