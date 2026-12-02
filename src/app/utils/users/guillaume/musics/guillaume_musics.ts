@@ -2949,4 +2949,81 @@ export const guillaumeMusics: UserMusic[] = [
     quotes: [],
     ratingComment: '',
   },
+
+  {
+    title: "Deuxième génération",
+    artist: "Renaud",
+    rating: 0,
+    timesListened: 1,
+    byHeart: false,
+    favorite: false,
+    quotes: [],
+    ratingComment: '',
+  },
+
+  {
+    title: "Pochtron",
+    artist: "Renaud",
+    rating: 0,
+    timesListened: 1,
+    byHeart: false,
+    favorite: false,
+    quotes: [],
+    ratingComment: '',
+  },
+
+  {
+    title: "Doudou s'en fout",
+    artist: "Renaud",
+    rating: 0,
+    timesListened: 1,
+    byHeart: false,
+    favorite: false,
+    quotes: [],
+    ratingComment: '',
+  },
+
+  {
+    title: "Ma chanson leur a pas plu",
+    artist: "Renaud",
+    rating: 0,
+    timesListened: 1,
+    byHeart: false,
+    favorite: false,
+    quotes: [],
+    ratingComment: '',
+  },
+
+  {
+    title: "Déserteur",
+    artist: "Renaud",
+    rating: 0,
+    timesListened: 1,
+    byHeart: false,
+    favorite: false,
+    quotes: [],
+    ratingComment: '',
+  },
+
+  {
+    title: "Près des autos tamponneuses",
+    artist: "Renaud",
+    rating: 0,
+    timesListened: 1,
+    byHeart: false,
+    favorite: false,
+    quotes: [],
+    ratingComment: '',
+  },
+
+  {
+    title: "Loulou",
+    artist: "Renaud",
+    rating: 0,
+    timesListened: 1,
+    byHeart: false,
+    favorite: false,
+    quotes: [],
+    ratingComment: '',
+  },
 ];
