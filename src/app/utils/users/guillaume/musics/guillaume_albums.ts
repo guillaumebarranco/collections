@@ -8,6 +8,7 @@ export const guillaumeAlbums: UserAlbum[] = [
     favorite: true,
     toListen: false,
     lastListenedDate: null,
+    ratingComment: "",
   },
 
   {
@@ -17,6 +18,7 @@ export const guillaumeAlbums: UserAlbum[] = [
     favorite: true,
     toListen: false,
     lastListenedDate: null,
+    ratingComment: "",
   },
 
   {
@@ -26,6 +28,7 @@ export const guillaumeAlbums: UserAlbum[] = [
     favorite: true,
     toListen: false,
     lastListenedDate: null,
+    ratingComment: "",
   },
 
   {
@@ -35,6 +38,7 @@ export const guillaumeAlbums: UserAlbum[] = [
     favorite: true,
     toListen: false,
     lastListenedDate: null,
+    ratingComment: "",
   },
 
   {
@@ -44,6 +48,7 @@ export const guillaumeAlbums: UserAlbum[] = [
     favorite: true,
     toListen: false,
     lastListenedDate: null,
+    ratingComment: "",
   },
 
   {
@@ -53,6 +58,7 @@ export const guillaumeAlbums: UserAlbum[] = [
     favorite: true,
     toListen: false,
     lastListenedDate: null,
+    ratingComment: "",
   },
 
   {
@@ -62,6 +68,7 @@ export const guillaumeAlbums: UserAlbum[] = [
     favorite: true,
     toListen: false,
     lastListenedDate: null,
+    ratingComment: "",
   },
 
   {
@@ -71,6 +78,7 @@ export const guillaumeAlbums: UserAlbum[] = [
     favorite: true,
     toListen: false,
     lastListenedDate: null,
+    ratingComment: "",
   },
 
   {
@@ -80,6 +88,7 @@ export const guillaumeAlbums: UserAlbum[] = [
     favorite: true,
     toListen: false,
     lastListenedDate: null,
+    ratingComment: "",
   },
 
   {
@@ -89,6 +98,7 @@ export const guillaumeAlbums: UserAlbum[] = [
     favorite: true,
     toListen: false,
     lastListenedDate: null,
+    ratingComment: "",
   },
 
   {
@@ -98,6 +108,7 @@ export const guillaumeAlbums: UserAlbum[] = [
     favorite: true,
     toListen: false,
     lastListenedDate: null,
+    ratingComment: "",
   },
 
   {
@@ -107,6 +118,7 @@ export const guillaumeAlbums: UserAlbum[] = [
     favorite: true,
     toListen: false,
     lastListenedDate: null,
+    ratingComment: "",
   },
 
   {
@@ -116,6 +128,7 @@ export const guillaumeAlbums: UserAlbum[] = [
     favorite: false,
     toListen: false,
     lastListenedDate: null,
+    ratingComment: "",
   },
 
   {
@@ -125,6 +138,7 @@ export const guillaumeAlbums: UserAlbum[] = [
     favorite: false,
     toListen: false,
     lastListenedDate: null,
+    ratingComment: "",
   },
 
   {
@@ -134,6 +148,7 @@ export const guillaumeAlbums: UserAlbum[] = [
     favorite: true,
     toListen: false,
     lastListenedDate: null,
+    ratingComment: "",
   },
 
   {
@@ -143,6 +158,7 @@ export const guillaumeAlbums: UserAlbum[] = [
     favorite: true,
     toListen: false,
     lastListenedDate: null,
+    ratingComment: "",
   },
 
   {
@@ -152,6 +168,7 @@ export const guillaumeAlbums: UserAlbum[] = [
     favorite: false,
     toListen: false,
     lastListenedDate: null,
+    ratingComment: "",
   },
 
   {
@@ -161,6 +178,7 @@ export const guillaumeAlbums: UserAlbum[] = [
     favorite: true,
     toListen: false,
     lastListenedDate: null,
+    ratingComment: "",
   },
 
   {
@@ -170,6 +188,7 @@ export const guillaumeAlbums: UserAlbum[] = [
     favorite: true,
     toListen: false,
     lastListenedDate: null,
+    ratingComment: "",
   },
 
   {
@@ -179,6 +198,7 @@ export const guillaumeAlbums: UserAlbum[] = [
     favorite: true,
     toListen: false,
     lastListenedDate: null,
+    ratingComment: "",
   },
 
   {
@@ -188,6 +208,7 @@ export const guillaumeAlbums: UserAlbum[] = [
     favorite: true,
     toListen: false,
     lastListenedDate: null,
+    ratingComment: "",
   },
 
   {
@@ -197,6 +218,7 @@ export const guillaumeAlbums: UserAlbum[] = [
     favorite: true,
     toListen: false,
     lastListenedDate: null,
+    ratingComment: "",
   },
 
   {
@@ -206,6 +228,7 @@ export const guillaumeAlbums: UserAlbum[] = [
     favorite: true,
     toListen: false,
     lastListenedDate: null,
+    ratingComment: "",
   },
 
   {
@@ -215,6 +238,7 @@ export const guillaumeAlbums: UserAlbum[] = [
     favorite: true,
     toListen: false,
     lastListenedDate: null,
+    ratingComment: "",
   },
 
   {
@@ -224,6 +248,7 @@ export const guillaumeAlbums: UserAlbum[] = [
     favorite: true,
     toListen: false,
     lastListenedDate: null,
+    ratingComment: "",
   },
 
   {
@@ -233,6 +258,7 @@ export const guillaumeAlbums: UserAlbum[] = [
     favorite: true,
     toListen: false,
     lastListenedDate: null,
+    ratingComment: "",
   },
 
   {
@@ -242,6 +268,7 @@ export const guillaumeAlbums: UserAlbum[] = [
     favorite: true,
     toListen: false,
     lastListenedDate: null,
+    ratingComment: "",
   },
 
   {
@@ -251,6 +278,7 @@ export const guillaumeAlbums: UserAlbum[] = [
     favorite: true,
     toListen: false,
     lastListenedDate: null,
+    ratingComment: "",
   },
 
   {
@@ -260,6 +288,7 @@ export const guillaumeAlbums: UserAlbum[] = [
     favorite: true,
     toListen: false,
     lastListenedDate: null,
+    ratingComment: "",
   },
 
   {
@@ -269,6 +298,7 @@ export const guillaumeAlbums: UserAlbum[] = [
     favorite: true,
     toListen: false,
     lastListenedDate: null,
+    ratingComment: "",
   },
 
   {
@@ -278,6 +308,7 @@ export const guillaumeAlbums: UserAlbum[] = [
     favorite: true,
     toListen: false,
     lastListenedDate: null,
+    ratingComment: "",
   },
 
   {
@@ -287,6 +318,7 @@ export const guillaumeAlbums: UserAlbum[] = [
     favorite: true,
     toListen: false,
     lastListenedDate: null,
+    ratingComment: "",
   },
 
   {
@@ -296,6 +328,7 @@ export const guillaumeAlbums: UserAlbum[] = [
     favorite: true,
     toListen: false,
     lastListenedDate: null,
+    ratingComment: "",
   },
 
   {
@@ -305,6 +338,7 @@ export const guillaumeAlbums: UserAlbum[] = [
     favorite: true,
     toListen: false,
     lastListenedDate: null,
+    ratingComment: "",
   },
 
   {
@@ -314,6 +348,7 @@ export const guillaumeAlbums: UserAlbum[] = [
     favorite: true,
     toListen: false,
     lastListenedDate: null,
+    ratingComment: "",
   },
 
   {
@@ -323,6 +358,7 @@ export const guillaumeAlbums: UserAlbum[] = [
     favorite: true,
     toListen: false,
     lastListenedDate: null,
+    ratingComment: "",
   },
 
   {
@@ -332,6 +368,7 @@ export const guillaumeAlbums: UserAlbum[] = [
     favorite: true,
     toListen: false,
     lastListenedDate: null,
+    ratingComment: "",
   },
 
   {
@@ -341,6 +378,7 @@ export const guillaumeAlbums: UserAlbum[] = [
     favorite: true,
     toListen: false,
     lastListenedDate: null,
+    ratingComment: "",
   },
 
   {
@@ -350,6 +388,7 @@ export const guillaumeAlbums: UserAlbum[] = [
     favorite: true,
     toListen: false,
     lastListenedDate: null,
+    ratingComment: "",
   },
 
   {
@@ -359,6 +398,7 @@ export const guillaumeAlbums: UserAlbum[] = [
     favorite: true,
     toListen: false,
     lastListenedDate: null,
+    ratingComment: "",
   },
 
   {
@@ -368,6 +408,7 @@ export const guillaumeAlbums: UserAlbum[] = [
     favorite: true,
     toListen: false,
     lastListenedDate: null,
+    ratingComment: "",
   },
 
   {
@@ -377,6 +418,7 @@ export const guillaumeAlbums: UserAlbum[] = [
     favorite: true,
     toListen: false,
     lastListenedDate: null,
+    ratingComment: "",
   },
 
   {
@@ -386,6 +428,7 @@ export const guillaumeAlbums: UserAlbum[] = [
     favorite: true,
     toListen: false,
     lastListenedDate: null,
+    ratingComment: "",
   },
 
   {
@@ -395,6 +438,7 @@ export const guillaumeAlbums: UserAlbum[] = [
     favorite: true,
     toListen: false,
     lastListenedDate: null,
+    ratingComment: "",
   },
 
   {
@@ -404,6 +448,7 @@ export const guillaumeAlbums: UserAlbum[] = [
     favorite: true,
     toListen: false,
     lastListenedDate: null,
+    ratingComment: "",
   },
 
   {
@@ -413,6 +458,7 @@ export const guillaumeAlbums: UserAlbum[] = [
     favorite: true,
     toListen: false,
     lastListenedDate: null,
+    ratingComment: "",
   },
 
   {
@@ -422,6 +468,7 @@ export const guillaumeAlbums: UserAlbum[] = [
     favorite: true,
     toListen: false,
     lastListenedDate: null,
+    ratingComment: "",
   },
 
   {
@@ -431,6 +478,7 @@ export const guillaumeAlbums: UserAlbum[] = [
     favorite: false,
     toListen: false,
     lastListenedDate: "2026-11-27",
+    ratingComment: "",
   },
 
   {
@@ -440,6 +488,7 @@ export const guillaumeAlbums: UserAlbum[] = [
     favorite: false,
     toListen: false,
     lastListenedDate: "2026-11-27",
+    ratingComment: "",
   },
 
   {
@@ -449,6 +498,7 @@ export const guillaumeAlbums: UserAlbum[] = [
     favorite: false,
     toListen: true,
     lastListenedDate: null,
+    ratingComment: "",
   },
 
   {
@@ -458,6 +508,7 @@ export const guillaumeAlbums: UserAlbum[] = [
     favorite: false,
     toListen: true,
     lastListenedDate: null,
+    ratingComment: "",
   },
 
   {
@@ -467,6 +518,7 @@ export const guillaumeAlbums: UserAlbum[] = [
     favorite: false,
     toListen: true,
     lastListenedDate: null,
+    ratingComment: "",
   },
 
   {
@@ -476,6 +528,7 @@ export const guillaumeAlbums: UserAlbum[] = [
     favorite: false,
     toListen: true,
     lastListenedDate: null,
+    ratingComment: "",
   },
 
   {
@@ -485,6 +538,7 @@ export const guillaumeAlbums: UserAlbum[] = [
     favorite: false,
     toListen: true,
     lastListenedDate: null,
+    ratingComment: "",
   },
 
   {
@@ -494,6 +548,7 @@ export const guillaumeAlbums: UserAlbum[] = [
     favorite: false,
     toListen: true,
     lastListenedDate: null,
+    ratingComment: "",
   },
 
   {
@@ -503,6 +558,7 @@ export const guillaumeAlbums: UserAlbum[] = [
     favorite: false,
     toListen: true,
     lastListenedDate: null,
+    ratingComment: "",
   },
 
   {
@@ -512,6 +568,7 @@ export const guillaumeAlbums: UserAlbum[] = [
     favorite: false,
     toListen: true,
     lastListenedDate: null,
+    ratingComment: "",
   },
 
   {
@@ -521,6 +578,7 @@ export const guillaumeAlbums: UserAlbum[] = [
     favorite: false,
     toListen: true,
     lastListenedDate: null,
+    ratingComment: "",
   },
 
   {
@@ -530,6 +588,7 @@ export const guillaumeAlbums: UserAlbum[] = [
     favorite: false,
     toListen: true,
     lastListenedDate: null,
+    ratingComment: "",
   },
 
   {
@@ -539,6 +598,7 @@ export const guillaumeAlbums: UserAlbum[] = [
     favorite: false,
     toListen: true,
     lastListenedDate: null,
+    ratingComment: "",
   },
 
   {
@@ -548,6 +608,7 @@ export const guillaumeAlbums: UserAlbum[] = [
     favorite: false,
     toListen: true,
     lastListenedDate: null,
+    ratingComment: "",
   },
 
   {
@@ -557,6 +618,7 @@ export const guillaumeAlbums: UserAlbum[] = [
     favorite: false,
     toListen: true,
     lastListenedDate: null,
+    ratingComment: "",
   },
 
   {
@@ -566,6 +628,7 @@ export const guillaumeAlbums: UserAlbum[] = [
     favorite: false,
     toListen: true,
     lastListenedDate: null,
+    ratingComment: "",
   },
 
   {
@@ -575,6 +638,7 @@ export const guillaumeAlbums: UserAlbum[] = [
     favorite: false,
     toListen: true,
     lastListenedDate: null,
+    ratingComment: "",
   },
 
   {
@@ -584,6 +648,7 @@ export const guillaumeAlbums: UserAlbum[] = [
     favorite: false,
     toListen: true,
     lastListenedDate: null,
+    ratingComment: "",
   },
 
   {
@@ -593,6 +658,7 @@ export const guillaumeAlbums: UserAlbum[] = [
     favorite: false,
     toListen: true,
     lastListenedDate: null,
+    ratingComment: "",
   },
 
   {
@@ -602,6 +668,7 @@ export const guillaumeAlbums: UserAlbum[] = [
     favorite: false,
     toListen: true,
     lastListenedDate: null,
+    ratingComment: "",
   },
 
   {
@@ -611,6 +678,7 @@ export const guillaumeAlbums: UserAlbum[] = [
     favorite: false,
     toListen: true,
     lastListenedDate: null,
+    ratingComment: "",
   },
 
   {
@@ -620,6 +688,7 @@ export const guillaumeAlbums: UserAlbum[] = [
     favorite: false,
     toListen: true,
     lastListenedDate: null,
+    ratingComment: "",
   },
 
   {
@@ -629,6 +698,7 @@ export const guillaumeAlbums: UserAlbum[] = [
     favorite: false,
     toListen: true,
     lastListenedDate: null,
+    ratingComment: "",
   },
 
   {
@@ -638,6 +708,7 @@ export const guillaumeAlbums: UserAlbum[] = [
     favorite: false,
     toListen: true,
     lastListenedDate: null,
+    ratingComment: "",
   },
 
   {
@@ -647,6 +718,7 @@ export const guillaumeAlbums: UserAlbum[] = [
     favorite: false,
     toListen: true,
     lastListenedDate: null,
+    ratingComment: "",
   },
 
   {
@@ -656,6 +728,7 @@ export const guillaumeAlbums: UserAlbum[] = [
     favorite: false,
     toListen: true,
     lastListenedDate: null,
+    ratingComment: "",
   },
 
   {
@@ -665,6 +738,7 @@ export const guillaumeAlbums: UserAlbum[] = [
     favorite: false,
     toListen: true,
     lastListenedDate: null,
+    ratingComment: "",
   },
 
   {
@@ -674,6 +748,7 @@ export const guillaumeAlbums: UserAlbum[] = [
     favorite: false,
     toListen: true,
     lastListenedDate: null,
+    ratingComment: "",
   },
 
   {
@@ -683,6 +758,7 @@ export const guillaumeAlbums: UserAlbum[] = [
     favorite: false,
     toListen: true,
     lastListenedDate: null,
+    ratingComment: "",
   },
 
   {
@@ -692,6 +768,7 @@ export const guillaumeAlbums: UserAlbum[] = [
     favorite: false,
     toListen: true,
     lastListenedDate: null,
+    ratingComment: "",
   },
 
   {
@@ -701,6 +778,7 @@ export const guillaumeAlbums: UserAlbum[] = [
     favorite: false,
     toListen: true,
     lastListenedDate: null,
+    ratingComment: "",
   },
 
   {
@@ -710,6 +788,7 @@ export const guillaumeAlbums: UserAlbum[] = [
     favorite: false,
     toListen: true,
     lastListenedDate: null,
+    ratingComment: "",
   },
 
   {
@@ -719,6 +798,7 @@ export const guillaumeAlbums: UserAlbum[] = [
     favorite: false,
     toListen: false,
     lastListenedDate: "2026-11-29",
+    ratingComment: "",
   },
 
   {
@@ -728,6 +808,7 @@ export const guillaumeAlbums: UserAlbum[] = [
     favorite: false,
     toListen: true,
     lastListenedDate: null,
+    ratingComment: "",
   },
 
   {
@@ -737,6 +818,7 @@ export const guillaumeAlbums: UserAlbum[] = [
     favorite: false,
     toListen: false,
     lastListenedDate: "2026-11-28",
+    ratingComment: "",
   },
 
   {
@@ -746,15 +828,17 @@ export const guillaumeAlbums: UserAlbum[] = [
     favorite: false,
     toListen: true,
     lastListenedDate: null,
+    ratingComment: "",
   },
 
   {
     artist: "Renaud",
     album: "Marche à l'ombre",
-    rating: 0,
+    rating: 3.5,
     favorite: false,
-    toListen: true,
-    lastListenedDate: null,
+    toListen: false,
+    lastListenedDate: "2026-12-01",
+    ratingComment: "",
   },
 
   {
@@ -764,6 +848,7 @@ export const guillaumeAlbums: UserAlbum[] = [
     favorite: false,
     toListen: true,
     lastListenedDate: null,
+    ratingComment: "",
   },
 
   {
@@ -773,6 +858,7 @@ export const guillaumeAlbums: UserAlbum[] = [
     favorite: false,
     toListen: true,
     lastListenedDate: null,
+    ratingComment: "",
   },
 
   {
@@ -782,6 +868,7 @@ export const guillaumeAlbums: UserAlbum[] = [
     favorite: false,
     toListen: true,
     lastListenedDate: null,
+    ratingComment: "",
   },
 
   {
@@ -791,6 +878,7 @@ export const guillaumeAlbums: UserAlbum[] = [
     favorite: false,
     toListen: true,
     lastListenedDate: null,
+    ratingComment: "",
   },
 
   {
@@ -800,6 +888,7 @@ export const guillaumeAlbums: UserAlbum[] = [
     favorite: false,
     toListen: true,
     lastListenedDate: null,
+    ratingComment: "",
   },
 
   {
@@ -809,6 +898,7 @@ export const guillaumeAlbums: UserAlbum[] = [
     favorite: false,
     toListen: false,
     lastListenedDate: "2026-11-28",
+    ratingComment: "",
   },
 
   {
@@ -818,5 +908,6 @@ export const guillaumeAlbums: UserAlbum[] = [
     favorite: false,
     toListen: true,
     lastListenedDate: null,
+    ratingComment: "",
   },
 ];
