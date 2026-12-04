@@ -141,7 +141,7 @@ export const baseBooksApi: BaseBook[] = [
   {
     title: "Soldats de Pierre",
     author: "Glen Cook",
-    coverUrl: "https://images2.medimops.eu/product/5654a4/M02290032778-880px.webp",
+    coverUrl: "/books_pictures/f590100c994f.webp",
     pages: 649,
     genre: ['Fantasy'],
     saga: "Les Annales de la Compagnie Noire",
