@@ -3268,4 +3268,39 @@ export const baseMoviesApi: BaseMovie[] = [
     selectDisplayOrder: 0,
     oscars: [],
   },
+
+  {
+    title: "Comment Braquer une Banque",
+    director: "David Leitch",
+    actors: [
+      {
+        name: "Nicholas Hoult",
+      },
+      {
+        name: "Zoë Kravitz",
+      },
+      {
+        name: "Pete Davidson",
+      },
+      {
+        name: "Rhenzy Feliz",
+      },
+      {
+        name: "Anna Sawai",
+      },
+      {
+        name: "John C. Reilly",
+      },
+    ],
+    coverUrl: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiVGW-J4NFME23v2Es2JG_Qs4ZFsKytdqOfqPBQ1oLoW73QuGfljHcsXA&s=10",
+    releaseDate: "2026-11-11",
+    length: 122,
+    genre: ['Action', 'Comédie'],
+    saga: "",
+    description: "",
+    fromEntity: null,
+    countryOrigin: ['États-Unis'],
+    selectDisplayOrder: 0,
+    oscars: [],
+  },
 ];

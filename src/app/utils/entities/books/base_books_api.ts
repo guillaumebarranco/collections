@@ -137,4 +137,19 @@ export const baseBooksApi: BaseBook[] = [
     countryOrigin: "États-Unis",
     selectDisplayOrder: 0,
   },
+
+  {
+    title: "Soldats de Pierre",
+    author: "Glen Cook",
+    coverUrl: "https://images2.medimops.eu/product/5654a4/M02290032778-880px.webp",
+    pages: 649,
+    genre: ['Fantasy'],
+    saga: "Les Annales de la Compagnie Noire",
+    sagaOrder: 10,
+    sagaFinished: true,
+    releaseDate: "2000-08-01",
+    description: "",
+    countryOrigin: "États-Unis",
+    selectDisplayOrder: 0,
+  },
 ];

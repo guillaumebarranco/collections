@@ -3434,26 +3434,41 @@ export const baseSeries3: BaseSerie[] = [
     title: 'Le Seigneur des Anneaux : Les Anneaux de pouvoir',
     director: 'J.D. Payne, Patrick McKay',
     actors: [
-      { name: 'Morfydd Clark' },
-      { name: 'Robert Aramayo' },
-      { name: 'Charlie Vickers' },
+      {
+        name: "Morfydd Clark",
+      },
+      {
+        name: "Robert Aramayo",
+      },
+      {
+        name: "Charlie Vickers",
+      }
     ],
-    coverUrl: '/series_pictures/2d589d66950e.jpg',
-    releaseDate: '2022-09-01',
-    endDate: '2024-10-24',
+    coverUrl: "/series_pictures/2d589d66950e.jpg",
+    releaseDate: "2022-09-01",
+    endDate: "2024-10-24",
     genre: ['Fantastique', 'Aventure', 'Drame'],
     seasonsData: [
-      { seasonNumber: 1, nbEpisodes: 8, totalLength: 480 },
-      { seasonNumber: 2, nbEpisodes: 8, totalLength: 480 },
+      {
+        seasonNumber: 1,
+        nbEpisodes: 8,
+        totalLength: 559,
+      },
+      {
+        seasonNumber: 2,
+        nbEpisodes: 8,
+        totalLength: 539,
+      },
+      {
+        seasonNumber: 3,
+        nbEpisodes: 8,
+        totalLength: 511,
+      }
     ],
-    description: '',
-    fromEntity: {
-      entityType: 'book',
-      title: "La Communauté de l'Anneau",
-      secondEntityKey: 'J.R.R. Tolkien',
-    },
-    saga: 'Tolkien',
-    countryOrigin: 'États-Unis',
+    description: "",
+    fromEntity: { entityType: "book", title: "La Communauté de l'Anneau", secondEntityKey: "J.R.R. Tolkien" },
+    saga: "Tolkien",
+    countryOrigin: "États-Unis",
   },
 {
     title: 'Halo',

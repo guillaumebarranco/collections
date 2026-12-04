@@ -15,7 +15,7 @@ export const musicsRenaud: UserMusic[] = [
     title: 'Mistral gagnant',
     artist: 'Renaud',
     rating: 0,
-    timesListened: 100,
+    timesListened: 101,
     byHeart: false,
     favorite: false,
     quotes: [],

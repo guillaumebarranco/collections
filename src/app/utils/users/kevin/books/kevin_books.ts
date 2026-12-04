@@ -2363,4 +2363,22 @@ export const kevinBooks: UserBooks = [
     ratingComment: "Nous avons une nouvelle fois droit à un changement d'annaliste. Cette fois-ci, la transition est très bien amené, créant une certaine attente. Le début du tome est passionnant à lire. Beaucoup de choses ont changées, et cela amène un certain renouveau. La situation politique / de guérilla est particulièrement bien écrite. Une bonne partie des actions de la plaine est dure à lire, manquant de rythme et de clarté, sans empêcher la fin du tome de nous rattraper au vol avec un flot de mystères résolus. La conclusion approche, et elle fait aussi peur qu'envie.",
     quotes: [],
   },
+
+  {
+    title: "Soldats de Pierre",
+    author: "Glen Cook",
+    firstReadDate: "2026-12-04",
+    lastReadDate: "2026-12-04",
+    otherReadDates: [],
+    rating: 3.5,
+    reading: false,
+    readTimes: 1,
+    owned: true,
+    borrowed: "",
+    loaned: "",
+    readPriority: 1,
+    wantToReadAgain: false,
+    ratingComment: "On revient sur le narrateur originel avec ce dernier tome. Malheureusement, sa narration est moins intéressante et peine à retranscrire la violence de ce dernier tome. Le choix assumé de considérer de nombreuses morts comme des événements anecdotiques leur retire leur puissance émotionnelle. Finalement, l'histoire est bien sans réellement accrocher. Les seuls points vraiment positifs du livre sont la relation avec ses deux nouvelles filles (Arkana et Shukrat) ainsi que la fin qui est d'une poésie touchante. Dommage que le reste n'ait pas procuré les mêmes sensations.",
+    quotes: [],
+  },
 ];

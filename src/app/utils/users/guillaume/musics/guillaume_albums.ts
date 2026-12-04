@@ -864,10 +864,10 @@ export const guillaumeAlbums: UserAlbum[] = [
   {
     artist: "Renaud",
     album: "Mistral gagnant",
-    rating: 0,
+    rating: 4,
     favorite: false,
-    toListen: true,
-    lastListenedDate: null,
+    toListen: false,
+    lastListenedDate: "2026-12-02",
     ratingComment: "",
   },
 
