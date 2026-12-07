@@ -1,0 +1,29 @@
+{
+  "slots": [
+    {
+      "entityType": "movies",
+      "key": "Le Roi Lion|Roger Allers, Rob Minkoff",
+      "title": "Le Roi Lion – Roger Allers, Rob Minkoff",
+      "coverUrl": "/movies_pictures/a99015827038.jpg"
+    },
+    {
+      "entityType": "series",
+      "key": "Stargate SG-1|Brad Wright, Jonathan Glassner",
+      "title": "Stargate SG-1 – Brad Wright, Jonathan Glassner",
+      "coverUrl": "/series_pictures/62acfa84c2f3.jpg"
+    },
+    {
+      "entityType": "books",
+      "key": "L'Empire Ultime|Brandon Sanderson",
+      "title": "L'Empire Ultime – Brandon Sanderson",
+      "coverUrl": "/books_pictures/L-Empire-Ultime-Fils-des-Brumes.jpg"
+    },
+    {
+      "entityType": "animes",
+      "key": "Angel Beats!|Inconnu",
+      "title": "Angel Beats! – Inconnu",
+      "coverUrl": "/series_pictures/angel_beats_1562.webp"
+    },
+    null
+  ]
+}

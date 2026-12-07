@@ -734,10 +734,10 @@ export const guillaumeAlbums: UserAlbum[] = [
   {
     artist: "Michael Jackson",
     album: "Bad",
-    rating: 0,
+    rating: 4,
     favorite: false,
-    toListen: true,
-    lastListenedDate: null,
+    toListen: false,
+    lastListenedDate: "2026-12-05",
     ratingComment: "",
   },
 
@@ -784,10 +784,10 @@ export const guillaumeAlbums: UserAlbum[] = [
   {
     artist: "Népal",
     album: "2016-2018",
-    rating: 0,
+    rating: 3.5,
     favorite: false,
-    toListen: true,
-    lastListenedDate: null,
+    toListen: false,
+    lastListenedDate: "2026-12-05",
     ratingComment: "",
   },
 
@@ -874,10 +874,10 @@ export const guillaumeAlbums: UserAlbum[] = [
   {
     artist: "Stevie Wonder",
     album: "Songs in the Key of Life",
-    rating: 0,
+    rating: 3,
     favorite: false,
-    toListen: true,
-    lastListenedDate: null,
+    toListen: false,
+    lastListenedDate: "2026-12-05",
     ratingComment: "",
   },
 

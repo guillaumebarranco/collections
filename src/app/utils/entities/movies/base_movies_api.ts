@@ -3303,4 +3303,36 @@ export const baseMoviesApi: BaseMovie[] = [
     selectDisplayOrder: 0,
     oscars: [],
   },
+
+  {
+    title: "Les Nouvelles Mésaventures de Cliff Booth",
+    director: "David Fincher",
+    actors: [
+      {
+        name: "Bras Pitt",
+      },
+      {
+        name: "Elizabeth Debicki",
+      },
+      {
+        name: "Scott Caan",
+      },
+      {
+        name: "Yahya Abdul-Mateen II",
+      },
+      {
+        name: "Carla Gugino",
+      },
+    ],
+    coverUrl: "/uploaded_pictures/8d611c84744f.jpg",
+    releaseDate: "2026-12-23",
+    length: 141,
+    genre: ['Action', 'Comédie'],
+    saga: "",
+    description: "",
+    fromEntity: null,
+    countryOrigin: ['États-Unis'],
+    selectDisplayOrder: 0,
+    oscars: [],
+  },
 ];

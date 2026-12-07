@@ -85,4 +85,43 @@ export const baseBdsApi: BaseBd[] = [
     releaseDate: '',
     description: '',
   },
+
+  {
+    title: "Les Guerres de Lucas",
+    writer: "Laurent Hopman",
+    designer: "Renaud Roche",
+    coverUrl: "https://images.epagine.fr/993/9782493184993_1_75.jpg",
+    releaseDate: "2023-10-04",
+    pages: 0,
+    genre: "Biopic",
+    saga: "Les Guerres de Lucas",
+    sagaOrder: 1,
+    description: "",
+  },
+
+  {
+    title: "Les Guerre de Lucas - Episode II",
+    writer: "Laurent Hopman",
+    designer: "Renaud Roche",
+    coverUrl: "https://www.bdfugue.com/media/catalog/product/cache/0d950bd4d3aaddc02a824ea154d9c41e/9/7/9782493184047_1_75.webp",
+    releaseDate: "2025-10-08",
+    pages: 0,
+    genre: "Biopic",
+    saga: "Les Guerres de Lucas",
+    sagaOrder: 2,
+    description: "",
+  },
+
+  {
+    title: "De flammes et d'acier, dans les coulisses d'un tournage d'enfer",
+    writer: "Jean-Marc Lainé",
+    designer: "Horacio Domingues",
+    coverUrl: "https://images.epagine.fr/643/9782386400643_1_75.jpg",
+    releaseDate: "2026-11-06",
+    pages: 0,
+    genre: "Biopic",
+    saga: "",
+    sagaOrder: 0,
+    description: "",
+  },
 ];

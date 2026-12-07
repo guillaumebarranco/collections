@@ -4676,4 +4676,192 @@ export const kevinAnimes: UserAnimes = [
     loaned: '',
     quotes: [],
   },
+
+  {
+    title: "Hamtaro",
+    director: "Inconnu",
+    seasons: [
+      {
+        seasonNumber: 1,
+        seasonRating: 0,
+        watching: false,
+        seasonTimesWatched: 0,
+        firstViewedDate: "",
+        lastViewedDate: "",
+        otherViewedDates: [],
+      }
+    ],
+    owned: false,
+    watchPriority: 1,
+    wantToWatchAgain: false,
+    ratingComment: '',
+    borrowed: '',
+    loaned: '',
+    quotes: [],
+  },
+
+  {
+    title: "Wind Breaker",
+    director: "Inconnu",
+    seasons: [
+      {
+        seasonNumber: 1,
+        seasonRating: 0,
+        watching: false,
+        seasonTimesWatched: 0,
+        firstViewedDate: "",
+        lastViewedDate: "",
+        otherViewedDates: [],
+      },
+      {
+        seasonNumber: 2,
+        seasonRating: 0,
+        watching: false,
+        seasonTimesWatched: 0,
+        firstViewedDate: "",
+        lastViewedDate: "",
+        otherViewedDates: [],
+      }
+    ],
+    owned: false,
+    watchPriority: 1,
+    wantToWatchAgain: false,
+    ratingComment: '',
+    borrowed: '',
+    loaned: '',
+    quotes: [],
+  },
+
+  {
+    title: "The Melancholy of Haruhi Suzumiya",
+    director: "Tatsuya Ishihara",
+    seasons: [
+      {
+        seasonNumber: 1,
+        seasonRating: 0,
+        watching: false,
+        seasonTimesWatched: 0,
+        firstViewedDate: "",
+        lastViewedDate: "",
+        otherViewedDates: [],
+      },
+      {
+        seasonNumber: 2,
+        seasonRating: 0,
+        watching: false,
+        seasonTimesWatched: 0,
+        firstViewedDate: "",
+        lastViewedDate: "",
+        otherViewedDates: [],
+      }
+    ],
+    owned: false,
+    watchPriority: 1,
+    wantToWatchAgain: false,
+    ratingComment: '',
+    borrowed: '',
+    loaned: '',
+    quotes: [],
+  },
+
+  {
+    title: "The Disastrous Life of Saiki K.",
+    director: "Hiroaki Sakurai",
+    seasons: [
+      {
+        seasonNumber: 1,
+        seasonRating: 0,
+        watching: false,
+        seasonTimesWatched: 0,
+        firstViewedDate: "",
+        lastViewedDate: "",
+        otherViewedDates: [],
+      },
+      {
+        seasonNumber: 2,
+        seasonRating: 0,
+        watching: false,
+        seasonTimesWatched: 0,
+        firstViewedDate: "",
+        lastViewedDate: "",
+        otherViewedDates: [],
+      }
+    ],
+    owned: false,
+    watchPriority: 1,
+    wantToWatchAgain: false,
+    ratingComment: '',
+    borrowed: '',
+    loaned: '',
+    quotes: [],
+  },
+
+  {
+    title: "Blood+",
+    director: "Jun Matsumoto",
+    seasons: [
+      {
+        seasonNumber: 1,
+        seasonRating: 0,
+        watching: false,
+        seasonTimesWatched: 0,
+        firstViewedDate: "",
+        lastViewedDate: "",
+        otherViewedDates: [],
+      }
+    ],
+    owned: false,
+    watchPriority: 1,
+    wantToWatchAgain: false,
+    ratingComment: '',
+    borrowed: '',
+    loaned: '',
+    quotes: [],
+  },
+
+  {
+    title: "Lady Oscar",
+    director: "Osamu Dezaki",
+    seasons: [
+      {
+        seasonNumber: 1,
+        seasonRating: 0,
+        watching: false,
+        seasonTimesWatched: 0,
+        firstViewedDate: "",
+        lastViewedDate: "",
+        otherViewedDates: [],
+      }
+    ],
+    owned: false,
+    watchPriority: 1,
+    wantToWatchAgain: false,
+    ratingComment: '',
+    borrowed: '',
+    loaned: '',
+    quotes: [],
+  },
+
+  {
+    title: "Heidi",
+    director: "Isao Takahata",
+    seasons: [
+      {
+        seasonNumber: 1,
+        seasonRating: 0,
+        watching: false,
+        seasonTimesWatched: 0,
+        firstViewedDate: "",
+        lastViewedDate: "",
+        otherViewedDates: [],
+      }
+    ],
+    owned: false,
+    watchPriority: 1,
+    wantToWatchAgain: false,
+    ratingComment: '',
+    borrowed: '',
+    loaned: '',
+    quotes: [],
+  },
 ];
