@@ -288,7 +288,7 @@ export const baseAnimesApi: BaseAnime[] = [
     director: 'Shinichirō Watanabe',
     actors: [],
     coverUrl:
-      'https://static.wikia.nocookie.net/toonami/images/9/98/Space-Dandy.png/revision/latest?cb=20131119001649',
+      '/entities_covers/4410c4b027f7.jpg',
     releaseDate: '2014-01-05',
     endDate: '2014-09-28',
     genre: ['Animation', 'Sci-Fi', 'Comedy', 'Adventure'],

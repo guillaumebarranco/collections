@@ -3292,7 +3292,7 @@ export const baseMoviesApi: BaseMovie[] = [
         name: "John C. Reilly",
       },
     ],
-    coverUrl: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiVGW-J4NFME23v2Es2JG_Qs4ZFsKytdqOfqPBQ1oLoW73QuGfljHcsXA&s=10",
+    coverUrl: "/movies_pictures/fcb97799c5e9.jpg",
     releaseDate: "2026-11-11",
     length: 122,
     genre: ['Action', 'Comédie'],
