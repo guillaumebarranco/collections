@@ -152,4 +152,19 @@ export const baseBooksApi: BaseBook[] = [
     countryOrigin: "États-Unis",
     selectDisplayOrder: 0,
   },
+
+  {
+    title: "Sœur Écarlate",
+    author: "Mark Lawrence",
+    coverUrl: "https://m.media-amazon.com/images/I/81RwGgh1LLL._SY522_.jpg",
+    pages: 694,
+    genre: ['Fantasy'],
+    saga: "Le Livre des Anciens",
+    sagaOrder: 1,
+    sagaFinished: true,
+    releaseDate: "2017-09-20",
+    description: "",
+    countryOrigin: "États-Unis",
+    selectDisplayOrder: 0,
+  },
 ];
