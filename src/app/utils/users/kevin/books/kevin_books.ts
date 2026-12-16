@@ -2381,4 +2381,22 @@ export const kevinBooks: UserBooks = [
     ratingComment: "On revient sur le narrateur originel avec ce dernier tome. Malheureusement, sa narration est moins intéressante et peine à retranscrire la violence de ce dernier tome. Le choix assumé de considérer de nombreuses morts comme des événements anecdotiques leur retire leur puissance émotionnelle. Finalement, l'histoire est bien sans réellement accrocher. Les seuls points vraiment positifs du livre sont la relation avec ses deux nouvelles filles (Arkana et Shukrat) ainsi que la fin qui est d'une poésie touchante. Dommage que le reste n'ait pas procuré les mêmes sensations.",
     quotes: [],
   },
+
+  {
+    title: "Sœur Écarlate",
+    author: "Mark Lawrence",
+    firstReadDate: "2026-12-12",
+    lastReadDate: "2026-12-12",
+    otherReadDates: [],
+    rating: 3.75,
+    reading: false,
+    readTimes: 1,
+    owned: true,
+    borrowed: "",
+    loaned: "",
+    readPriority: 1,
+    wantToReadAgain: false,
+    ratingComment: "Un livre sympathique bien que classique qui gagne toute sa note avec un dernier chapitre exceptionnel qui parvient en une trentaine de pages à relier tous les fils de l'intrigue. Un instant de tension magnifique à vivre. Ça aurait pu être mieux, mais c'était très bien.",
+    quotes: [],
+  },
 ];

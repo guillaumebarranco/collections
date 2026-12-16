@@ -3335,4 +3335,110 @@ export const baseMoviesApi: BaseMovie[] = [
     selectDisplayOrder: 0,
     oscars: [],
   },
+
+  {
+    title: "Dune : Partie 3",
+    director: "Denis Villeneuve",
+    actors: [
+      {
+        name: "Timothé Chalamet",
+      },
+      {
+        name: "Zendaya",
+      },
+      {
+        name: "Robert Pattinson",
+      },
+      {
+        name: "Anya Taylor Joy",
+      },
+      {
+        name: "Jason Momoa",
+      },
+      {
+        name: "Florence Pugh",
+      },
+    ],
+    coverUrl: "https://fr.web.img2.acsta.net/img/21/29/2129fe829e43bdd836a3219ee3636b3c.jpg",
+    releaseDate: "2026-12-16",
+    length: 150,
+    genre: ['Science Fiction'],
+    saga: "Dune",
+    description: "",
+    fromEntity: null,
+    countryOrigin: ['États-Unis'],
+    selectDisplayOrder: 0,
+    oscars: [],
+  },
+
+  {
+    title: "Avengers Doomsday",
+    director: "Joe Russo, Anthony Russo",
+    actors: [
+      {
+        name: "Chris Evans",
+      },
+      {
+        name: "Chris Hemsworth",
+      },
+      {
+        name: "Robert Downey Jr",
+      },
+      {
+        name: "Pedro Pascal",
+      },
+      {
+        name: "Anthony Mackie",
+      },
+      {
+        name: "Sébastien Stan",
+      },
+      {
+        name: "Florence Pugh",
+      },
+      {
+        name: "Ian Mckellen",
+      },
+      {
+        name: "James Marsden",
+      },
+      {
+        name: "Paul Rudd",
+      },
+      {
+        name: "Tom Hiddleston",
+      },
+      {
+        name: "Vanessa Kirby",
+      },
+      {
+        name: "Channing Tatum",
+      },
+      {
+        name: "Leticia Wright",
+      },
+      {
+        name: "Patrick Stewart",
+      },
+      {
+        name: "Hugh Jackman",
+      },
+      {
+        name: "Ryan Reynolds",
+      },
+      {
+        name: "Tobey Maguire",
+      }
+    ],
+    coverUrl: "https://lumiere-a.akamaihd.net/v1/images/p_avengersdoomsday_fr_7dbffca5.jpeg?region=0%2C0%2C540%2C810",
+    releaseDate: "2026-12-16",
+    length: 150,
+    genre: ['Action'],
+    saga: "Marvel Cinematic Universe",
+    description: "",
+    fromEntity: null,
+    countryOrigin: ['États-Unis'],
+    selectDisplayOrder: 0,
+    oscars: [],
+  },
 ];
