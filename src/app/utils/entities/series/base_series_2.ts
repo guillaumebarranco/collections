@@ -557,7 +557,7 @@ export const baseSeries2: BaseSerie[] = [
     ],
     description: '',
     fromEntity: null,
-    saga: '',
+    saga: 'Yellowstone',
     countryOrigin: 'États-Unis',
   },
 {

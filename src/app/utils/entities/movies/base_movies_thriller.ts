@@ -15721,4 +15721,26 @@ export const baseMoviesThriller: BaseMovie[] = [
     selectDisplayOrder: 30,
     oscars: [],
   },
+  {
+    title: 'A House of Dynamite',
+    director: 'Kathryn Bigelow',
+    actors: [
+      { name: 'Idris Elba' },
+      { name: 'Rebecca Ferguson' },
+      { name: 'Gabriel Basso' },
+      { name: 'Jared Harris' },
+      { name: 'Tracy Letts' },
+    ],
+    coverUrl: '/movies_pictures/d4bcd00e7d56.jpg',
+    releaseDate: '2025-10-10',
+    length: 112,
+    genre: ['Thriller'],
+    saga: '',
+    description:
+      'Un missile non identifié fonce sur Chicago, et les autorités américaines ont quelques minutes pour décider comment répondre.',
+    fromEntity: null,
+    countryOrigin: ['États-Unis'],
+    selectDisplayOrder: 0,
+    oscars: [],
+  },
 ];

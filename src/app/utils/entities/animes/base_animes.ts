@@ -5154,4 +5154,25 @@ export const baseAnimes: BaseAnime[] = [
     saga: '',
     countryOrigin: 'Japon',
   },
+{
+    title: 'Arakawa Under the Bridge',
+    director: 'Yukihiro Miyamoto, Akiyuki Shinbo',
+    actors: [
+      { name: 'Hiroshi Kamiya' },
+      { name: 'Maaya Sakamoto' },
+      { name: 'Tomokazu Sugita' },
+    ],
+    coverUrl: '/series_pictures/5942483e9ed3.jpg',
+    releaseDate: '2010-04-04',
+    endDate: '2010-12-26',
+    genre: ['Animation', 'Comedy', 'Romance'],
+    seasonsData: [
+      { seasonNumber: 1, nbEpisodes: 13, totalLength: 312 },
+      { seasonNumber: 2, nbEpisodes: 13, totalLength: 312 },
+    ],
+    description: '',
+    fromEntity: null,
+    saga: '',
+    countryOrigin: 'Japon',
+  },
 ];

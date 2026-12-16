@@ -1683,4 +1683,47 @@ export const baseSeries4: BaseSerie[] = [
     },
     countryOrigin: 'Espagne',
   },
+{
+    title: 'Les 4400',
+    director: 'Scott Peters, René Echevarria',
+    actors: [
+      { name: 'Joel Gretsch' },
+      { name: 'Jacqueline McKenzie' },
+      { name: 'Mahershala Ali' },
+    ],
+    coverUrl: '/series_pictures/11587c36b5b1.jpg',
+    releaseDate: '2004-07-11',
+    endDate: '2007-09-16',
+    genre: ['Drama', 'Sci-Fi', 'Mystery'],
+    seasonsData: [
+      { seasonNumber: 1, nbEpisodes: 5, totalLength: 360 },
+      { seasonNumber: 2, nbEpisodes: 13, totalLength: 780 },
+      { seasonNumber: 3, nbEpisodes: 13, totalLength: 780 },
+      { seasonNumber: 4, nbEpisodes: 13, totalLength: 780 },
+    ],
+    description:
+      '4400 disparus de plusieurs époques réapparaissent ensemble, et certains développent des pouvoirs.',
+    saga: '',
+    fromEntity: null,
+    countryOrigin: 'États-Unis',
+  },
+{
+    title: '1883',
+    director: 'Taylor Sheridan',
+    actors: [
+      { name: 'Isabel May' },
+      { name: 'Tim McGraw' },
+      { name: 'Sam Elliott' },
+    ],
+    coverUrl: '/series_pictures/ffc1d64d983d.jpg',
+    releaseDate: '2021-12-19',
+    endDate: '2022-02-27',
+    genre: ['Drama', 'Western'],
+    seasonsData: [{ seasonNumber: 1, nbEpisodes: 10, totalLength: 558 }],
+    description:
+      'En 1883, la famille Dutton traverse les Grandes Plaines pour s’installer dans le Montana.',
+    saga: 'Yellowstone',
+    fromEntity: null,
+    countryOrigin: 'États-Unis',
+  },
 ];
