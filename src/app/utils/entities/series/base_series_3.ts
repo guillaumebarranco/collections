@@ -3105,21 +3105,21 @@ export const baseSeries3: BaseSerie[] = [
     director: 'Jonathan E. Steinberg, Rick Riordan',
     actors: [
       {
-        name: 'Walker Scobell',
+        name: "Walker Scobell",
       },
       {
-        name: 'Leah Sava Jeffries',
+        name: "Leah Sava Jeffries",
       },
       {
-        name: 'Aryan Simhadri',
+        name: "Aryan Simhadri",
       },
       {
-        name: 'Charlie Bushnell',
-      },
+        name: "Charlie Bushnell",
+      }
     ],
-    coverUrl: '/series_pictures/2e1bec5c30eb.jpg',
-    releaseDate: '2023-12-20',
-    endDate: '',
+    coverUrl: "/series_pictures/2e1bec5c30eb.jpg",
+    releaseDate: "2023-12-20",
+    endDate: "",
     genre: ['Fantasy'],
     seasonsData: [
       {
@@ -3132,15 +3132,16 @@ export const baseSeries3: BaseSerie[] = [
         nbEpisodes: 8,
         totalLength: 325,
       },
+      {
+        seasonNumber: 3,
+        nbEpisodes: 8,
+        totalLength: 354,
+      }
     ],
-    description: '',
-    fromEntity: {
-      entityType: 'book',
-      title: 'Le Voleur de foudre',
-      secondEntityKey: 'Rick Riordan',
-    },
-    countryOrigin: 'États-Unis',
-    saga: 'Percy Jackson',
+    description: "",
+    fromEntity: { entityType: "book", title: "Le Voleur de foudre", secondEntityKey: "Rick Riordan" },
+    countryOrigin: "États-Unis",
+    saga: "Percy Jackson",
   },
 {
     title: 'Dexter : Les Origines',

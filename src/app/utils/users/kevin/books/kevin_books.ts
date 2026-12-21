@@ -2399,4 +2399,22 @@ export const kevinBooks: UserBooks = [
     ratingComment: "Un livre sympathique bien que classique qui gagne toute sa note avec un dernier chapitre exceptionnel qui parvient en une trentaine de pages à relier tous les fils de l'intrigue. Un instant de tension magnifique à vivre. Ça aurait pu être mieux, mais c'était très bien.",
     quotes: [],
   },
+
+  {
+    title: "Sœur Grise",
+    author: "Mark Lawrence",
+    firstReadDate: "2026-12-20",
+    lastReadDate: "2026-12-20",
+    otherReadDates: [],
+    rating: 3.25,
+    reading: false,
+    readTimes: 1,
+    owned: true,
+    borrowed: "",
+    loaned: "",
+    readPriority: 1,
+    wantToReadAgain: false,
+    ratingComment: "Comme le premier tome, le second est marqué par ces fils d'intrigue qui trouvent leur résolution lors des derniers chapitres. La recette ne suffit cependant pas à nous faire vraiment croire à cet univers qui manque de contexte. Des ennemis et des puissances étrangères menacent sans que l'on ne les voit réellement, et le rythme est trop soutenu pour qu'on y croit vraiment. Une bonne lecture qui manque de fond.",
+    quotes: [],
+  },
 ];

@@ -167,4 +167,19 @@ export const baseBooksApi: BaseBook[] = [
     countryOrigin: "États-Unis",
     selectDisplayOrder: 0,
   },
+
+  {
+    title: "Sœur Grise",
+    author: "Mark Lawrence",
+    coverUrl: "https://static.fnac-static.com/multimedia/PE/Images/FR/NR/57/72/99/10056279/1507-1/tsp20260604093125/Le-livre-des-anciens-T2-Soeur-grise.jpg",
+    pages: 549,
+    genre: ['Fantasy'],
+    saga: "Le Livre des Anciens",
+    sagaOrder: 2,
+    sagaFinished: true,
+    releaseDate: "2018-09-12",
+    description: "",
+    countryOrigin: "Royaume-Uni",
+    selectDisplayOrder: 0,
+  },
 ];
