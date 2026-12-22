@@ -121,8 +121,17 @@
     <div class="dashboard-section">
       <h2>📰 Feed – Activité des comptes suivis</h2>
       <p class="feed-intro">
-        Films vus, livres lus, séries vues, jeux joués et albums écoutés par les
-        personnes que vous suivez (dernier mois, 5 max par catégorie).
+        @if ((userId() || '').toLowerCase() === 'guillaume') {
+        Films vus, livres lus, séries vues, jeux joués, albums écoutés, mangas
+        et manwhas lus par vous et les personnes que vous suivez (dernier mois,
+        5 max par catégorie), ainsi que les 5 dernières citations, toutes
+        entités confondues.
+        } @else {
+        Films vus, livres lus, séries vues, jeux joués, albums écoutés, mangas
+        et manwhas lus par les personnes que vous suivez (dernier mois, 5 max
+        par catégorie), ainsi que leurs 5 dernières citations, toutes entités
+        confondues.
+        }
       </p>
       @if (feedOfflineBlocked()) {
       <app-offline-restricted-message />

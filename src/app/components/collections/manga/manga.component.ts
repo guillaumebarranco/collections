@@ -96,6 +96,10 @@ export class MangaComponent {
     return isReading(this.manga);
   }
 
+  completeReadDate(): string {
+    return (this.manga.allLastReadDate || this.manga.readDate || '').trim();
+  }
+
   onStartedReadingClick(): void {
     this.readlistStartedReading.emit(this.manga);
   }

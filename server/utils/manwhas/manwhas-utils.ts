@@ -156,6 +156,7 @@ function parseManwhasFromFile(content: string): UserManwha[] {
             reading,
             readTimes,
             readDate: parseStringField(objectText, 'readDate') ?? '',
+            allLastReadDate: parseStringField(objectText, 'allLastReadDate') ?? '',
             readingScanStartDate:
               parseStringField(objectText, 'readingScanStartDate') ?? '',
             readingScanStopDate:
@@ -279,6 +280,7 @@ function formatUserManwhaEntry(manwha: UserManwha): string {
     title: "${escapeString(manwha.title)}",
     author: "${escapeString(manwha.author)}",
     readDate: "${escapeString(manwha.readDate || '')}",
+    allLastReadDate: "${escapeString(manwha.allLastReadDate || '')}",
     readingScanStartDate: "${escapeString(manwha.readingScanStartDate || '')}",
     readingScanStopDate: "${escapeString(manwha.readingScanStopDate || '')}",
     rating: ${manwha.rating ?? 0},

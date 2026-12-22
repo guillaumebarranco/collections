@@ -27,6 +27,11 @@ export type { MangaFromEntityAdaptation, MangaFromEntityType };
 export interface UserManga extends MandatoryMangaData {
   readDate: string;
   /**
+   * Date de dernière lecture complète de tous les tomes (première lecture ou relecture),
+   * format YYYY-MM-DD. Vide si l’œuvre n’a pas encore été terminée.
+   */
+  allLastReadDate: string;
+  /**
    * Début de lecture en scan (chapitre par chapitre), format YYYY-MM-DD (vide si N/A).
    * Alimente l’activité mensuelle : 4 chapitres/mois.
    */

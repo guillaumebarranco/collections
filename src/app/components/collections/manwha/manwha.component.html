@@ -85,9 +85,9 @@
       <span class="book-pages"> (En cours)</span>
       }
     </p>
-    } @if (manwha.readDate.includes('-') && !isBaseEntityView) {
+    } @if (completeReadDate().includes('-') && !isBaseEntityView) {
     <p class="book-read-times">
-      Lu le {{ manwha.readDate | date : "dd/MM/yyyy" }}
+      Lu le {{ completeReadDate() | date : "dd/MM/yyyy" }}
     </p>
     } @if (manwha.readTimes && manwha.readTimes > 1 && !isBaseEntityView) {
     <p class="book-read-times">Lu {{ manwha.readTimes }} fois</p>

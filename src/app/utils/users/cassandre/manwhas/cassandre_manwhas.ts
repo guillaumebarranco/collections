@@ -5,6 +5,7 @@ export const cassandreManwhas: UserManwhas = [
     title: "Tower Of God",
     author: "Slave In Utero",
     readDate: '',
+    allLastReadDate: '',
     readingScanStartDate: '',
     readingScanStopDate: '',
     rating: 0,

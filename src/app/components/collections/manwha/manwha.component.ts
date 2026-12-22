@@ -93,6 +93,10 @@ export class ManwhaComponent {
     return isReading(this.manwha);
   }
 
+  completeReadDate(): string {
+    return (this.manwha.allLastReadDate || this.manwha.readDate || '').trim();
+  }
+
   onStartedReadingClick(): void {
     this.readlistStartedReading.emit(this.manwha);
   }

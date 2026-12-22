@@ -537,7 +537,7 @@ export class DashboardComponent implements OnInit {
     );
   });
 
-  /** Feed des utilisateurs suivis (films, livres, séries, jeux et albums des 30 derniers jours, max 5 par catégorie). */
+  /** Feed des utilisateurs suivis (films, livres, séries, jeux, albums, mangas et manwhas des 30 derniers jours, max 5 par catégorie). */
   feedData = computed(() => {
     this.feedService.cache();
     return this.feedService.getFeed(this.userId() || DEFAULT_USER_ID);

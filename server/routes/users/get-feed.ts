@@ -16,23 +16,47 @@ const {
   getUserSeriesFiles,
   parseSeriesFromFile,
 } = require('../../utils/series/series-utils');
-const { readAlbumsIfPresent } = require('../../utils/musics/musics-utils');
+const {
+  readAlbumsIfPresent,
+  getUserMusicsFiles,
+  parseUserMusicsFromFile,
+} = require('../../utils/musics/musics-utils');
 const {
   getUserGamesFiles,
   parseGamesFromFile,
 } = require('../../utils/games/games-utils');
+const {
+  getUserAnimesFiles,
+  parseAnimesFromFile,
+} = require('../../utils/animes/animes-utils');
+const {
+  getUserMangasFiles,
+  parseMangasFromFile,
+} = require('../../utils/mangas/mangas-utils');
+const {
+  getUserManwhasFiles,
+  parseManwhasFromFile,
+} = require('../../utils/manwhas/manwhas-utils');
 
+import type { UserAnimeFileRow } from '../../../src/app/models/anime-model';
 import type { UserBook } from '../../../src/app/models/book-model';
+import type { EntityQuote } from '../../../src/app/models/entity-quote.model';
 import type { UserGame, UserGameSession } from '../../../src/app/models/game-model';
 import type {
   FeedItemAlbum,
   FeedItemBook,
   FeedItemGame,
+  FeedItemManga,
+  FeedItemManwha,
   FeedItemMovie,
+  FeedItemQuote,
   FeedItemSerie,
+  FeedQuoteEntityType,
   FeedUserEntry,
 } from '../../../src/app/models/feed-model';
-import type { UserAlbum } from '../../../src/app/models/music-model';
+import type { UserAlbum, UserMusic } from '../../../src/app/models/music-model';
+import type { UserManga } from '../../../src/app/models/manga-model';
+import type { UserManwha } from '../../../src/app/models/manwha-model';
 import type { UserMovie } from '../../../src/app/models/movie-model';
 import type { UserSerieFileRow, UserSerieSeason } from '../../../src/app/models/serie-model';
 
@@ -40,6 +64,20 @@ const router = express.Router();
 
 const FEED_MAX_ITEMS = 5;
 const FEED_DAYS_LOOKBACK = 30;
+const FEED_GAME_SESSION_MAX_MONTHS = 3;
+/** Cas particulier : Guillaume voit aussi sa propre activité dans le feed. */
+const FEED_INCLUDE_SELF_USER_ID = 'guillaume';
+
+function getFeedUserIds(userId: string): string[] {
+  const followedIds = getFollowedUserIds(userId);
+  if (
+    userId === FEED_INCLUDE_SELF_USER_ID &&
+    !followedIds.includes(FEED_INCLUDE_SELF_USER_ID)
+  ) {
+    return [FEED_INCLUDE_SELF_USER_ID, ...followedIds];
+  }
+  return followedIds;
+}
 
 function getOneMonthAgoDateString(): string {
   const d = new Date();
@@ -144,12 +182,29 @@ function sessionFeedBounds(
   return null;
 }
 
+function parseFeedDay(dayKey: string): Date | null {
+  const match = /^(\d{4})-(\d{2})-(\d{2})$/.exec(dayKey);
+  if (!match) return null;
+  return new Date(Number(match[1]), Number(match[2]) - 1, Number(match[3]));
+}
+
+/** Une session trop longue (gacha, jeu repris depuis des années) n'est pas une activité récente utile. */
+function sessionSpansMoreThanMaxMonths(start: string, end: string): boolean {
+  const startDate = parseFeedDay(start);
+  const endDate = parseFeedDay(end);
+  if (!startDate || !endDate) return false;
+  const maxEnd = new Date(startDate);
+  maxEnd.setMonth(maxEnd.getMonth() + FEED_GAME_SESSION_MAX_MONTHS);
+  return endDate.getTime() > maxEnd.getTime();
+}
+
 function gameFeedDate(game: UserGame, oneMonthAgo: string, today: string): string {
   let best = '';
   for (const session of game.sessions || []) {
     const bounds = sessionFeedBounds(session, today);
     if (!bounds) continue;
     if (bounds.start > today || bounds.end < oneMonthAgo) continue;
+    if (sessionSpansMoreThanMaxMonths(bounds.start, bounds.end)) continue;
     const day = bounds.end <= today ? bounds.end : today;
     if (!best || day > best) best = day;
   }
@@ -174,6 +229,140 @@ function loadUserSeries(userId: string): UserSerieFileRow[] {
   } catch {
     return [];
   }
+}
+
+function loadUserMangas(userId: string): UserManga[] {
+  try {
+    const mangaFiles = getUserMangasFiles(userId);
+    return mangaFiles.flatMap((mangaFile: string) => {
+      const fileContent = fs.readFileSync(mangaFile, 'utf8');
+      return parseMangasFromFile(fileContent);
+    });
+  } catch {
+    return [];
+  }
+}
+
+function loadUserManwhas(userId: string): UserManwha[] {
+  try {
+    const manwhaFiles = getUserManwhasFiles(userId);
+    return manwhaFiles.flatMap((manwhaFile: string) => {
+      const fileContent = fs.readFileSync(manwhaFile, 'utf8');
+      return parseManwhasFromFile(fileContent);
+    });
+  } catch {
+    return [];
+  }
+}
+
+/** Date de dernière lecture complète (première lecture ou relecture de tous les tomes / chapitres). */
+function completeVolumeReadFeedDate(item: {
+  allLastReadDate?: string;
+  readDate?: string;
+}): string {
+  return (item.allLastReadDate || item.readDate || '').trim();
+}
+
+function latestCompleteVolumeReads<T extends {
+  title: string;
+  author: string;
+  rating?: number;
+  ratingComment?: string;
+  allLastReadDate?: string;
+  readDate?: string;
+}>(
+  items: T[],
+  oneMonthAgo: string
+): Array<T & { _completeReadDate: string }> {
+  return items
+    .map((item) => ({
+      ...item,
+      _completeReadDate: completeVolumeReadFeedDate(item),
+    }))
+    .filter((item) => isDateWithinLastMonth(item._completeReadDate, oneMonthAgo))
+    .sort((a, b) => b._completeReadDate.localeCompare(a._completeReadDate))
+    .slice(0, FEED_MAX_ITEMS);
+}
+
+function loadUserAnimes(userId: string): UserAnimeFileRow[] {
+  try {
+    const animeFiles = getUserAnimesFiles(userId);
+    return animeFiles.flatMap((animeFile: string) => {
+      const fileContent = fs.readFileSync(animeFile, 'utf8');
+      return parseAnimesFromFile(fileContent);
+    });
+  } catch {
+    return [];
+  }
+}
+
+function loadUserMusics(userId: string): UserMusic[] {
+  try {
+    const musicFiles = getUserMusicsFiles(userId);
+    return musicFiles.flatMap((musicFile: string) => {
+      const fileContent = fs.readFileSync(musicFile, 'utf8');
+      return parseUserMusicsFromFile(fileContent);
+    });
+  } catch {
+    return [];
+  }
+}
+
+function collectQuotesFromWorks<T extends { title: string; quotes?: EntityQuote[] }>(
+  works: T[],
+  subtitleOf: (work: T) => string,
+  entityType: FeedQuoteEntityType
+): FeedItemQuote[] {
+  const items: FeedItemQuote[] = [];
+  for (const work of works) {
+    const title = (work.title || '').trim();
+    if (!title) continue;
+    const subtitle = subtitleOf(work).trim();
+    for (const quote of work.quotes || []) {
+      const quoteText = (quote?.quoteText || '').trim();
+      if (!quoteText) continue;
+      items.push({
+        quoteText,
+        lastUpdated: (quote.lastUpdated || '').trim(),
+        title,
+        subtitle,
+        entityType,
+      });
+    }
+  }
+  return items;
+}
+
+function latestFeedQuotes(
+  movies: UserMovie[],
+  books: UserBook[],
+  series: UserSerieFileRow[],
+  animes: UserAnimeFileRow[],
+  musics: UserMusic[]
+): FeedItemQuote[] {
+  return [
+    ...collectQuotesFromWorks(movies, (movie) => movie.director || '', 'movie'),
+    ...collectQuotesFromWorks(books, (book) => book.author || '', 'book'),
+    ...collectQuotesFromWorks(series, (serie) => serie.director || '', 'serie'),
+    ...collectQuotesFromWorks(animes, (anime) => anime.director || '', 'anime'),
+    ...collectQuotesFromWorks(musics, (music) => music.artist || '', 'music'),
+  ]
+    .sort((a, b) => (b.lastUpdated || '').localeCompare(a.lastUpdated || ''))
+    .slice(0, FEED_MAX_ITEMS);
+}
+
+function feedEntryHasActivity(entry: FeedUserEntry): boolean {
+  return (
+    entry.movies.length +
+      entry.books.length +
+      entry.series.length +
+      entry.games.length +
+      entry.albums.length +
+      entry.mangas.length +
+      entry.manwhas.length +
+      entry.quotes.length >
+    0
+  );
 }
 
 /**
@@ -236,12 +425,18 @@ router.get('/:userId/feed', (req: any, res: any) => {
       return;
     }
 
-    const followedIds = getFollowedUserIds(userId);
+    const followedIds = getFeedUserIds(userId);
     const oneMonthAgo = getOneMonthAgoDateString();
     const today = feedTodayKey();
 
     const feed: FeedUserEntry[] = followedIds.map((followedUserId: string) => {
-      const movies: FeedItemMovie[] = loadUserMovies(followedUserId)
+      const allMovies = loadUserMovies(followedUserId);
+      const allBooks = loadUserBooks(followedUserId);
+      const allSeries = loadUserSeries(followedUserId);
+      const allAnimes = loadUserAnimes(followedUserId);
+      const allMusics = loadUserMusics(followedUserId);
+
+      const movies: FeedItemMovie[] = allMovies
         .filter((m) => isDateWithinLastMonth(m.lastViewedDate ?? '', oneMonthAgo))
         .sort((a, b) => (b.lastViewedDate || '').localeCompare(a.lastViewedDate || ''))
         .slice(0, FEED_MAX_ITEMS)
@@ -254,7 +449,7 @@ router.get('/:userId/feed', (req: any, res: any) => {
           quotes: m.quotes || [],
         }));
 
-      const books: FeedItemBook[] = loadUserBooks(followedUserId)
+      const books: FeedItemBook[] = allBooks
         .filter((b) => isDateWithinLastMonth(b.lastReadDate || b.firstReadDate || '', oneMonthAgo))
         .sort((a, b) =>
           ((b.lastReadDate || b.firstReadDate) || '').localeCompare(
@@ -271,7 +466,6 @@ router.get('/:userId/feed', (req: any, res: any) => {
           quotes: b.quotes || [],
         }));
 
-      const allSeries = loadUserSeries(followedUserId);
       const seriesWithMaxDate = allSeries.map((s) => {
         const maxDayKey = maxFeedSeasonDayKey(s.seasons || []);
         return { ...s, _maxViewedDate: maxDayKey };
@@ -331,6 +525,38 @@ router.get('/:userId/feed', (req: any, res: any) => {
           quotes: [],
         }));
 
+      const mangas: FeedItemManga[] = latestCompleteVolumeReads(
+        loadUserMangas(followedUserId),
+        oneMonthAgo
+      ).map((manga) => ({
+        title: manga.title,
+        author: manga.author,
+        date: manga._completeReadDate,
+        rating: manga.rating,
+        ratingComment: manga.ratingComment || '',
+        quotes: [],
+      }));
+
+      const manwhas: FeedItemManwha[] = latestCompleteVolumeReads(
+        loadUserManwhas(followedUserId),
+        oneMonthAgo
+      ).map((manwha) => ({
+        title: manwha.title,
+        author: manwha.author,
+        date: manwha._completeReadDate,
+        rating: manwha.rating,
+        ratingComment: manwha.ratingComment || '',
+        quotes: [],
+      }));
+
+      const quotes = latestFeedQuotes(
+        allMovies,
+        allBooks,
+        allSeries,
+        allAnimes,
+        allMusics
+      );
+
       return {
         userId: followedUserId,
         movies,
@@ -338,24 +564,15 @@ router.get('/:userId/feed', (req: any, res: any) => {
         series,
         games,
         albums,
+        mangas,
+        manwhas,
+        quotes,
       };
     });
 
     feed.sort((a, b) => {
-      const aHas =
-        a.movies.length +
-          a.books.length +
-          a.series.length +
-          a.games.length +
-          a.albums.length >
-        0;
-      const bHas =
-        b.movies.length +
-          b.books.length +
-          b.series.length +
-          b.games.length +
-          b.albums.length >
-        0;
+      const aHas = feedEntryHasActivity(a);
+      const bHas = feedEntryHasActivity(b);
       if (aHas && !bHas) return -1;
       if (!aHas && bHas) return 1;
       return 0;

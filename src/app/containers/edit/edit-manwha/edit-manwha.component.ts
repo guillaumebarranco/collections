@@ -27,6 +27,7 @@ type EditManwhaForm = {
   rating: number;
   readTimes: number;
   readDate: string;
+  allLastReadDate: string;
   owned: boolean;
   borrowed: string;
   loaned: string;
@@ -239,6 +240,7 @@ export class EditManwhaComponent {
           rating: form.rating,
           readTimes: form.readTimes,
           readDate: form.readDate,
+          allLastReadDate: form.allLastReadDate,
           owned: form.owned,
           borrowed: form.borrowed,
           loaned: form.loaned,
@@ -432,6 +434,7 @@ export class EditManwhaComponent {
       rating: manwha.rating,
       readTimes: manwha.readTimes || 0,
       readDate: manwha.readDate,
+      allLastReadDate: manwha.allLastReadDate ?? '',
       owned: manwha.owned,
       borrowed: manwha.borrowed ?? '',
       loaned: manwha.loaned ?? '',

@@ -17,6 +17,11 @@ export interface BaseManwha extends MandatoryManwhaData {
 export interface UserManwha extends MandatoryManwhaData {
   readDate: string;
   /**
+   * Date de dernière lecture complète de tous les chapitres (première lecture ou relecture),
+   * format YYYY-MM-DD. Vide si l’œuvre n’a pas encore été terminée.
+   */
+  allLastReadDate: string;
+  /**
    * Début de lecture en scan (chapitre par chapitre), format YYYY-MM-DD (vide si N/A).
    * Alimente l’activité mensuelle : 4 chapitres/mois.
    */

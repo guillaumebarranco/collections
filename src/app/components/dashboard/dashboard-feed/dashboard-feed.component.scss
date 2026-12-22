@@ -93,6 +93,60 @@
   }
 }
 
+.feed-category--quotes {
+  h4 {
+    margin: 0 0 4px 0;
+    font-size: 0.82rem;
+  }
+}
+
+.feed-quotes {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.feed-quote {
+  margin: 0;
+  padding: 0 0 0 8px;
+  border-left: 2px solid #764ba2;
+  color: #3d4a57;
+  font-size: 0.78rem;
+  font-style: italic;
+  line-height: 1.28;
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+}
+
+.feed-quote-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 5px;
+  margin-top: 1px;
+  font-style: normal;
+
+  .feed-item-title {
+    font-size: 0.72rem;
+    font-weight: 500;
+  }
+
+  .feed-item-meta {
+    font-size: 0.68rem;
+  }
+}
+
+.feed-quote-entity {
+  font-size: 0.6rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: #764ba2;
+}
+
 .feed-user-empty {
   margin: 0;
   font-size: 0.9rem;

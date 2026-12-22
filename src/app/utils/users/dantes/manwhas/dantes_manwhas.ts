@@ -5,6 +5,7 @@ export const dantesManwhas: UserManwha[] = [
     title: 'Solo Leveling',
     author: 'Jang Sung-Lak',
     readDate: '',
+    allLastReadDate: '',
     readingScanStartDate: '',
     readingScanStopDate: '',
     rating: 0,

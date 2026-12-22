@@ -136,6 +136,17 @@
       />
     </div>
 
+    <div class="form-row">
+      <label for="allLastReadDate">Dernière lecture complète</label>
+      <input
+        id="allLastReadDate"
+        type="date"
+        [ngModel]="manwhaForm()?.allLastReadDate"
+        (ngModelChange)="updateField('allLastReadDate', $event)"
+        name="allLastReadDate"
+      />
+    </div>
+
     <div class="form-row checkbox-row">
       <label for="owned">Possédé</label>
       <input

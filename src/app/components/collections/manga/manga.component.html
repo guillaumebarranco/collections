@@ -92,9 +92,9 @@
       <span class="book-pages"> (En cours)</span>
       }
     </p>
-    } @if (manga.readDate.includes('-') && !isBaseEntityView) {
+    } @if (completeReadDate().includes('-') && !isBaseEntityView) {
     <p class="book-read-times">
-      Lu le {{ manga.readDate | date : "dd/MM/yyyy" }}
+      Lu le {{ completeReadDate() | date : "dd/MM/yyyy" }}
     </p>
     } @if (manga.readTimes && manga.readTimes > 1 && !isBaseEntityView) {
     <p class="book-read-times">Lu {{ manga.readTimes }} fois</p>

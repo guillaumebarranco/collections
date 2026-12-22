@@ -37,6 +37,12 @@ router.post('/', (req: any, res: any) => {
       readTimes: normalizeNumber(input.readTimes, 'readTimes') ?? 1,
       reading: normalizeBoolean(input.reading, 'reading') ?? false,
       readDate: normalizeString(input.readDate, 'readDate') || '',
+      ...(input.allLastReadDate !== undefined
+        ? {
+            allLastReadDate:
+              normalizeString(input.allLastReadDate, 'allLastReadDate') || '',
+          }
+        : {}),
       readingScanStartDate:
         normalizeString(input.readingScanStartDate, 'readingScanStartDate') || '',
       readingScanStopDate:

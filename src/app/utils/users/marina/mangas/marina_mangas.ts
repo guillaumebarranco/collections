@@ -5,6 +5,7 @@ export const marinaMangas: UserManga[] = [
     title: 'Death Note',
     author: 'Takeshi Obata',
     readDate: '',
+    allLastReadDate: '',
     readingScanStartDate: '',
     readingScanStopDate: '',
     rating: 5,

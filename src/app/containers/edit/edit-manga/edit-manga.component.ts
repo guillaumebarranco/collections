@@ -27,6 +27,7 @@ type EditMangaForm = {
   rating: number;
   readTimes: number;
   readDate: string;
+  allLastReadDate: string;
   owned: boolean;
   borrowed: string;
   loaned: string;
@@ -236,6 +237,7 @@ export class EditMangaComponent {
           rating: form.rating,
           readTimes: form.readTimes,
           readDate: form.readDate,
+          allLastReadDate: form.allLastReadDate,
           owned: form.owned,
           borrowed: form.borrowed,
           loaned: form.loaned,
@@ -429,6 +431,7 @@ export class EditMangaComponent {
       rating: manga.rating,
       readTimes: manga.readTimes || 0,
       readDate: manga.readDate,
+      allLastReadDate: manga.allLastReadDate ?? '',
       owned: manga.owned,
       borrowed: manga.borrowed ?? '',
       loaned: manga.loaned ?? '',

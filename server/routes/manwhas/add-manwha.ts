@@ -19,6 +19,7 @@ function formatUserManwha(user: any): string {
     title: "${escapeString(user.title)}",
     author: "${escapeString(user.author)}",
     readDate: "${escapeString(user.readDate || '')}",
+    allLastReadDate: "${escapeString(user.allLastReadDate || user.readDate || '')}",
     readingScanStartDate: "${escapeString(user.readingScanStartDate || '')}",
     readingScanStopDate: "${escapeString(user.readingScanStopDate || '')}",
     rating: ${user.rating ?? 0},
@@ -116,6 +117,10 @@ router.post('/add', (req: any, res: any) => {
         ? 0
         : normalizeNumber(user.readTimes, 'readTimes') ?? 1,
       readDate: normalizeString(user.readDate, 'readDate') || '',
+      allLastReadDate:
+        normalizeString(user.allLastReadDate, 'allLastReadDate') ||
+        normalizeString(user.readDate, 'readDate') ||
+        '',
       readingScanStartDate:
         normalizeString(user.readingScanStartDate, 'readingScanStartDate') || '',
       readingScanStopDate:

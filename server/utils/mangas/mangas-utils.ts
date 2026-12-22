@@ -152,6 +152,7 @@ function parseMangasFromFile(content: string): UserManga[] {
             reading,
             readTimes,
             readDate: parseStringField(objectText, 'readDate') ?? '',
+            allLastReadDate: parseStringField(objectText, 'allLastReadDate') ?? '',
             readingScanStartDate:
               parseStringField(objectText, 'readingScanStartDate') ?? '',
             readingScanStopDate:
@@ -276,6 +277,7 @@ function formatUserMangaEntry(manga: UserManga): string {
     title: "${escapeString(manga.title)}",
     author: "${escapeString(manga.author)}",
     readDate: "${escapeString(manga.readDate || '')}",
+    allLastReadDate: "${escapeString(manga.allLastReadDate || '')}",
     readingScanStartDate: "${escapeString(manga.readingScanStartDate || '')}",
     readingScanStopDate: "${escapeString(manga.readingScanStopDate || '')}",
     rating: ${manga.rating ?? 0},

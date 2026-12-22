@@ -432,6 +432,21 @@ function readItemActivityDate(item: { readDate: string }): Date | null {
   return parseActivityDate(item.readDate);
 }
 
+/** Date de dernière lecture complète d'un manga ou d'un manwha. */
+function completeVolumeReadDate(item: {
+  allLastReadDate?: string;
+  readDate: string;
+}): string {
+  return (item.allLastReadDate || item.readDate || '').trim();
+}
+
+function completeVolumeReadActivityDate(item: {
+  allLastReadDate?: string;
+  readDate: string;
+}): Date | null {
+  return parseActivityDate(completeVolumeReadDate(item));
+}
+
 export const SCAN_CHART_START_YEAR = 2000;
 
 export type ScanTrackingPeriod = {
@@ -564,7 +579,7 @@ function isMangaOneShotRead(manga: Manga): boolean {
   if (manga.readingScanStopDate.trim()) {
     return false;
   }
-  return Boolean(parseActivityDate(manga.readDate));
+  return Boolean(completeVolumeReadActivityDate(manga));
 }
 
 /** Mangas lus en one shot : readDate renseignée, sans suivi scan. */
@@ -585,7 +600,7 @@ export function getMangaOneShotReadTrackingPeriods(
     if (!isMangaOneShotRead(manga)) {
       continue;
     }
-    const readDate = parseActivityDate(manga.readDate);
+    const readDate = completeVolumeReadActivityDate(manga);
     if (!readDate) {
       continue;
     }
@@ -715,10 +730,14 @@ export type MangaChartListEntry = {
 };
 
 export function mangaHasAnyReadingChartDate(
-  manga: Pick<Manga, 'readDate' | 'readingScanStartDate' | 'readingScanStopDate'>,
+  manga: Pick<
+    Manga,
+    'readDate' | 'allLastReadDate' | 'readingScanStartDate' | 'readingScanStopDate'
+  >,
 ): boolean {
   return Boolean(
     parseActivityDate(manga.readDate) ||
+      parseActivityDate(manga.allLastReadDate) ||
       parseActivityDate(manga.readingScanStartDate) ||
       parseActivityDate(manga.readingScanStopDate),
   );
@@ -990,8 +1009,24 @@ function mangaReadDateInRange(
   if ((manga.readTimes ?? 0) <= 0) {
     return false;
   }
-  const d = readItemActivityDate(manga);
+  const d = completeVolumeReadActivityDate(manga);
   return Boolean(d && isInInclusiveRange(d, rangeStart, rangeEnd));
+}
+
+function formatCompleteReadSampleLine(
+  title: string,
+  author: string,
+  completeDate: string,
+  rangeStart: Date,
+  rangeEnd: Date
+): string {
+  const parsed = parseActivityDate(completeDate);
+  if (!parsed || !isInInclusiveRange(parsed, rangeStart, rangeEnd)) {
+    return `${title} — ${author}`;
+  }
+  const day = String(parsed.getDate()).padStart(2, '0');
+  const month = String(parsed.getMonth() + 1).padStart(2, '0');
+  return `${title} — ${author} · ${day}/${month}/${parsed.getFullYear()}`;
 }
 
 function formatMangaActivitySample(
@@ -1007,7 +1042,13 @@ function formatMangaActivitySample(
     reference
   );
   return {
-    line: `${manga.title} — ${manga.author}`,
+    line: formatCompleteReadSampleLine(
+      manga.title,
+      manga.author,
+      completeVolumeReadDate(manga),
+      rangeStart,
+      rangeEnd
+    ),
     showScanBadge,
     scanEndBadge: getMangaScanEndBadge(manga, rangeStart, rangeEnd, reference),
     ...activityReview(manga),
@@ -1147,7 +1188,7 @@ function manwhaReadDateInRange(
   if ((manwha.readTimes ?? 0) <= 0) {
     return false;
   }
-  const d = readItemActivityDate(manwha);
+  const d = completeVolumeReadActivityDate(manwha);
   return Boolean(d && isInInclusiveRange(d, rangeStart, rangeEnd));
 }
 
@@ -1164,7 +1205,13 @@ function formatManwhaActivitySample(
     reference
   );
   return {
-    line: `${manwha.title} — ${manwha.author}`,
+    line: formatCompleteReadSampleLine(
+      manwha.title,
+      manwha.author,
+      completeVolumeReadDate(manwha),
+      rangeStart,
+      rangeEnd
+    ),
     showScanBadge,
     scanEndBadge: getManwhaScanEndBadge(
       manwha,
@@ -1797,7 +1844,7 @@ export function computeActivityDurationInRange(
       readingMinutes,
       readingSeen,
       key,
-      item.readDate,
+      completeVolumeReadDate(item),
       rangeStart,
       rangeEnd,
       session
@@ -1861,7 +1908,7 @@ export function computeActivityDurationInRange(
       readingMinutes,
       readingSeen,
       key,
-      item.readDate,
+      completeVolumeReadDate(item),
       rangeStart,
       rangeEnd,
       session

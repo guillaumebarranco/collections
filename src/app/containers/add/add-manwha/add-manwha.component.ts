@@ -22,6 +22,7 @@ type AddManwhaUserForm = {
   rating: number;
   readTimes: number;
   readDate: string;
+  allLastReadDate: string;
   owned: boolean;
   borrowed: string;
   loaned: string;
@@ -65,6 +66,7 @@ export class AddManwhaComponent {
     rating: 0,
     readTimes: 1,
     readDate: '',
+    allLastReadDate: '',
     owned: false,
     borrowed: '',
     loaned: '',
