@@ -129,7 +129,16 @@ export const musicsZippo: UserMusic[] = [
     timesListened: 31,
     byHeart: false,
     favorite: false,
-    quotes: [],
+    quotes: [
+    {
+      quoteText: "Les dés furent jetés quand on a choisi aux enfants d'apprendre à compter avant d'apprendre à lire.",
+      lastUpdated: "2026-12-21T18:39",
+    },
+    {
+      quoteText: "Tu peux pas demander de penser le changement à ceux qui veulent se contenter de changer le pansement.",
+      lastUpdated: "2026-12-21T18:40",
+    },
+  ],
     ratingComment: '',
   },
   {
