@@ -3464,4 +3464,39 @@ export const baseMoviesApi: BaseMovie[] = [
     selectDisplayOrder: 0,
     oscars: [],
   },
+
+  {
+    title: "Wildwood : La Prophétie de la forêt",
+    director: "Travis Knight",
+    actors: [
+      {
+        name: "Peyton Elizabeth Lee",
+      },
+      {
+        name: "Jacobb Tremblay",
+      },
+      {
+        name: "Jake Johnson",
+      },
+      {
+        name: "Awkwafina",
+      },
+      {
+        name: "Carey Mulligan",
+      },
+      {
+        name: "Mahershala Ali",
+      },
+    ],
+    coverUrl: "https://m.media-amazon.com/images/M/MV5BYWQwYzQ4NjMtMWQ4MS00MzU1LTgzODUtMTUwYjAwOTBjNjFmXkEyXkFqcGc@._V1_.jpg",
+    releaseDate: "2026-12-09",
+    length: 132,
+    genre: ['Fantastique', 'Animation'],
+    saga: "",
+    description: "",
+    fromEntity: null,
+    countryOrigin: ['États-Unis'],
+    selectDisplayOrder: 0,
+    oscars: [],
+  },
 ];

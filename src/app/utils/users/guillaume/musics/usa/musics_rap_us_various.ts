@@ -283,7 +283,12 @@ export const musicsRapUsVarious: UserMusic[] = [
     timesListened: 36,
     byHeart: false,
     favorite: false,
-    quotes: [],
+    quotes: [
+    {
+      quoteText: "Cause everybody dies, but not everybody lives.",
+      lastUpdated: "2026-12-24T12:32",
+    },
+  ],
     ratingComment: '',
   },
 ];

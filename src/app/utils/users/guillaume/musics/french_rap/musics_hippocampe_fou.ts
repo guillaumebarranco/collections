@@ -522,7 +522,12 @@ export const musicsHippocampeFou: UserMusic[] = [
     timesListened: 16,
     byHeart: false,
     favorite: false,
-    quotes: [],
+    quotes: [
+    {
+      quoteText: "Toutes mes passions semblent être devenues des passe-temps.",
+      lastUpdated: "2026-12-26T14:48",
+    },
+  ],
     ratingComment: '',
   },
   {
