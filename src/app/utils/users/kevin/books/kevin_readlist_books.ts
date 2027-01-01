@@ -580,4 +580,22 @@ export const kevinReadListBooks: UserBooks = [
     ratingComment: "",
     quotes: [],
   },
+
+  {
+    title: "L'Homme Rune",
+    author: "Peter V. Brett",
+    firstReadDate: "",
+    lastReadDate: "",
+    otherReadDates: [],
+    rating: 0,
+    reading: false,
+    readTimes: 0,
+    owned: false,
+    borrowed: "",
+    loaned: "",
+    readPriority: 3,
+    wantToReadAgain: false,
+    ratingComment: "",
+    quotes: [],
+  },
 ];

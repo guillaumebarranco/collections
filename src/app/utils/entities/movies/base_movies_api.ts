@@ -3499,4 +3499,159 @@ export const baseMoviesApi: BaseMovie[] = [
     selectDisplayOrder: 0,
     oscars: [],
   },
+
+  {
+    title: "Pour le plaisir",
+    director: "Reem Kherici",
+    actors: [
+      {
+        name: "Alexandra Lamy",
+      },
+      {
+        name: "François Cluzet",
+      },
+      {
+        name: "Reem Kherici",
+      },
+      {
+        name: "Mitty Hazanavicius",
+      },
+      {
+        name: "Kyan Khojandi",
+      },
+      {
+        name: "Delphine Baril",
+      },
+      {
+        name: "Camille Aumont Carnel",
+      },
+      {
+        name: "François-Xavier Demaison",
+      },
+    ],
+    coverUrl: "https://fr.web.img4.acsta.net/img/fe/a2/fea2774a98df8c1101bafd7896f82b68.jpg",
+    releaseDate: "2026-05-06",
+    length: 86,
+    genre: ['Comédie'],
+    saga: "",
+    description: "",
+    fromEntity: null,
+    countryOrigin: ['France'],
+    selectDisplayOrder: 0,
+    oscars: [],
+  },
+
+  {
+    title: "Les Orphelins",
+    director: "Olivier Schneider",
+    actors: [
+      {
+        name: "Alban Lenoir",
+      },
+      {
+        name: "Dali Benssalah",
+      },
+      {
+        name: "Sonia Faidi",
+      },
+    ],
+    coverUrl: "https://fr.web.img3.acsta.net/img/7e/a7/7ea7087a78f8f39183c83eb32423afb9.jpg",
+    releaseDate: "2025-08-20",
+    length: 95,
+    genre: ['Action'],
+    saga: "",
+    description: "",
+    fromEntity: null,
+    countryOrigin: ['France'],
+    selectDisplayOrder: 0,
+    oscars: [],
+  },
+
+  {
+    title: "Jumanji : Bienvenue dans notre monde",
+    director: "Jake Kasdan",
+    actors: [
+      {
+        name: "Dwayne Johnson",
+      },
+      {
+        name: "Jack Black",
+      },
+      {
+        name: "Kevin Hart",
+      },
+      {
+        name: "Karen Gillan",
+      },
+      {
+        name: "Nick Jonas",
+      },
+      {
+        name: "Danny DeVito",
+      },
+      {
+        name: "Alex Wolff",
+      },
+      {
+        name: "Morgan Turner",
+      },
+      {
+        name: "Ser'Darius Blain",
+      },
+      {
+        name: "Madison Iseman",
+      },
+      {
+        name: "Rhys Darby",
+      },
+      {
+        name: "Lamorne Morris",
+      },
+      {
+        name: "Bebe Neuwirth",
+      },
+    ],
+    coverUrl: "https://fr.web.img4.acsta.net/img/22/8f/228f67224e6ed8c4b53925421847d4e0.jpg",
+    releaseDate: "2026-12-23",
+    length: 121,
+    genre: ['Comédie', 'Fantastique', 'Jeunesse'],
+    saga: "Jumanji",
+    description: "",
+    fromEntity: null,
+    countryOrigin: ['États-Unis'],
+    selectDisplayOrder: 0,
+    oscars: [],
+  },
+
+  {
+    title: "You Can See Everything",
+    director: "Nathan Fielder, Lance Oppenheim",
+    actors: [
+      {
+        name: "Nathan Fielder",
+      },
+      {
+        name: "Elizabeth Holmes",
+      },
+      {
+        name: "Amanda Seyfried",
+      },
+      {
+        name: "Billy Evans",
+      },
+      {
+        name: "Christopher Abbott",
+      },
+    ],
+    coverUrl: "https://m.media-amazon.com/images/M/MV5BMDkwNGRiNjYtZTQ4MC00MWFhLWI3MjYtNzk1MDY2ZTNiY2Q4XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+    releaseDate: "2026-12-30",
+    length: 174,
+    genre: ['Documentaire'],
+    saga: "",
+    description: "",
+    fromEntity: null,
+    countryOrigin: ['États-Unis'],
+    selectDisplayOrder: 0,
+    oscars: [],
+  },
 ];

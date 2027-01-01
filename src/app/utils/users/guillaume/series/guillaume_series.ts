@@ -87,7 +87,7 @@ export const guillaumeSeries: UserSeries = [
       watching: false,
       seasonTimesWatched: 30,
       firstViewedDate: "2012-07-04",
-      lastViewedDate: "",
+      lastViewedDate: "2027-01-01",
       otherViewedDates: ["2019-12-19", "2021-10-27"],
     },
     {
